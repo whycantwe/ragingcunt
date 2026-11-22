@@ -6,175 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — San Jose
 X-WR-CALDESC:Real local organizing in San Jose\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
-UID:8f17e359c878@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T180000Z
-DTEND:20261115T200000Z
-SUMMARY:Socialist Reading Group 📚
-LOCATION:Haraz Coffee House\, 2580 California St. Ste. H\, Mountain View\, CA\, 94040\, United States
-DESCRIPTION:[TEACH-IN] — Silicon Valley DSA — Come for coffee and discussion of a reading related to our praxis as socialists. If you’ve been wanting to read and become more educated about socialism but need a little push\, this event is for you! Brand new\, seasoned socialists\, and everyone in between is welcome and encourage — https://siliconvalleydsa.org/event/socialist-reading-group-2/
-URL:https://siliconvalleydsa.org/event/socialist-reading-group-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:85eafa1132b1@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T190000Z
-DTEND:20261115T210000Z
-SUMMARY:Coffee with Comrades ☕️
-LOCATION:Haraz Coffee House\, 2580 California St. Ste. H\, Mountain View\, CA\, 94040\, United States
-DESCRIPTION:[MEETING] — Silicon Valley DSA — Join us at Haraz Coffee House in Mountain View for great coffee\, good conversation\, and to catch up with your comrades. New to SV DSA or DSA-curious? This is a no-pressure way to meet members and see what we’re all about. \n**This event takes place immediately following Socialist — https://siliconvalleydsa.org/event/coffee-with-comrades/
-URL:https://siliconvalleydsa.org/event/coffee-with-comrades/
-END:VEVENT
-BEGIN:VEVENT
-UID:5ff5705e94f2@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T220000Z
-DTEND:20261116T000000Z
+UID:39941d66b703@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T220000Z
+DTEND:20261123T000000Z
 SUMMARY:Food Not Bombs San José Sunday Serve
 LOCATION:St. James Park\, N. 2nd St.\, San Jose\, CA\, 95112\, United States
-DESCRIPTION:[MUTUAL AID] — Silicon Valley DSA — (Every Sunday) — Join Food not Bombs San José in providing free food\, hygiene supplies\, fresh produce\, and clothing to the community no questions asked. \nLocation Details: \nSt. James Park \nN Second St \nSan Jose CA 95112 \nParking: \nThere is street parking and parking garages close by at San Pedro — https://siliconvalleydsa.org/event/food-not-bombs-san-jose-sunday-serve/2026-11-15/
-URL:https://siliconvalleydsa.org/event/food-not-bombs-san-jose-sunday-serve/2026-11-15/
+DESCRIPTION:[MUTUAL AID] — Silicon Valley DSA — (Every Sunday) — Join Food not Bombs San José in providing free food\, hygiene supplies\, fresh produce\, and clothing to the community no questions asked. \nLocation Details: \nSt. James Park \nN Second St \nSan Jose CA 95112 \nParking: \nThere is street parking and parking garages close by at San Pedro — https://siliconvalleydsa.org/event/food-not-bombs-san-jose-sunday-serve/2026-11-22/
+URL:https://siliconvalleydsa.org/event/food-not-bombs-san-jose-sunday-serve/2026-11-22/
 END:VEVENT
 BEGIN:VEVENT
-UID:4b6291af38de@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T003000Z
-DTEND:20261117T023000Z
+UID:d07375958623@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261124T003000Z
+DTEND:20261124T023000Z
 SUMMARY:South Bay Banner for Palestine
-DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Monday) — Banner for Palestine with a crew of South Bay Activists on Mondays and Fridays on an overpass overlooking Highway 101 in Sunnyvale. \nDM @southbaybanner4palestine on Instagram for the exact location. — https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-16/
-URL:https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-16/
-END:VEVENT
-BEGIN:VEVENT
-UID:6d6958449d74@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T023000Z
-DTEND:20261117T043000Z
-SUMMARY:Housing Working Group Meeting
-LOCATION:Zoom
-DESCRIPTION:[MEETING] — Silicon Valley DSA — Join our Housing Working Group via Zoom as we work to make housing more affordable and build the Silicon Valley Tenant Union. Organizing together in our buildings and neighborhoods is how we build the power to take on the landlord class. We focus on displacement\, affordability\, h — https://siliconvalleydsa.org/event/housing-wg-meeting-recurring/2026-11-16/
-URL:https://siliconvalleydsa.org/event/housing-wg-meeting-recurring/2026-11-16/
-END:VEVENT
-BEGIN:VEVENT
-UID:6c350271e1e6@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T023000Z
-DTEND:20261117T043000Z
-SUMMARY:Tech Committee Meeting
-LOCATION:Zoom
-DESCRIPTION:[MEETING] — Silicon Valley DSA — The Tech Committee meets bi-weekly to organize and maintain our chapter’s tech infrastructure: the chapter website (https://svdsa.org)\, automations\, and more! If you’re curious about how we use technology for good or if you want to build systems that attract and empower DSA membe — https://siliconvalleydsa.org/event/tech-committee-meeting/2026-11-16/
-URL:https://siliconvalleydsa.org/event/tech-committee-meeting/2026-11-16/
-END:VEVENT
-BEGIN:VEVENT
-UID:99d900d4a0f7@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T013000Z
-DTEND:20261118T033000Z
-SUMMARY:(AMA) Ask Me Anything
-LOCATION:Zoom
-DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Tuesday) — Join this weekly session hosted by a chapter officer\, co-chair\, veteran member or leader. \n\n10-15 minute educational topic & explanation [topic chosen by speaker]\n45-50 minute open Q&A – drop-in “Office Hours” [bring your questions or just come to chat]\n\nRegister for Zoom: https: — https://siliconvalleydsa.org/event/ask-me-anything-recurring/2026-11-17/
-URL:https://siliconvalleydsa.org/event/ask-me-anything-recurring/2026-11-17/
-END:VEVENT
-BEGIN:VEVENT
-UID:8a4d4e80c322@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T023000Z
-DTEND:20261118T043000Z
-SUMMARY:International Solidarity WG Meeting
-LOCATION:Zoom
-DESCRIPTION:[MEETING] — Silicon Valley DSA — Join our International Solidarity Working Group as we organize for a free Palestine\, protections for immigrants\, an end to US imperialism\, and a liberated international working class! \nPlease register for the Zoom meeting here: https://us06web.zoom.us/meeting/register/Pzfk-whGRre — https://siliconvalleydsa.org/event/international-solidarity-wg-meeting-recurring-2-2-2/2026-11-17/
-URL:https://siliconvalleydsa.org/event/international-solidarity-wg-meeting-recurring-2-2-2/2026-11-17/
-END:VEVENT
-BEGIN:VEVENT
-UID:d4a1a86a1594@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T020000Z
-DTEND:20261119T040000Z
-SUMMARY:Leadership Meeting: Steering Committee
-LOCATION:Zoom
-DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Wednesday) — The elected officers (Steering Committee) meet every week on Zoom to check in on our Chapter’s administration\, make decisions on behalf of the Chapter in between general meetings\, and collaborate on urgent tasks. If you’re interested in the nuts and bolts of Chapter administratio — https://siliconvalleydsa.org/event/leadership-meeting-chapter-committee-recurring-2-7/
-URL:https://siliconvalleydsa.org/event/leadership-meeting-chapter-committee-recurring-2-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:c37c51517300@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T033000Z
-DTEND:20261119T053000Z
-SUMMARY:Political Education WG Working Session
-LOCATION:Zoom
-DESCRIPTION:[TEACH-IN] — Silicon Valley DSA — This is our once monthly working session\, where we collaborate on developing curriculum\, curating educational content\, building presentations\, performing other tasks related to our strategic plan. \nZoom registration: https://us02web.zoom.us/meeting/register/-a_sj_ABR5SLix0Rm9AWtw — https://siliconvalleydsa.org/event/pol-ed-wg-working-session-recurring/2026-11-18/
-URL:https://siliconvalleydsa.org/event/pol-ed-wg-working-session-recurring/2026-11-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:c999f23229d4@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T160000Z
-DTEND:20261119T180000Z
-SUMMARY:ICE Watch
-LOCATION:ISAP Office\, 393 Blossom Hill\, San Jose\, CA\, 95123\, United States
-DESCRIPTION:[KNOW UR RIGHTS] — Silicon Valley DSA — (Every Thursday) — Please join us every Thursday at the ISAP office on Blossom Hill Rd at any time between 8am-2pm to help protect your neighbors from ICE kidnappings\, and get connected with more local organizing opportunities! We are especially in need of multilingual folks – Spanish\, Hindi\, Arabi — https://siliconvalleydsa.org/event/ice-watch/2026-11-19/
-URL:https://siliconvalleydsa.org/event/ice-watch/2026-11-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:b6a6e6649729@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T003000Z
-DTEND:20261121T023000Z
-SUMMARY:South Bay Banner for Palestine
-DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Friday) — Banner for Palestine with a crew of South Bay Activists on Mondays and Fridays on an overpass overlooking Highway 101 in Sunnyvale. \nDM @southbaybanner4palestine on Instagram for the exact location. — https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-20/
-URL:https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:2319d3740b4f@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T023000Z
-DTEND:20261121T043000Z
-SUMMARY:SJ Bike Party
-LOCATION:Willow Street Frank Bramhall Park\, 1320 Willow Street\, San Jose\, 95125
-DESCRIPTION:[MEETING] — Silicon Valley DSA — This month\, the transit working group will be joining the SJ Bike Party for their 14th anniversary tribute ride! \nSan Jose Bike Party is a rolling party traveling 15–20 miles through San Jose and the South Bay on the third Friday of every month. Each ride features a new theme\, a — https://siliconvalleydsa.org/event/sj-bike-party/
-URL:https://siliconvalleydsa.org/event/sj-bike-party/
-END:VEVENT
-BEGIN:VEVENT
-UID:bfb3fcc2cfcd@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T170000Z
-DTEND:20261121T190000Z
-SUMMARY:SJPJC Garden Day
-LOCATION:San José Peace and Justice Center\, San Jose Peace and Justice Center\, 48 S 7th St\, San Jose\, CA\, 95112\, United States
-DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Saturday) — The Silicon Valley DSA Mutual Aid Working group\, in association with San Jose Food Not Bombs and South Bay Mutual Aid\, is hosting a garden and build day this Saturday at the San Jose Peace and Justice Center (SJPJC)! We will be moving soil\, planting plants\, garden maintenance\, an — https://siliconvalleydsa.org/event/sjpjc-garden-day-2/2026-11-21/
-URL:https://siliconvalleydsa.org/event/sjpjc-garden-day-2/2026-11-21/
-END:VEVENT
-BEGIN:VEVENT
-UID:49ab64b0df10@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T210000Z
-DTEND:20261121T230000Z
-SUMMARY:November 2026 Chapter Meeting
-LOCATION:SEIU Local 521 Union Hall\, 2302 Zanker Rd\, San Jose\, CA\, 95131
-DESCRIPTION:[MEETING] — Silicon Valley DSA — Join us for our monthly chapter meeting! Come meet your comrades\, learn about current and upcoming projects\, and take place in our democratic decision process! \nLocation Details\nSEIU 521 Union Hall\n2302 Zanker Rd.\nSan Jose CA 95131 \nParking \nThere is parking in the union hall par — https://siliconvalleydsa.org/event/2026-11-21-chapter-meeting/
-URL:https://siliconvalleydsa.org/event/2026-11-21-chapter-meeting/
-END:VEVENT
-BEGIN:VEVENT
-UID:a19f387c4dcc@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T220000Z
-DTEND:20261122T000000Z
-SUMMARY:San José Free Store
-LOCATION:San José Peace and Justice Center\, San Jose Peace and Justice Center\, 48 S 7th St\, San Jose\, CA\, 95112\, United States
-DESCRIPTION:[MUTUAL AID] — Silicon Valley DSA — Join Silicon Valley DSA\, South Bay Mutual Aid\, Food Not Bombs San José\, San José Clothing Swap\, and Art Pocket SJ\, for a really really free goods event in the San José Peace and Justice Center parking lot. We’ll have cleaning supplies\, clothes\, fresh produce\, fire preparedness ki — https://siliconvalleydsa.org/event/sjfreestore-2/2026-11-21/
-URL:https://siliconvalleydsa.org/event/sjfreestore-2/2026-11-21/
-END:VEVENT
-BEGIN:VEVENT
-UID:08b543348a37@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T230000Z
-DTEND:20261122T010000Z
-SUMMARY:SV DSA Canvass Against Data Centers
-DESCRIPTION:[ACTION] — Silicon Valley DSA — Join Silicon Valley DSA on Saturday\, November 21st to knock on doors and raise awareness about AI Data Centers\, as we organize to mobilize for a moratorium on Data Centers in San Jose. \nWe will be meeting in San Jose [D6 or D3] around 3:00 pm\, and will share exact location by Nov — https://siliconvalleydsa.org/event/data-center-canvass-2026-11-21/
-URL:https://siliconvalleydsa.org/event/data-center-canvass-2026-11-21/
+LOCATION:CA
+DESCRIPTION:[MEETING] — Silicon Valley DSA — (Every Monday) — Banner for Palestine with a crew of South Bay Activists on Mondays and Fridays on an overpass overlooking Highway 101 in Sunnyvale. \nDM @southbaybanner4palestine on Instagram for the exact location. — https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-23/
+URL:https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e43124f4bf4@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T023000Z
 DTEND:20261124T043000Z
 SUMMARY:Transit Working Group Meeting
@@ -184,7 +37,7 @@ URL:https://siliconvalleydsa.org/event/transit-working-group-meeting-2/2026-11-2
 END:VEVENT
 BEGIN:VEVENT
 UID:e18592d4e67e@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T023000Z
 DTEND:20261124T043000Z
 SUMMARY:Tech Committee Working Session
@@ -194,7 +47,7 @@ URL:https://siliconvalleydsa.org/event/tech-committee-working-session/2026-11-23
 END:VEVENT
 BEGIN:VEVENT
 UID:f593f2c31fb5@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T030000Z
 DTEND:20261124T050000Z
 SUMMARY:Comms Committee Meeting
@@ -203,8 +56,18 @@ DESCRIPTION:[MEETING] — Silicon Valley DSA — A lot of work goes into keeping
 URL:https://siliconvalleydsa.org/event/comms-committee-meeting-recurring/2026-11-23/
 END:VEVENT
 BEGIN:VEVENT
+UID:86e8f02e0725@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T013000Z
+DTEND:20261125T033000Z
+SUMMARY:(AMA) Ask Me Anything
+LOCATION:Zoom
+DESCRIPTION:[MEETING] — Silicon Valley DSA — Join this weekly session hosted by a chapter officer\, co-chair\, veteran member or leader. \n\n10-15 minute educational topic & explanation [topic chosen by speaker]\n45-50 minute open Q&A – drop-in “Office Hours” [bring your questions or just come to chat]\n\nRegister for Zoom: https: — https://siliconvalleydsa.org/event/ask-me-anything-recurring/2026-11-24/
+URL:https://siliconvalleydsa.org/event/ask-me-anything-recurring/2026-11-24/
+END:VEVENT
+BEGIN:VEVENT
 UID:07f3c7ead3e9@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261125T023000Z
 DTEND:20261125T043000Z
 SUMMARY:Mutual Aid Working Group Meeting
@@ -213,8 +76,18 @@ DESCRIPTION:[MUTUAL AID] — Silicon Valley DSA — Join the mutual aid working 
 URL:https://siliconvalleydsa.org/event/mawg-2/2026-11-24/
 END:VEVENT
 BEGIN:VEVENT
+UID:08471ceabf3a@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T020000Z
+DTEND:20261126T040000Z
+SUMMARY:Leadership Meeting: Steering Committee
+LOCATION:Zoom
+DESCRIPTION:[MEETING] — Silicon Valley DSA — The elected officers (Steering Committee) meet every week on Zoom to check in on our Chapter’s administration\, make decisions on behalf of the Chapter in between general meetings\, and collaborate on urgent tasks. If you’re interested in the nuts and bolts of Chapter administratio — https://siliconvalleydsa.org/event/leadership-meeting-chapter-committee-recurring-2/2026-11-25/
+URL:https://siliconvalleydsa.org/event/leadership-meeting-chapter-committee-recurring-2/2026-11-25/
+END:VEVENT
+BEGIN:VEVENT
 UID:7b926d38a732@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261127T023000Z
 DTEND:20261127T043000Z
 SUMMARY:Electoral Working Group Meeting
@@ -223,36 +96,68 @@ DESCRIPTION:[MEETING] — Silicon Valley DSA — The electoral working group wil
 URL:https://siliconvalleydsa.org/event/electoral-wg-meeting-recurring-2/2026-11-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:2198d1161607@ragingcunt.com
-DTSTAMP:20261115T193002Z
+UID:231eefa0c428@ragingcunt.com
+DTSTAMP:20261122T203116Z
 DTSTART:20261127T023000Z
 DTEND:20261127T043000Z
 SUMMARY:Anti-ICE Priority Campaign Meeting
+LOCATION:CA
 DESCRIPTION:[MEETING] — Silicon Valley DSA — I.C.E. out of Silicon Valley! \nSupport Silicon Valley DSA’s Anti-I.C.E. priority campaign to organize our neighbors for safer communities from Redwood City to Gilroy. During the meeting\, we will discuss and coordinate our efforts across the chapter to combat I.C.E. collaboration — https://siliconvalleydsa.org/event/anti-ice-priority-campaign-meeting/2026-11-26/
 URL:https://siliconvalleydsa.org/event/anti-ice-priority-campaign-meeting/2026-11-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:45c401b955cb@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
-SUMMARY:Defend Democracy - NO Kings in America!
-LOCATION:Winchester Shopping Center sign
-DESCRIPTION:[ACTION] — Blue Turn Indivisible — Join our peaceful protest to Defend Democracy and Stop the Dismantling of our Government by this Corrupt Administration!\n \nDaily we are witnessing an unprecedented dismantling of our democratic system. This president and his posse have created a world of chaos. We are experiencin — https://www.mobilize.us/itsblueturn/event/964540/
-URL:https://www.mobilize.us/itsblueturn/event/964540/
+UID:f9c3d8b01026@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T003000Z
+DTEND:20261128T023000Z
+SUMMARY:South Bay Banner for Palestine
+LOCATION:CA
+DESCRIPTION:[MEETING] — Silicon Valley DSA — Banner for Palestine with a crew of South Bay Activists on Mondays and Fridays on an overpass overlooking Highway 101 in Sunnyvale. \nDM @southbaybanner4palestine on Instagram for the exact location. — https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-27/
+URL:https://siliconvalleydsa.org/event/south-bay-banner-for-palestine-2-2/2026-11-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:d5897f317004@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261125T023000Z
-DTEND:20261125T043000Z
-SUMMARY:Joint Issue Group Meeting
-DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2026/10/13/joint-issue-group-meeting
-URL:https://surjsantaclaracounty.org/calendar/2026/10/13/joint-issue-group-meeting
+UID:ecf2cba1c204@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T010000Z
+DTEND:20261128T030000Z
+SUMMARY:Immigrant Rights Canvas
+LOCATION:Milpitas Farmers’ Market Lot\, 882 Great Mall Dr\, Milpitas\, CA\, 95035\, United States
+DESCRIPTION:[MEETING] — Silicon Valley DSA — ​ICE has been for weeks terrorizing our community members at the Elmwood Jail. Join the Silicon Valley DSA as we work to inform community members of their rights if approached by ICE and ask business to hang the Rapid Response Network poster. \nRSVP Here \nMeeting Location Details — https://siliconvalleydsa.org/event/2026-11-27-immigrant_rights_canvas/
+URL:https://siliconvalleydsa.org/event/2026-11-27-immigrant_rights_canvas/
+END:VEVENT
+BEGIN:VEVENT
+UID:1373ffed43eb@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T170000Z
+DTEND:20261128T190000Z
+SUMMARY:SJPJC Garden Day
+LOCATION:San José Peace and Justice Center\, San Jose Peace and Justice Center\, 48 S 7th St\, San Jose\, CA\, 95112\, United States
+DESCRIPTION:[MEETING] — Silicon Valley DSA — The Silicon Valley DSA Mutual Aid Working group\, in association with San Jose Food Not Bombs and South Bay Mutual Aid\, is hosting a garden and build day this Saturday at the San Jose Peace and Justice Center (SJPJC)! We will be moving soil\, planting plants\, garden maintenance\, an — https://siliconvalleydsa.org/event/sjpjc-garden-day-2/2026-11-28/
+URL:https://siliconvalleydsa.org/event/sjpjc-garden-day-2/2026-11-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0b605d65564@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261201T023000Z
+DTEND:20261201T043000Z
+SUMMARY:Housing Working Group Meeting
+LOCATION:Zoom
+DESCRIPTION:[MEETING] — Silicon Valley DSA — Join our Housing Working Group via Zoom as we work to make housing more affordable and build the Silicon Valley Tenant Union. Organizing together in our buildings and neighborhoods is how we build the power to take on the landlord class. We focus on displacement\, affordability\, h — https://siliconvalleydsa.org/event/housing-wg-meeting-recurring/2026-11-30/
+URL:https://siliconvalleydsa.org/event/housing-wg-meeting-recurring/2026-11-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c49333cc960@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261201T023000Z
+DTEND:20261201T043000Z
+SUMMARY:Tech Committee Meeting
+LOCATION:Zoom
+DESCRIPTION:[MEETING] — Silicon Valley DSA — The Tech Committee meets bi-weekly to organize and maintain our chapter’s tech infrastructure: the chapter website (https://svdsa.org)\, automations\, and more! If you’re curious about how we use technology for good or if you want to build systems that attract and empower DSA membe — https://siliconvalleydsa.org/event/tech-committee-meeting/2026-11-30/
+URL:https://siliconvalleydsa.org/event/tech-committee-meeting/2026-11-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:862e5f54cbc8@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T030000Z
 DTEND:20261124T050000Z
 SUMMARY:Building the Movement Working Group--IN PERSON
@@ -261,55 +166,54 @@ DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracoun
 URL:https://surjsantaclaracounty.org/calendar/2025/2/24/building-the-movement-working-group-in-person-mh6sl-492d7-6k74a-sresp-5tlst-wjw4g-jwye4-24lt6-xbe8k-dm3jb-7ymlp-kgk3m-wzhzy-l7wrn-5lw85-bghd7-mgrsr
 END:VEVENT
 BEGIN:VEVENT
-UID:0889d3ffc502@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T170000Z
-DTEND:20261120T190000Z
-SUMMARY:Outreach at the Re-entry Center
-LOCATION:151 West Mission Street
-DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2026/11/20/re-entry-outreach
-URL:https://surjsantaclaracounty.org/calendar/2026/11/20/re-entry-outreach
-END:VEVENT
-BEGIN:VEVENT
-UID:a51e2a8980f5@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T033000Z
-DTEND:20261119T053000Z
-SUMMARY:Wealth Redistribution and Finance Working Group Meeting (Zoom)
-DESCRIPTION:[MUTUAL AID] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/2/19/wealth-redistribution-and-finance-working-group-meeting-h7rpt-epx4p-z9zmp-rzfzj-enf2y-3nl6e-wf7m8-ab3wz-8yzfr-hg43y-g698r-xwt8n-7nsfm-6wes5-w3n5j-4dlfd
-URL:https://surjsantaclaracounty.org/calendar/2025/2/19/wealth-redistribution-and-finance-working-group-meeting-h7rpt-epx4p-z9zmp-rzfzj-enf2y-3nl6e-wf7m8-ab3wz-8yzfr-hg43y-g698r-xwt8n-7nsfm-6wes5-w3n5j-4dlfd
-END:VEVENT
-BEGIN:VEVENT
-UID:f381787d7807@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T023000Z
-DTEND:20261117T043000Z
+UID:c1440fe05096@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261222T023000Z
+DTEND:20261222T043000Z
 SUMMARY:SURJ Coordinating Committee
-DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/2/17/surj-decarceration-amp-care-first-strategy-squad-nlxam-xldwj-2kj6x-nkmsm-5l3fc-2jc8e-mdjhf-dcj6s-76an7-79nby-demfw-krz9s-ertdz-glt7c-cy26m-br994
-URL:https://surjsantaclaracounty.org/calendar/2025/2/17/surj-decarceration-amp-care-first-strategy-squad-nlxam-xldwj-2kj6x-nkmsm-5l3fc-2jc8e-mdjhf-dcj6s-76an7-79nby-demfw-krz9s-ertdz-glt7c-cy26m-br994
+DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/2/17/surj-decarceration-amp-care-first-strategy-squad-nlxam-xldwj-2kj6x-nkmsm-5l3fc-2jc8e-mdjhf-dcj6s-76an7-79nby-demfw-krz9s-ertdz-glt7c-cy26m-br994-xszdc
+URL:https://surjsantaclaracounty.org/calendar/2025/2/17/surj-decarceration-amp-care-first-strategy-squad-nlxam-xldwj-2kj6x-nkmsm-5l3fc-2jc8e-mdjhf-dcj6s-76an7-79nby-demfw-krz9s-ertdz-glt7c-cy26m-br994-xszdc
 END:VEVENT
 BEGIN:VEVENT
-UID:99ba1366c6de@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T010000Z
-DTEND:20261117T030000Z
-SUMMARY:Rapid Response Legal Observer Training  (Copy)
-DESCRIPTION:[KNOW UR RIGHTS] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2026/11/4/rapid-response-legal-observer-training-4mp5h
-URL:https://surjsantaclaracounty.org/calendar/2026/11/4/rapid-response-legal-observer-training-4mp5h
-END:VEVENT
-BEGIN:VEVENT
-UID:e1a1c00abcf3@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261218T230000Z
-DTEND:20261219T010000Z
+UID:a6e0da6c34c7@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
 SUMMARY:Re-entry Outreach
 LOCATION:151 West Mission Street
 DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2026/11/20/re-entry-outreach-awtbk
 URL:https://surjsantaclaracounty.org/calendar/2026/11/20/re-entry-outreach-awtbk
 END:VEVENT
 BEGIN:VEVENT
+UID:ff93f3c809d4@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T033000Z
+DTEND:20261217T053000Z
+SUMMARY:Wealth Redistribution and Finance Working Group Meeting (Zoom)
+DESCRIPTION:[MUTUAL AID] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/2/19/wealth-redistribution-and-finance-working-group-meeting-h7rpt-epx4p-z9zmp-rzfzj-enf2y-3nl6e-wf7m8-ab3wz-8yzfr-hg43y-g698r-xwt8n-7nsfm-6wes5-w3n5j-4dlfd-284je
+URL:https://surjsantaclaracounty.org/calendar/2025/2/19/wealth-redistribution-and-finance-working-group-meeting-h7rpt-epx4p-z9zmp-rzfzj-enf2y-3nl6e-wf7m8-ab3wz-8yzfr-hg43y-g698r-xwt8n-7nsfm-6wes5-w3n5j-4dlfd-284je
+END:VEVENT
+BEGIN:VEVENT
+UID:2bcd54d8cbf8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261215T030000Z
+DTEND:20261215T050000Z
+SUMMARY:SURJ Art & Culture Working Group IN PERSON
+DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2026/3/9/surj-art-amp-culture-working-group-in-person-yjpnn-fr23h-cjd97-h9tem-wp5hn-hj4xy-r22zm-lgp94
+URL:https://surjsantaclaracounty.org/calendar/2026/3/9/surj-art-amp-culture-working-group-in-person-yjpnn-fr23h-cjd97-h9tem-wp5hn-hj4xy-r22zm-lgp94
+END:VEVENT
+BEGIN:VEVENT
+UID:9b0d05d91526@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261210T030000Z
+DTEND:20261210T050000Z
+SUMMARY:SURJ Dialogue: Unpacking our Whiteness (Zoom)
+DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/2/26/surj-dialogue-unpacking-our-whiteness-zoom-84ted-38p68-937rc-nxc5m-ml4kd-a2g74-mabpx-b63aa-zz5hw-nhtfz-ds6fp-7md3s-r9tjk-agxwg-7fjkp-dl4jj-jel2x-gt7wf
+URL:https://surjsantaclaracounty.org/calendar/2025/2/26/surj-dialogue-unpacking-our-whiteness-zoom-84ted-38p68-937rc-nxc5m-ml4kd-a2g74-mabpx-b63aa-zz5hw-nhtfz-ds6fp-7md3s-r9tjk-agxwg-7fjkp-dl4jj-jel2x-gt7wf
+END:VEVENT
+BEGIN:VEVENT
 UID:2bbada8fcbfa@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:More the Merrier Art Event - Closing Reception
@@ -317,205 +221,27 @@ DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracoun
 URL:https://surjsantaclaracounty.org/calendar/2026/11/6/more-the-merrier-art-event-pflse
 END:VEVENT
 BEGIN:VEVENT
-UID:ff98c3635158@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T173000Z
-DTEND:20261115T193000Z
+UID:25a562dca973@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261203T020000Z
+DTEND:20261203T040000Z
+SUMMARY:SURJ General Membership Meeting
+LOCATION:Urban Sanctuary
+DESCRIPTION:[MEETING] — SURJ Santa Clara County — https://surjsantaclaracounty.org/calendar/2025/9/3/surj-general-membership-meeting-aw9yx-8r6m3-d458k-9kyr9-sgfft-nzaa9-tswap-r5kxp-9yy4l-k5lk5-ywtp5-x6an6-h3wbl
+URL:https://surjsantaclaracounty.org/calendar/2025/9/3/surj-general-membership-meeting-aw9yx-8r6m3-d458k-9kyr9-sgfft-nzaa9-tswap-r5kxp-9yy4l-k5lk5-ywtp5-x6an6-h3wbl
+END:VEVENT
+BEGIN:VEVENT
+UID:17d6c84acccc@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T173000Z
+DTEND:20261122T193000Z
 SUMMARY:Community Kitchen- San Jose Food Not Bombs
 LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[MUTUAL AID] — San Jose Peace & Justice Center — (Every Sunday) — A space for anyone to help cook some of our staple dishes for our Sunday serve! No prior sign up or experience needed\; feel free to come on through\, ready and willing to learn or even show your creativity for meal planning!\n (Subject to move indoors depending on weather and cente
 END:VEVENT
 BEGIN:VEVENT
-UID:4110d2a470f6@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T220000Z
-DTEND:20261116T000000Z
-SUMMARY:San Jose Food Not Bombs Serve
-LOCATION:St. James Park N 2nd St &\, E St James St\, San Jose  CA 95112 USA
-DESCRIPTION:[MUTUAL AID] — San Jose Peace & Justice Center — (Every Sunday) — Join us for our weekly serve every Sunday at 2 PM at St. James Park in San Jose! We will be distributing food\, hygiene\, and clothing to our unhoused a lower income members. All are welcome! Everyone has something to contribute no matter ones experience. You can find us next to th
-END:VEVENT
-BEGIN:VEVENT
-UID:57e95426fa4f@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T230000Z
-DTEND:20261116T010000Z
-SUMMARY:No Rest Until Liberation
-LOCATION:Window on the Bay Park 717 Del Monte Ave\, Monterey  CA 93940 United States
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — Palestine Solidarity Vigil/ Protest ongoing uninterrupted nearly three years bringing attention to the massacres and forced displacement 80 years ago\, the illegal\, brutal occupation for nearly 60 years and today's Palestinian Genocide by Israel with Western enablement. (Did you k
-END:VEVENT
-BEGIN:VEVENT
-UID:85a93b9ca075@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T010000Z
-DTEND:20261117T030000Z
-SUMMARY:NO CLASS: Yoga for Activists with Sharat
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — NO CLASS\n\nJoin us for relaxation and enjoy our class YOGA FOR ACTIVISTS with Sharat Lin\, RYT (Registered Yoga Teacher) at the San Jose Peace and Justice Center.\n\n Burnout and lack of attention to self-care is a common problem among social justice activists. So we created this cla
-END:VEVENT
-BEGIN:VEVENT
-UID:46f5c33b9696@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T020000Z
-DTEND:20261117T040000Z
-SUMMARY:Self Defense Group
-LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
-END:VEVENT
-BEGIN:VEVENT
-UID:cad9a9a8b310@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T190000Z
-DTEND:20261117T210000Z
-SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION
-LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
-END:VEVENT
-BEGIN:VEVENT
-UID:aabb99913a63@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T020000Z
-DTEND:20261118T040000Z
-SUMMARY:Citizens' Climate Lobby - Silicon Valley South Chapter Meeting
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
-END:VEVENT
-BEGIN:VEVENT
-UID:006dc417ef61@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T020000Z
-DTEND:20261119T040000Z
-SUMMARY:Self Defense Group (see description)
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Thursday) — Inclusive free self defense training from 6 pm to 8 pm Wednesday evenings starting January 15th.\nTraining is conducted with a philosophy of non-violence\, focusing on how to counter attacks with movement\, compliance\, and control.\nThis is a 3 month trial with limited training space
-END:VEVENT
-BEGIN:VEVENT
-UID:75b79a9ae0aa@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T023000Z
-DTEND:20261119T043000Z
-SUMMARY:Food Not Bombs San Jose Midweek Community Kitchen
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[MUTUAL AID] — San Jose Peace & Justice Center — (Every Thursday) — Join Food Not Bombs San Jose as we prepare food for our unhoused as well as low and fixed income neighbors! The Midweek Community Kitchen begins at 6:30 PM and runs until 9 PM. Come by to help out and build solidarity!\n\nContact: Kyle Short\nEmail: sjfoodnotbombs@proton.me\n\nLocatio
-END:VEVENT
-BEGIN:VEVENT
-UID:8eb50fcfb7d2@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T190000Z
-DTEND:20261119T210000Z
-SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION
-LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Thursday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
-END:VEVENT
-BEGIN:VEVENT
-UID:f6bc553920f8@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T010000Z
-DTEND:20261120T030000Z
-SUMMARY:Albany & El Cerrito for Palestine - Human Billboard for Gaza
-LOCATION:El Cerrito Plaza Corner of San Pablo & Carlson\, El Cerrito  CA 94530 United States
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Friday) — Human Billboard for Gaza – Thursday\, 5 PM @ El Cerrito Plaza\, San Pablo & Carlson. East Bay communities are taking a stand: demanding an end to the genocide in Gaza and U.S. complicity. With banners\, flags\, and bodies in the streets\, the message is clear: Gaza is not fo
-END:VEVENT
-BEGIN:VEVENT
-UID:6003d49e213c@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T030000Z
-DTEND:20261120T050000Z
-SUMMARY:"The Scratch"
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Friday) — Community music jam -\nBring an instrument\, your voice\, a poem\, or just yourself and we will all make some music together. Instagram: @thescratchsj\n\nContact: Aidan Rauh\nEmail: aidan.rauh@sjsu.edu
-END:VEVENT
-BEGIN:VEVENT
-UID:d18aaf337789@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T180000Z
-DTEND:20261120T200000Z
-SUMMARY:SBCLT Team Meeting
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Contact: Laura Diaz Tovar\nEmail: laura@southbayclt.org\nPhone: 6504958939\n\nLocation:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
-END:VEVENT
-BEGIN:VEVENT
-UID:efe24b723f8a@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T010000Z
-DTEND:20261121T030000Z
-SUMMARY:Weekly HONK FOR PEACE vigil
-LOCATION:in front of MLK Library 4rh and San Fernando\, San Jose 
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Location:\n\nin front of MLK Library\n4rh and San Fernando\nSan Jose
-END:VEVENT
-BEGIN:VEVENT
-UID:6c95bceeb329@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T020000Z
-DTEND:20261121T040000Z
-SUMMARY:Transgender Day of Remembrance
-LOCATION:St. James Park San Jose 
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Join San Jose People's Pride on November 20th to honor Transgender Day of Remembrance in downtown San Jose. We will be having a candlelight vigil in memorial of transgender people who have been made victims of transphobic oppression. We will be meeting on the corner of St. James
-END:VEVENT
-BEGIN:VEVENT
-UID:e64a44bb9dcc@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T023000Z
-DTEND:20261121T043000Z
-SUMMARY:Art for Everyone
-LOCATION:San Jose Peace and Justice Center Rm 101 48 South 7th Street Room 101\, San Jose  CA 95112 USA
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Contact: Elin Lennox\nEmail: elin.lennox@gmail.com\n\nLocation:\n\nSan Jose Peace and Justice Center Rm 101\n48 South 7th Street Room 101\nSan Jose CA 95112 USA
-END:VEVENT
-BEGIN:VEVENT
-UID:6a9f425f14d1@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T170000Z
-DTEND:20261121T190000Z
-SUMMARY:Garden Day
-LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Come join San Jose Food Not Bombs\, South Bay Mutual Aid\, and Silicon Valley DSA Mutual Aid Working group for a garden and build day this Saturday at the San Jose Peace and Justice Center (SJPJC)! We will be moving soil\, planting plants\, garden maintenance\, and working on the drip
-END:VEVENT
-BEGIN:VEVENT
-UID:fe027ea4c7d0@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-SUMMARY:Bay Area Mobilization: Stop Arming Israel-End War On Iran
-LOCATION:Embarcadero Plaza 1 Market Street\, San Francisco  CA 94105
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — THE PEOPLE HAVE SPOKEN:\nThe struggle for Palestine is inseparable from the global struggle against racism\, exploitation\, and all forms of oppression.  Join us in solidarity with the global week of action called by Palestinian workers to Boycott\, Divest\, and Sanction Apartheid Isr
-END:VEVENT
-BEGIN:VEVENT
-UID:708f416f4580@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T220000Z
-DTEND:20261122T000000Z
-SUMMARY:SET-UP Really Really Free Market
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
-END:VEVENT
-BEGIN:VEVENT
-UID:115b73dc6fae@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T233000Z
-DTEND:20261122T013000Z
-SUMMARY:Really Really Free Market
-LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Join Silicon Valley DSA and South Bay Mutual Aid for a really really free market event in the Peace and Justice Center parking lot. We'll have cleaning supplies\, clothes\, children's toys\, fire preparedness kits\, and more available so that people can take what they need\, for free.
-END:VEVENT
-BEGIN:VEVENT
-UID:56aa2c371b84@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261122T003000Z
-DTEND:20261122T023000Z
-SUMMARY:FNB General Meeting
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
-END:VEVENT
-BEGIN:VEVENT
-UID:df2576b5d682@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261122T010000Z
-DTEND:20261122T030000Z
-SUMMARY:CPUSA General Meeting
-LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
-DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Contact: Alexander Mao\nEmail: sanjose@cpusa.org\nPhone: 4087713245\n\nLocation:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
-END:VEVENT
-BEGIN:VEVENT
 UID:66dd0722c048@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261122T213000Z
 DTEND:20261122T233000Z
 SUMMARY:South Bay Tech Workers Organizing Meeting
@@ -523,8 +249,26 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
 END:VEVENT
 BEGIN:VEVENT
+UID:ccce12e9870c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T220000Z
+DTEND:20261123T000000Z
+SUMMARY:San Jose Food Not Bombs Serve
+LOCATION:St. James Park N 2nd St &\, E St James St\, San Jose  CA 95112 USA
+DESCRIPTION:[MUTUAL AID] — San Jose Peace & Justice Center — (Every Sunday) — Join us for our weekly serve every Sunday at 2 PM at St. James Park in San Jose! We will be distributing food\, hygiene\, and clothing to our unhoused a lower income members. All are welcome! Everyone has something to contribute no matter ones experience. You can find us next to th
+END:VEVENT
+BEGIN:VEVENT
+UID:1d6710fe89f3@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T230000Z
+DTEND:20261123T010000Z
+SUMMARY:No Rest Until Liberation
+LOCATION:Window on the Bay Park 717 Del Monte Ave\, Monterey  CA 93940 United States
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — Palestine Solidarity Vigil/ Protest ongoing uninterrupted nearly three years bringing attention to the massacres and forced displacement 80 years ago\, the illegal\, brutal occupation for nearly 60 years and today's Palestinian Genocide by Israel with Western enablement. (Did you k
+END:VEVENT
+BEGIN:VEVENT
 UID:955e2a447f3b@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261122T234500Z
 DTEND:20261123T014500Z
 SUMMARY:Setup for Mending and Upcycling Event
@@ -533,7 +277,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — 
 END:VEVENT
 BEGIN:VEVENT
 UID:c591b63e61df@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261123T003000Z
 DTEND:20261123T023000Z
 SUMMARY:Mending and Upcycling Event
@@ -541,8 +285,17 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Monday) — Join us at our monthly relaxing hangout space every 4th Sunday from 4-7 PM and work with clothes\, fabrics\, and creative projects with the swap community! All supplies provided and all levels welcome. There will be volunteers available to help you! \n \n Masks required and provided
 END:VEVENT
 BEGIN:VEVENT
+UID:4c4b725b1782@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261123T020000Z
+DTEND:20261123T040000Z
+SUMMARY:Trans Day of Remembrance
+LOCATION:St James Park N 2nd St & E St James\, San Jose  California 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Help us prepare for this year’s SJ People’s Pride TDOR event by making art we will have at the vigil on Sunday. Supplies provided\nEmail: peoplespride.sj@gmail.com\n\nLocation:\n\nSt James Park\nN 2nd St & E St James\nSan Jose California 95112
+END:VEVENT
+BEGIN:VEVENT
 UID:cd346e97da92@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261123T033000Z
 DTEND:20261123T053000Z
 SUMMARY:Teardown for Mending and Upcycling Event
@@ -551,7 +304,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Monday) — 
 END:VEVENT
 BEGIN:VEVENT
 UID:6eb454486fa4@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T000000Z
 DTEND:20261124T020000Z
 SUMMARY:Floor cleaning
@@ -560,7 +313,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) —
 END:VEVENT
 BEGIN:VEVENT
 UID:8676b1818088@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T010000Z
 DTEND:20261124T030000Z
 SUMMARY:Yoga for Activists with Sharat
@@ -568,8 +321,107 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) — Join us for relaxation and enjoy our class YOGA FOR ACTIVISTS with Sharat Lin\, RYT (Registered Yoga Teacher) at the San Jose Peace and Justice Center.\n\n Burnout and lack of attention to self-care is a common problem among social justice activists. So we created this class to reac
 END:VEVENT
 BEGIN:VEVENT
+UID:de7c2802019a@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261124T020000Z
+DTEND:20261124T040000Z
+SUMMARY:Self Defense Group
+LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7e17ae8bb9@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261124T190000Z
+DTEND:20261124T210000Z
+SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION
+LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Tuesday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
+END:VEVENT
+BEGIN:VEVENT
+UID:da5242f830ec@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T010000Z
+DTEND:20261125T030000Z
+SUMMARY:FRSO San Jose - Turning Sign-ups Into Action
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — In-person Webinar Watch-Party\n After the success of the FRSO Fall 2026 membership drive\, what comes next? How do we use this momentum to build up the people's movements\, raise our level of organization and struggle\, and take big steps towards building a revolutionary organization
+END:VEVENT
+BEGIN:VEVENT
+UID:61073cf60886@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T020000Z
+DTEND:20261126T040000Z
+SUMMARY:Self Defense Group (see description)
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Thursday) — Inclusive free self defense training from 6 pm to 8 pm Wednesday evenings starting January 15th.\nTraining is conducted with a philosophy of non-violence\, focusing on how to counter attacks with movement\, compliance\, and control.\nThis is a 3 month trial with limited training space
+END:VEVENT
+BEGIN:VEVENT
+UID:c1d5e0a0661c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T023000Z
+DTEND:20261126T043000Z
+SUMMARY:Food Not Bombs San Jose Midweek Community Kitchen
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[MUTUAL AID] — San Jose Peace & Justice Center — (Every Thursday) — Join Food Not Bombs San Jose as we prepare food for our unhoused as well as low and fixed income neighbors! The Midweek Community Kitchen begins at 6:30 PM and runs until 9 PM. Come by to help out and build solidarity!\n\nContact: Kyle Short\nEmail: sjfoodnotbombs@proton.me\n\nLocatio
+END:VEVENT
+BEGIN:VEVENT
+UID:8a59332e8215@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T120000Z
+DTEND:20261126T140000Z
+SUMMARY:Annual Alcatraz Indigenous Peoples Sunrise Ceremony 2026
+LOCATION:Peir 33 boat to Alcatraz Island Embarcadero\, San Francisco  CA 94133
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Alcatraz Island. SF or live on KPFA: All community members are welcome to join in commemorating the 1969-71 Alcatraz Occupation by the Indians of All Tribes activists that sparked the national and international Indigenous Peoples’ movements for justice\, rights and truth in
+END:VEVENT
+BEGIN:VEVENT
+UID:4be58a80f2e8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261127T010000Z
+DTEND:20261127T030000Z
+SUMMARY:Albany & El Cerrito for Palestine - Human Billboard for Gaza
+LOCATION:El Cerrito Plaza Corner of San Pablo & Carlson\, El Cerrito  CA 94530 United States
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Friday) — Human Billboard for Gaza – Thursday\, 5 PM @ El Cerrito Plaza\, San Pablo & Carlson. East Bay communities are taking a stand: demanding an end to the genocide in Gaza and U.S. complicity. With banners\, flags\, and bodies in the streets\, the message is clear: Gaza is not fo
+END:VEVENT
+BEGIN:VEVENT
+UID:13ee75ff6dc1@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T010000Z
+DTEND:20261128T030000Z
+SUMMARY:Immigrant Rights Canvas
+LOCATION:Milpitas Farmers� Market 882 Great Mall Dr\, Milpitas  CA 95035 United States of America
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — ?ICE has been for weeks terrorizing our community members at the Elmwood Jail. Join the Silicon Valley DSA as we work to inform community members of their rights if approached by ICE and ask business to hang the Rapid Response Network poster.\n\nContact: Silicon Valley DSA\nEmail: i
+END:VEVENT
+BEGIN:VEVENT
+UID:fe4d9edf87b9@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T010000Z
+DTEND:20261128T030000Z
+SUMMARY:Weekly HONK FOR PEACE vigil
+LOCATION:in front of MLK Library 4rh and San Fernando\, San Jose 
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Location:\n\nin front of MLK Library\n4rh and San Fernando\nSan Jose
+END:VEVENT
+BEGIN:VEVENT
+UID:d0c9e48bd987@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T023000Z
+DTEND:20261128T043000Z
+SUMMARY:Art for Everyone
+LOCATION:San Jose Peace and Justice Center Rm 101 48 South 7th Street Room 101\, San Jose  CA 95112 USA
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Contact: Elin Lennox\nEmail: elin.lennox@gmail.com\n\nLocation:\n\nSan Jose Peace and Justice Center Rm 101\n48 South 7th Street Room 101\nSan Jose CA 95112 USA
+END:VEVENT
+BEGIN:VEVENT
+UID:b5c742068ef8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T170000Z
+DTEND:20261128T190000Z
+SUMMARY:Garden Day
+LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) — Come join San Jose Food Not Bombs\, South Bay Mutual Aid\, and Silicon Valley DSA Mutual Aid Working group for a garden and build day this Saturday at the San Jose Peace and Justice Center (SJPJC)! We will be moving soil\, planting plants\, garden maintenance\, and working on the drip
+END:VEVENT
+BEGIN:VEVENT
 UID:0c31e38da218@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261128T190000Z
 DTEND:20261128T210000Z
 SUMMARY:Palestine Winter Market
@@ -578,7 +430,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — In honor of the Int
 END:VEVENT
 BEGIN:VEVENT
 UID:cd2b9f1cdfe2@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261128T230000Z
 DTEND:20261129T010000Z
 SUMMARY:CSO Guillermo Reyes Fundraiser
@@ -587,7 +439,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Come join CSO in ra
 END:VEVENT
 BEGIN:VEVENT
 UID:6d8f10e88e62@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261129T170000Z
 DTEND:20261129T190000Z
 SUMMARY:Baked Goods Not Bombs
@@ -596,7 +448,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — 
 END:VEVENT
 BEGIN:VEVENT
 UID:46c696e71bd3@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261129T200000Z
 DTEND:20261129T220000Z
 SUMMARY:SJAW General Meeting
@@ -605,7 +457,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Contact: Philip Ngu
 END:VEVENT
 BEGIN:VEVENT
 UID:ca0c0f5e4d74@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261129T213000Z
 DTEND:20261129T233000Z
 SUMMARY:SJCAT: Meeting
@@ -613,8 +465,17 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Contact: CSO San Jos�\nEmail: sanjosecsorg@gmail.com\n\nLocation:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
 END:VEVENT
 BEGIN:VEVENT
+UID:3e5853eff698@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261129T230000Z
+DTEND:20261130T010000Z
+SUMMARY:U.S. Out of the Philippines: Pax Silica Educational
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — PILAK will be holding an educational regarding the recent Pax Silica deal.\n\nContact: Philip Nguyen\nEmail: sanjoseagainstwar@gmail.com\nPhone: 4083389558\n\nLocation:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
+END:VEVENT
+BEGIN:VEVENT
 UID:3b60d9e8cc06@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261202T030000Z
 DTEND:20261202T050000Z
 SUMMARY:South Bay Queer Solidarity meeting
@@ -622,8 +483,16 @@ LOCATION:San Jose Peace and Justice Center Rm 101 48 South 7th Street Room 101\,
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Location:\n\nSan Jose Peace and Justice Center Rm 101\n48 South 7th Street Room 101\nSan Jose CA 95112 USA
 END:VEVENT
 BEGIN:VEVENT
+UID:40d1153b7bda@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261204T030000Z
+DTEND:20261204T050000Z
+SUMMARY:"The Scratch"
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Friday) — Community music jam -\nBring an instrument\, your voice\, a poem\, or just yourself and we will all make some music together. Instagram: @thescratchsj\n\nContact: Aidan Rauh\nEmail: aidan.rauh@sjsu.edu
+END:VEVENT
+BEGIN:VEVENT
 UID:b6d415734345@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:Bay Area Bands & Artists Against Genocide Fundraiser
@@ -631,8 +500,17 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Join us to celebrate the one year anniversary of our radical\, anti-genocidal collective at the San Jose Peace & Justice Center on Friday\, December 4 from 6:30 - 10PM. We will be holding an open mic with appearances from local artists\, followed by a DJ dance parry to fundraise
 END:VEVENT
 BEGIN:VEVENT
+UID:843b29fa1e36@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:SBCLT End of Year Arts and Crafts General Meeting
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
+END:VEVENT
+BEGIN:VEVENT
 UID:7c950fdc09a8@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION
@@ -641,7 +519,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) �
 END:VEVENT
 BEGIN:VEVENT
 UID:697a8c3cda37@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:American Doctor Film Screen and Q&A with Dr. Feroze Sidhwa
@@ -650,7 +528,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — AACC invites you to
 END:VEVENT
 BEGIN:VEVENT
 UID:3490fec87312@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261208T023000Z
 DTEND:20261208T043000Z
 SUMMARY:Collins / SJPJC Board meeting
@@ -658,8 +536,17 @@ LOCATION:San Jose Peace and Justice Center Rm 101 48 South 7th Street Room 101\,
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Location:\n\nSan Jose Peace and Justice Center Rm 101\n48 South 7th Street Room 101\nSan Jose CA 95112 USA
 END:VEVENT
 BEGIN:VEVENT
+UID:990e03f2aa1c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261210T190000Z
+DTEND:20261210T210000Z
+SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION
+LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Thursday) — Location:\n\nSan Jose Peace & Justice Center Parking Lot\n48 S. 7th Street\nSan Jose CA 95112
+END:VEVENT
+BEGIN:VEVENT
 UID:050c77f42752@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:SJPJC Volunteer Meeting
@@ -668,7 +555,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Saturday) �
 END:VEVENT
 BEGIN:VEVENT
 UID:ed67bba6e81d@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
 SUMMARY:Volunteer Setup for SJ Clothing Swap
@@ -677,7 +564,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — SETUP for the SJ Cl
 END:VEVENT
 BEGIN:VEVENT
 UID:d757838cf631@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261213T210000Z
 DTEND:20261213T230000Z
 SUMMARY:San Jose Clothing Swap
@@ -686,7 +573,7 @@ DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Follow us on instag
 END:VEVENT
 BEGIN:VEVENT
 UID:5d4fe9ef69c3@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Volunteer Teardown for SJ Clothing Swap
@@ -694,16 +581,43 @@ LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — TEARDOWN for SJ Clothing Swap - reach out to us (sjclothingswap@gmail.com) if you would like to volunteer!\nEmail: sjclothingswap@gmail.com\nPhone: 669-244-4838\n\nMore Info: https://bit.ly/sjclothingswap\n\nLocation:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 9511
 END:VEVENT
 BEGIN:VEVENT
-UID:ff2c7dca4701@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261218T030000Z
-DTEND:20261218T050000Z
+UID:42ee5522fc0c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261218T020000Z
+DTEND:20261218T040000Z
 SUMMARY:Disability Justice Group Get-Together
 DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Community music jam -\nBring an instrument\, your voice\, a poem\, or just yourself and we will all make some music together. Instagram: @thescratchsj\n\nContact: Aidan Rauh\nEmail: aidan.rauh@sjsu.edu
 END:VEVENT
 BEGIN:VEVENT
+UID:87610ccab8c3@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:SET-UP Really Really Free Market
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
+END:VEVENT
+BEGIN:VEVENT
+UID:504a16c9069e@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T233000Z
+DTEND:20261220T013000Z
+SUMMARY:Really Really Free Market
+LOCATION:San Jose Peace & Justice Center Parking Lot 48 S. 7th Street\, San Jose  CA 95112
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — Join Silicon Valley DSA and South Bay Mutual Aid for a really really free market event in the Peace and Justice Center parking lot. We'll have cleaning supplies\, clothes\, children's toys\, fire preparedness kits\, and more available so that people can take what they need\, for free.
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2ced438291@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:FNB General Meeting
+LOCATION:San Jose Peace and Justice Center 48 S. 7th Street\, San Jose  CA 95112 US
+DESCRIPTION:[ACTION] — San Jose Peace & Justice Center — (Every Sunday) — Location:\n\nSan Jose Peace and Justice Center\n48 S. 7th Street\nSan Jose CA 95112 US
+END:VEVENT
+BEGIN:VEVENT
 UID:da0b654d9da4@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Tombstone Painting - outdoor NO PARKING IN BACKYARD DURING PAINTING SESSION

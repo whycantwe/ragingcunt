@@ -6,47 +6,28 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — Davis
 X-WR-CALDESC:Real local organizing in Davis\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
-UID:ec9d5baf2a2b@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:Auburn Fridays for the Future
-LOCATION:Auburn City Hall
-DESCRIPTION:[MUTUAL AID] — California Democratic Party — (Recurring) — JOIN us for FRIDAYS FOR THE FUTURE\n\nCome join us to bring awareness to the climate crisis.  We demonstrate from 12:00 to 1:00 every Friday in front of :\nAuburn City Hall\n1225 Lincoln Way\nAuburn\, CA — https://www.mobilize.us/indivisibleyolo/event/597102/
-URL:https://www.mobilize.us/indivisibleyolo/event/597102/
-END:VEVENT
-BEGIN:VEVENT
-UID:7f7d2b9e13ee@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T180000Z
-DTEND:20261120T200000Z
-SUMMARY:AADC Coffee and Conversation
-DESCRIPTION:[MEETING] — California Democratic Party — (Recurring) — You're Invited!  Coffee & Conversation Political Meetup\n\nJoin us for a relaxing and stimulating Coffee & Conversation political meetup! We look forward to seeing you and hearing what's on your mind.  Join us on Friday from from 10:00 to 1:00.\n\nWhether you're deeply involved in lo — https://www.mobilize.us/indivisibleyolo/event/748509/
-URL:https://www.mobilize.us/indivisibleyolo/event/748509/
-END:VEVENT
-BEGIN:VEVENT
-UID:a6a56aaa8dff@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261209T020000Z
-DTEND:20261209T040000Z
-SUMMARY:Placer Action Network Monthly Meeting (In-Person)
-LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[MEETING] — California Democratic Party — Join members of Placer Action Network on the 2nd Tuesday of each month as we take action to elect Democrats in Placer County up and down the ballot.\n\nIn-person meetings will take place in February\, April\, June\, August\, October\, and December. In-person meetings will start with soc — https://www.mobilize.us/indivisibleyolo/event/751559/
-URL:https://www.mobilize.us/indivisibleyolo/event/751559/
-END:VEVENT
-BEGIN:VEVENT
-UID:75ae342cbc24@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T010000Z
-DTEND:20261119T030000Z
+UID:9995bfbc70b1@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T010000Z
+DTEND:20261217T030000Z
 SUMMARY:Woodland Activist Circle Monthly Meeting
 LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[MEETING] — Indivisible Yolo — (Recurring) — Join local activists to take action for change! Fight the Trump regime by joining our Woodland Activist Circle. — https://www.mobilize.us/indivisibleyolo/event/774543/
+DESCRIPTION:[MEETING] — Indivisible Yolo — Join local activists to take action for change! Fight the Trump regime by joining our Woodland Activist Circle. — https://www.mobilize.us/indivisibleyolo/event/774543/
 URL:https://www.mobilize.us/indivisibleyolo/event/774543/
 END:VEVENT
 BEGIN:VEVENT
+UID:4acd134e0f46@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261123T170000Z
+DTEND:20261123T190000Z
+SUMMARY:WSAC Monday Morning Visibility Brigade
+LOCATION:Harbor Blvd. Highway 50 Overpass
+DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — Demonstrate with the West Sacramento Action Circle Banner Brigade and share the message of RESISTANCE!\nMondays at 9:00 a.m. on the Harbor Blvd. at Highway 50 Overpass\nOur giant banner displays a timely message to:\n    *Remind the public of our country’s current crisis\n    *Sugges — https://www.mobilize.us/indivisibleyolo/event/810047/
+URL:https://www.mobilize.us/indivisibleyolo/event/810047/
+END:VEVENT
+BEGIN:VEVENT
 UID:cad4104cd271@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261203T003000Z
 DTEND:20261203T023000Z
 SUMMARY:Disappeared in America Visibility Event - Davis (1st Wednesday)
@@ -55,10 +36,10 @@ DESCRIPTION:[ACTION] — Indivisible Yolo — In America\, the government doesn�
 URL:https://www.mobilize.us/indivisibleyolo/event/816339/
 END:VEVENT
 BEGIN:VEVENT
-UID:a90a68406295@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T000000Z
-DTEND:20261119T020000Z
+UID:8b5893a27728@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T000000Z
+DTEND:20261126T020000Z
 SUMMARY:WSAC Wednesday Afternoon Visibility Brigade
 LOCATION:This event’s address is private. Sign up for more details
 DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — Join the WSAC Visibility Brigade each Wednesday afternoon to make VISIBLE our opposition to the endless corruption\, incompetence\, and immorality of the current regime. We display messages to commuters that aim to ACTIVATE\, WAKE-UP\, and EMPATHIZE. Hundreds of people will see our m — https://www.mobilize.us/indivisibleyolo/event/855760/
@@ -66,7 +47,7 @@ URL:https://www.mobilize.us/indivisibleyolo/event/855760/
 END:VEVENT
 BEGIN:VEVENT
 UID:09e18d1d20c1@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261202T160000Z
 DTEND:20261202T180000Z
 SUMMARY:Disappeared in America Visibility Event - West Sacramento (1st Wednesday)
@@ -76,7 +57,7 @@ URL:https://www.mobilize.us/indivisibleyolo/event/877694/
 END:VEVENT
 BEGIN:VEVENT
 UID:33b8a6e2f4dd@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261203T003000Z
 DTEND:20261203T023000Z
 SUMMARY:Disappeared in America Visibility Event - Woodland (1st Wednesday)
@@ -85,129 +66,51 @@ DESCRIPTION:[ACTION] — Indivisible Yolo — In America\, the government doesn�
 URL:https://www.mobilize.us/indivisibleyolo/event/877695/
 END:VEVENT
 BEGIN:VEVENT
-UID:2b5bbf6017e1@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T023000Z
-DTEND:20261120T043000Z
-SUMMARY:Democratic Club of Lincoln Monthly Meeting
-LOCATION:Kilaga Springs Lodge
-DESCRIPTION:[MEETING] — California Democratic Party — Our monthly meetings are held at Kilaga Springs Presentation Hall\, Sun City Lincoln Hills. 1167 Sun City Blvd\, Lincoln\, CA 95648 on the 3rd Thursday of the month.\n\nSocial time starts at 6:30 pm with cookies\, coffee and water. The meeting begins promptly at 7:00 pm\, featuring a sp — https://www.mobilize.us/indivisibleyolo/event/878136/
-URL:https://www.mobilize.us/indivisibleyolo/event/878136/
-END:VEVENT
-BEGIN:VEVENT
-UID:850f40fe4ade@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261204T014500Z
-DTEND:20261204T034500Z
-SUMMARY:Auburn Area Democratic Club Monthly Meeting
-LOCATION:Auburn City Hall\, Rose Room
-DESCRIPTION:[MEETING] — California Democratic Party — (Recurring) — Join us to socialize with pizza and drinks ($5 for one slice and $9 for two) in the Rose Room at Auburn City Hall\, 1225 Lincoln Way\, starting at 5:45. \n\nThe meeting will start at 6:30 and conclude by 8:00. Bring your ideas\, your energy\, and a friend!\n\nAre you planning to enjoy Pi — https://www.mobilize.us/indivisibleyolo/event/879900/
-URL:https://www.mobilize.us/indivisibleyolo/event/879900/
-END:VEVENT
-BEGIN:VEVENT
-UID:aefb50ddf9b8@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T180000Z
-DTEND:20261118T200000Z
-SUMMARY:Sierra College Voter Registration
-LOCATION:Sierra College
-DESCRIPTION:[ACTION] — California Democratic Party — We are an upbeat\, positive\, non-confrontational team.  We use surveys to engage students.  This "hook" provides us with the opportunity to talk to students and find out if they are registered to vote.  It also gives us the opportunity to educate students and find out what their p — https://www.mobilize.us/indivisibleyolo/event/1004483/
-URL:https://www.mobilize.us/indivisibleyolo/event/1004483/
-END:VEVENT
-BEGIN:VEVENT
-UID:f90d305d7ded@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T160000Z
-DTEND:20261118T180000Z
+UID:0c930760a249@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T160000Z
+DTEND:20261125T180000Z
 SUMMARY:WSAC Wednesday Morning Visibility Brigade
 LOCATION:This event’s address is private. Sign up for more details
 DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — Join the WSAC Visibility Brigade each Wednesday morning to make VISIBLE our opposition to the endless corruption\, incompetence\, and immorality of the current regime. We display messages to commuters that aim to ACTIVATE\, WAKE-UP\, and EMPATHIZE. Hundreds of people will see our mes — https://www.mobilize.us/indivisibleyolo/event/1076328/
 URL:https://www.mobilize.us/indivisibleyolo/event/1076328/
 END:VEVENT
 BEGIN:VEVENT
-UID:1140c5820f78@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T023000Z
-DTEND:20261119T043000Z
-SUMMARY:Post Election Celebration Wednesday November 18 with American River Democrats
-LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[MEETING] — California Democratic Party — Join members of American River Democrats Club on Wednesday\, November 18 as we celebrate electoral victories and plan our next activities. \n\nSocial time begins at 6:30 pm and our program runs from 7:00 to 8:30 pm.\nOur meetings usually include time for lively discussion of top issu — https://www.mobilize.us/indivisibleyolo/event/1078495/
-URL:https://www.mobilize.us/indivisibleyolo/event/1078495/
-END:VEVENT
-BEGIN:VEVENT
-UID:13b6575c88b4@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Holiday Party Saturday December 12\, with American River Democrats Club
-LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[ACTION] — California Democratic Party — The American River Democrats Club is hosting a holiday party on Saturday\, December 12\, from 2:00 to 5:00 pm. \n\nNO CHARGE - NO FUNDRAISING\n\nThe Club will provide bottled water and soda. All guests are asked to bring an appetizer to share\, plus your own alcoholic beverage. \n\nThere — https://www.mobilize.us/indivisibleyolo/event/1080047/
-URL:https://www.mobilize.us/indivisibleyolo/event/1080047/
-END:VEVENT
-BEGIN:VEVENT
-UID:b73387d4f61a@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261207T000000Z
-DTEND:20261207T020000Z
-SUMMARY:HOLIDAY PARTY WITH FOLSOM AREA DEMOCRATIC CLUB
-LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[ACTION] — California Democratic Party — 'Tis the season to celebrate!\nJoin us for our Holiday Party and enjoy an evening filled with delicious food\, festive fun\, and great company. Together\, we'll toast the accomplishments we've achieved this year\, share holiday cheer\, and celebrate the friendships and community that m — https://www.mobilize.us/indivisibleyolo/event/1080084/
-URL:https://www.mobilize.us/indivisibleyolo/event/1080084/
-END:VEVENT
-BEGIN:VEVENT
-UID:18ea5afbed8e@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:meeting of the JFK Club is on December 5th at Orangevale Library 10am -12
-LOCATION:Orangevale Library
-DESCRIPTION:[MEETING] — California Democratic Party — Join members of the JFK Club on 12.05.2026 as we take action to elect Democrats up and down the state.\n\nStarting at 10 AM and continuing until 12 PM\, you'll be able to talk to voters and do the important work needed to elect our local Democratic candidates.\n\nPlease RSVP\, so we ca — https://www.mobilize.us/indivisibleyolo/event/1080875/
-URL:https://www.mobilize.us/indivisibleyolo/event/1080875/
-END:VEVENT
-BEGIN:VEVENT
-UID:62edae7190d2@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T003000Z
-DTEND:20261119T023000Z
-SUMMARY:Cool Davis Coalition Steering Committee Meeting
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to Meeting Notes:      https://docs.google.com/document/d/1RSQtqLoZyd3MTZB8gCzxLmKpsf5xq6C4M6ZQOu7cYa0/edit?usp=sharing   <br
-END:VEVENT
-BEGIN:VEVENT
 UID:c1f639551e1b@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:DEVA Monthly Meeting (2nd Wed every other)
 DESCRIPTION:[ACTION] — Cool Davis — (Every 2 months) — Davis Electric Vehicle Association meetings held second Wednesday every other month: Feb\, April\, June\, Aug\, Oct\, and Dec from 6:00pm - 7:30pm.   JOIN US! EVERYONE IS WELCOME! ARE YOU "EV" CURIOUS?   For more information or to be added to the EV ma
 END:VEVENT
 BEGIN:VEVENT
-UID:0f3752831e1f@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T200000Z
-DTEND:20261117T220000Z
+UID:af2d96a59d71@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
 SUMMARY:CDTTF (Cool Davis Transportation Task Force) Meeting
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — The Cool Davis Transportation Task Force meets every month.    /AGENDA / Notes:    https://docs.google.com/document/d/1DqgagBVF0ohc3
 END:VEVENT
 BEGIN:VEVENT
-UID:681fdfcb92cf@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T200000Z
-DTEND:20261120T220000Z
-SUMMARY:Climate Strike Fridays for Future Davis
-LOCATION:5th Street & B Street\, 5th St & B St\, Davis\, CA 95616\, USA
-DESCRIPTION:[ACTION] — Cool Davis — (Every Friday) — https://www.instagram.com/fridaysforfuture_davis/
-END:VEVENT
-BEGIN:VEVENT
-UID:581c35dc3b0b@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T153000Z
-DTEND:20261121T173000Z
+UID:89cb1a9f0e99@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T153000Z
+DTEND:20261219T173000Z
 SUMMARY:Cool Davis at Davis FARMERS MARKET - Ride Cool EV Pop-up withDEVA
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Sign Up  Here !
 END:VEVENT
 BEGIN:VEVENT
+UID:47d9b7d89db5@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261210T210000Z
+DTEND:20261210T230000Z
+SUMMARY:Interfaith Alliance for Climate Justice - Planning Committee
+LOCATION:Now on Zoom
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Topic: YIACJ Meeting Time: Dec 2\, 2021 01:00 PM Pacific Time (US and Canada)        Every month on the Second Thu\, until Nov 2\, 2023\, 24 occurrence(s)         Please download and import the following iCalendar (.ic
+END:VEVENT
+BEGIN:VEVENT
 UID:e5b08422eb49@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261127T010000Z
 DTEND:20261127T030000Z
 SUMMARY:VCE - Community Advisory Committee
@@ -215,27 +118,35 @@ DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to VCE Community Advi
 END:VEVENT
 BEGIN:VEVENT
 UID:06b8c83ff23b@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261128T153000Z
 DTEND:20261128T173000Z
 SUMMARY:Cool Davis Energy @FARMERS MARKET - Make A Plan for Your Clean Energy Home
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — 7:30  Set up    8:00 Start    1:00 End    1:30 Complete Take Down       Sign Up  Here !
 END:VEVENT
 BEGIN:VEVENT
+UID:fecfa2e4afae@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T003000Z
+DTEND:20261217T023000Z
+SUMMARY:Davis Climate Coalition Steering Committee Meeting
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to Meeting Notes:      https://docs.google.com/document/d/1RSQtqLoZyd3MTZB8gCzxLmKpsf5xq6C4M6ZQOu7cYa0/edit?usp=sharing   <br
+END:VEVENT
+BEGIN:VEVENT
+UID:f218ebbb146b@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261127T200000Z
+DTEND:20261127T220000Z
+SUMMARY:Climate Strike Fridays for Future Davis
+LOCATION:5th Street & B Street\, 5th St & B St\, Davis\, CA 95616\, USA
+DESCRIPTION:[ACTION] — Cool Davis — (Every Friday) — https://www.instagram.com/fridaysforfuture_davis/
+END:VEVENT
+BEGIN:VEVENT
 UID:ddbdc47fd16c@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T020000Z
 DTEND:20261124T040000Z
 SUMMARY:C&EJC Meeting
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — The Climate & Environmental Justice Commission meets on the fourth Monday of each month at 6:00 p.m. in the Community Chambers  at City Hall\, located at 23 Russell Boulevard.       REGULAR MEETING TIME AND PLACE    The fourth Monday of t
-END:VEVENT
-BEGIN:VEVENT
-UID:47d9b7d89db5@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261210T210000Z
-DTEND:20261210T230000Z
-SUMMARY:Interfaith Alliance for Climate Justice - Planning Committee
-LOCATION:Now on Zoom
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Topic: YIACJ Meeting Time: Dec 2\, 2021 01:00 PM Pacific Time (US and Canada)        Every month on the Second Thu\, until Nov 2\, 2023\, 24 occurrence(s)         Please download and import the following iCalendar (.ic
 END:VEVENT
 END:VCALENDAR

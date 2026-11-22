@@ -6,8 +6,105 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — Sacramento
 X-WR-CALDESC:Real local organizing in Sacramento\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
+UID:55ba77f44ebd@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T040000Z
+DTEND:20261125T060000Z
+SUMMARY:Steering Committee Meeting
+LOCATION:https://us06web.zoom.us/j/81424086329?pwd=673IaXU0vQn2nHMRpuDbx5nv3H8jmt.1
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every Tuesday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting.  Join Zoom Meeting https://us06web.zoom.us/j/81424086329?pwd=673IaXU0vQn2nHMRpuDbx5nv3H8jmt.1  Meeting ID: 814 2408 6329 Passcode: cb98wM  ---  One tap mobile<br/
+END:VEVENT
+BEGIN:VEVENT
+UID:fba63ed5c771@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T013000Z
+DTEND:20261128T033000Z
+SUMMARY:International Committee Meeting
+LOCATION:https://us06web.zoom.us/j/81635648342?pwd=7SKjTHrs46XI7RenHvsXVrxJsHpAa5.1
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Friday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/81635648342?pwd=7SKjTHrs46XI7RenHvsXVrxJsHpAa5.1  Meeting ID: 816 3564 8342 Passcode: 457937  --- <br
+END:VEVENT
+BEGIN:VEVENT
+UID:80dbe2c7bfe9@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T010000Z
+DTEND:20261125T030000Z
+SUMMARY:International Committee Working Meeting
+LOCATION:Temple Coffee\, 2829 S St\, Sacramento\, CA 95816\, USA
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every Tuesday)
+END:VEVENT
+BEGIN:VEVENT
+UID:790d6af0e02a@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261215T023000Z
+DTEND:20261215T043000Z
+SUMMARY:Healthcare Committee Meeting (In-person)
+LOCATION:Raley's\, 4690 Freeport Blvd\, Sacramento\, CA 95822\, USA
+DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly)
+END:VEVENT
+BEGIN:VEVENT
+UID:a6473245b4ff@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261203T010000Z
+DTEND:20261203T030000Z
+SUMMARY:Socialist Education Committee Meeting
+LOCATION:https://us06web.zoom.us/j/82795104071?pwd=azwwltlu3gLzbEWLQ6fhcfpSlWdr7T.1
+DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — ────────── Sacramento DSA is inviting you to a scheduled Zoom meeting.  Join Zoom Meeting https://us06web.zoom.us/j/82795104071?pwd=azwwltlu3gLzbEWLQ6fhcfpSlWdr7T.1  Join and take notes https://us06web.zoom.us/j/82795104071?pwd=azwwltlu3gLzbEWLQ6fhc
+END:VEVENT
+BEGIN:VEVENT
+UID:3599fa720690@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261124T023000Z
+DTEND:20261124T043000Z
+SUMMARY:Public Banking Campaign Working Group Meeting
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every 2 months) — Sacramento DSA is inviting you to a scheduled Zoom meeting.\n\nJoin Zoom Meeting\nhttps://us06web.zoom.us/j/82586654491?pwd=2KbwCN4rPIEAyjS3ijO5V4kaHQeP5q.1\n\nJoin and take notes\nhttps://us06web.zoom.us/j/82586654491?pwd=2KbwCN4rPIEAyjS3ijO5V4kaHQeP5q.1&mynotes=on\n\nMeeting chat link
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d1ff88a7a2@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T210000Z
+DTEND:20261122T230000Z
+SUMMARY:Boycott Chevron Block Party
+LOCATION:1828 Broadway\, Sacramento\, CA 95818\, USA
+DESCRIPTION:[ACTION] — Sacramento DSA — (Every Sunday) — Join Sacramento DSA to meet your comrades\, talk to and hand out flyers to drivers and pedestrians about Chevron's ties to the ongoing genocide in Gaza! No experience necessary\, bring a friend and some food to share if you can. There will be a social at a local bar afterward!
+END:VEVENT
+BEGIN:VEVENT
+UID:439727e8c7c7@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261124T013000Z
+DTEND:20261124T033000Z
+SUMMARY:Mutual Aid Distro
+LOCATION:910 I St\, Sacramento\, CA 95814
+DESCRIPTION:[MUTUAL AID] — Sacramento DSA — (Every other Monday) — We start set-up at 5:30pm and start serving at 6pm. You don’t need any special skills or knowledge to participate. Just show up! We’ll teach you what to do.\n\nWe also hang out at a local restaurant or brewery after each distro. So if you’re looking for opportunities to meet other
+END:VEVENT
+BEGIN:VEVENT
+UID:355976438963@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261204T013000Z
+DTEND:20261204T033000Z
+SUMMARY:AFROSOC Caucus Meeting
+LOCATION:https://us06web.zoom.us/j/84708094608?pwd=lXOLqwLrmJ2PMdrGyi29EeNVkWaVhp.1
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Thursday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/84708094608?pwd=lXOLqwLrmJ2PMdrGyi29EeNVkWaVhp.1  Meeting ID: 847 0809 4608 Passcode: 356753  ---  One tap mobile +166
+END:VEVENT
+BEGIN:VEVENT
+UID:a7e576ea8834@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261210T033000Z
+DTEND:20261210T053000Z
+SUMMARY:Labor Committee Meeting (ONLINE)
+DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — https://us06web.zoom.us/j/83883060398?pwd=Q4ihm4adMi0Wb5U3BEOsKfarOhwMWv.1
+END:VEVENT
+BEGIN:VEVENT
+UID:bae6508cfe93@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Beer & Roses First Friday Social
+LOCATION:Mattie Groves Brewery\, 1716 L St\, Sacramento\, CA 95811\, USA
+DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — Interested in a safe meetup for casual socialist conversations?  Wish you could vibe with fellow leftists at a third space? Have you ever dreamt of grabbing pizza or a cold drink with local socialists and finally figuring out how we’re gonna make a bet
+END:VEVENT
+BEGIN:VEVENT
 UID:65517116b276@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261126T020000Z
 DTEND:20261126T040000Z
 SUMMARY:Communications Committee Meeting
@@ -16,7 +113,7 @@ DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Wednesday) — ──�
 END:VEVENT
 BEGIN:VEVENT
 UID:7186f97fcd2d@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261125T023000Z
 DTEND:20261125T043000Z
 SUMMARY:Electoral Committee Meeting
@@ -24,71 +121,17 @@ LOCATION:https://us06web.zoom.us/j/86137060927?pwd=NbkqHbv5GxJs6ErUVFGd6BgJie2NV
 DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Tuesday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/86137060927?pwd=NbkqHbv5GxJs6ErUVFGd6BgJie2NVb.1  Meeting chat link https://us06web.zoom.us/launch/jc/86137060927  Meeting ID: 861
 END:VEVENT
 BEGIN:VEVENT
-UID:9131a42d21b2@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261203T023000Z
-DTEND:20261203T043000Z
-SUMMARY:Socialist Education Committee Meeting
-LOCATION:https://us06web.zoom.us/j/82795104071?pwd=azwwltlu3gLzbEWLQ6fhcfpSlWdr7T.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — ──────────  The Socialist Education Committee meets monthly to prepare courses\, literature\, writings\, discussions\, and socials. We aim to provide pedagogical and socialist work for the chapter\, responding to cultural and historical conditio
-END:VEVENT
-BEGIN:VEVENT
-UID:439727e8c7c7@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261124T013000Z
-DTEND:20261124T033000Z
-SUMMARY:Mutual Aid Distro
-LOCATION:910 I St\, Sacramento\, CA 95814
-DESCRIPTION:[MUTUAL AID] — Sacramento DSA — (Every other Monday) — We start set-up at 5:30pm and start serving at 6pm. You don’t need any special skills or knowledge to participate. Just show up! We’ll teach you what to do.\n\nWe also hang out at a local restaurant or brewery after each distro. So if you’re looking for opportunities to meet other
-END:VEVENT
-BEGIN:VEVENT
-UID:28460fb90936@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T013000Z
-DTEND:20261120T033000Z
-SUMMARY:AFROSOC Caucus Meeting
-LOCATION:https://us06web.zoom.us/j/84708094608?pwd=lXOLqwLrmJ2PMdrGyi29EeNVkWaVhp.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Thursday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/84708094608?pwd=lXOLqwLrmJ2PMdrGyi29EeNVkWaVhp.1  Meeting ID: 847 0809 4608 Passcode: 356753  ---  One tap mobile +166
-END:VEVENT
-BEGIN:VEVENT
-UID:bae6508cfe93@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Beer & Roses First Friday Social
-LOCATION:Mattie Groves Brewery\, 1716 L St\, Sacramento\, CA 95811\, USA
-DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — Interested in a safe meetup for casual socialist conversations?  Wish you could vibe with fellow leftists at a third space? Have you ever dreamt of grabbing pizza or a cold drink with local socialists and finally figuring out how we’re gonna make a bet
-END:VEVENT
-BEGIN:VEVENT
-UID:fba63ed5c771@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261128T013000Z
-DTEND:20261128T033000Z
-SUMMARY:International Committee Meeting
-LOCATION:https://us06web.zoom.us/j/81635648342?pwd=7SKjTHrs46XI7RenHvsXVrxJsHpAa5.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every other Friday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/81635648342?pwd=7SKjTHrs46XI7RenHvsXVrxJsHpAa5.1  Meeting ID: 816 3564 8342 Passcode: 457937  --- <br
-END:VEVENT
-BEGIN:VEVENT
-UID:ee3fcc96dbea@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T040000Z
-DTEND:20261118T060000Z
-SUMMARY:Steering Committee Meeting
-LOCATION:https://us06web.zoom.us/j/81424086329?pwd=673IaXU0vQn2nHMRpuDbx5nv3H8jmt.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every Tuesday) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting.  Join Zoom Meeting https://us06web.zoom.us/j/81424086329?pwd=673IaXU0vQn2nHMRpuDbx5nv3H8jmt.1  Meeting ID: 814 2408 6329 Passcode: cb98wM  ---  One tap mobile<br/
-END:VEVENT
-BEGIN:VEVENT
-UID:790d6af0e02a@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261215T023000Z
-DTEND:20261215T043000Z
-SUMMARY:Healthcare Committee Meeting (In-person)
-LOCATION:Raley's\, 4690 Freeport Blvd\, Sacramento\, CA 95822\, USA
-DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly)
+UID:f5aff9cc5457@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T200000Z
+DTEND:20261126T220000Z
+SUMMARY:Panthers YDSA Meeting
+LOCATION:RHS-263\, Rodda Hall South\, Sacramento City College\, 3835 Freeport Blvd\, Sacramento\, CA 95822
+DESCRIPTION:[MEETING] — Sacramento DSA — (Every Thursday) — Meeting for the college YDSA club at Sacramento City College.    Hybrid event\;  will also be meeting in-person in RHS-263 of Rodda Hall South (Sacramento City College\, 3835 Freeport Blvd\, Sacramento\, CA 95822).  ────────── Sacramento
 END:VEVENT
 BEGIN:VEVENT
 UID:adfd13d2be56@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261126T033000Z
 DTEND:20261126T053000Z
 SUMMARY:Labor Committee Meeting (Virtual)
@@ -96,70 +139,17 @@ LOCATION:https://us06web.zoom.us/j/83883060398?pwd=Q4ihm4adMi0Wb5U3BEOsKfarOhwMW
 DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/83883060398?pwd=Q4ihm4adMi0Wb5U3BEOsKfarOhwMWv.1  Meeting ID: 838 8306 0398 Passcode: 033183  --- <br
 END:VEVENT
 BEGIN:VEVENT
-UID:80dbe2c7bfe9@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261125T010000Z
-DTEND:20261125T030000Z
-SUMMARY:International Committee Working Meeting
-LOCATION:Temple Coffee\, 2829 S St\, Sacramento\, CA 95816\, USA
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every Tuesday)
-END:VEVENT
-BEGIN:VEVENT
-UID:a7e576ea8834@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261210T033000Z
-DTEND:20261210T053000Z
-SUMMARY:Labor Committee Meeting (ONLINE)
-DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — https://us06web.zoom.us/j/83883060398?pwd=Q4ihm4adMi0Wb5U3BEOsKfarOhwMWv.1
-END:VEVENT
-BEGIN:VEVENT
-UID:3c2f7d13652d@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T210000Z
-DTEND:20261115T230000Z
-SUMMARY:Boycott Chevron Block Party
-LOCATION:1828 Broadway\, Sacramento\, CA 95818\, USA
-DESCRIPTION:[ACTION] — Sacramento DSA — (Every Sunday) — Join Sacramento DSA to meet your comrades\, talk to and hand out flyers to drivers and pedestrians about Chevron's ties to the ongoing genocide in Gaza! No experience necessary\, bring a friend and some food to share if you can. There will be a social at a local bar afterward!
-END:VEVENT
-BEGIN:VEVENT
-UID:eed926b789dc@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T200000Z
-DTEND:20261119T220000Z
-SUMMARY:Panthers YDSA Meeting
-LOCATION:RHS-263\, Rodda Hall South\, Sacramento City College\, 3835 Freeport Blvd\, Sacramento\, CA 95822
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every Thursday) — Meeting for the college YDSA club at Sacramento City College.    Hybrid event\;  will also be meeting in-person in RHS-263 of Rodda Hall South (Sacramento City College\, 3835 Freeport Blvd\, Sacramento\, CA 95822).  ────────── Sacramento
-END:VEVENT
-BEGIN:VEVENT
-UID:00006772f2da@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T023000Z
-DTEND:20261117T043000Z
-SUMMARY:Public Banking Campaign Working Group Meeting
-LOCATION:https://us06web.zoom.us/j/82586654491?pwd=2KbwCN4rPIEAyjS3ijO5V4kaHQeP5q.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Every 2 months) — Sacramento DSA is inviting you to a scheduled Zoom meeting.\n\nJoin Zoom Meeting\nhttps://us06web.zoom.us/j/82586654491?pwd=2KbwCN4rPIEAyjS3ijO5V4kaHQeP5q.1\n\nJoin and take notes\nhttps://us06web.zoom.us/j/82586654491?pwd=2KbwCN4rPIEAyjS3ijO5V4kaHQeP5q.1&mynotes=on\n\nMeeting chat link
-END:VEVENT
-BEGIN:VEVENT
-UID:cbf4d5aeb656@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261125T023000Z
-DTEND:20261125T043000Z
-SUMMARY:Healthcare Committee Meeting (Virtual)
-LOCATION:https://us06web.zoom.us/j/86389165026?pwd=o9dc5xR9gB3INLtvQLU3AY1747M6Fi.1
-DESCRIPTION:[MEETING] — Sacramento DSA — (Monthly) — ────────── DSA Sacramento is inviting you to a scheduled Zoom meeting. Join Zoom Meeting https://us06web.zoom.us/j/86389165026?pwd=o9dc5xR9gB3INLtvQLU3AY1747M6Fi.1  Meeting ID: 863 8916 5026 Passcode: 831717  ---  One tap mobile +166
-END:VEVENT
-BEGIN:VEVENT
-UID:9aa3d66c4107@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T010000Z
-DTEND:20261119T030000Z
-SUMMARY:Socialist Education Committee Meeting
-LOCATION:https://us06web.zoom.us/j/81674248947?pwd=FPqDvrGk62iW87s3hPZPciEYzQQb9W.1
-DESCRIPTION:[MEETING] — Sacramento DSA — ──────────  The Socialist Education Committee meets monthly to prepare courses\, literature\, writings\, discussions\, and socials. We aim to provide pedagogical and socialist work for the chapter\, responding to cultural and historical conditions. Edu
+UID:a613192db22c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20270113T020000Z
+DTEND:20270113T040000Z
+SUMMARY:AI in Healthcare: Bar Seminar
+LOCATION:904 15th St\, Sacramento\, CA 95814\;Torch Club
+DESCRIPTION:[TEACH-IN] — Sacramento DSA
 END:VEVENT
 BEGIN:VEVENT
 UID:a6a979b4f0d6@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261206T213000Z
 DTEND:20261206T233000Z
 SUMMARY:Sacramento DSA Local Convention (Members Only)
@@ -167,106 +157,62 @@ LOCATION:CLARA Auditorium\, 1425 24th St\, Sacramento\, CA 95816\, USA
 DESCRIPTION:[MEETING] — Sacramento DSA — Join with Google Meet: https://meet.google.com/jyn-exxh-zqa\n\nLearn more about Meet at: https://support.google.com/a/users/answer/9282720
 END:VEVENT
 BEGIN:VEVENT
-UID:7c80f5d00bd0@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T210000Z
-DTEND:20261121T230000Z
-SUMMARY:November 2026 New Member Orientation
-LOCATION:UNITE HERE Local 49 Office\, 3800 Watt Ave #210\, Sacramento\, CA 95821\;Via Zoom
-DESCRIPTION:[MEETING] — Sacramento DSA — Details and Zoom link with RSVP .
+UID:eac4b50733c5@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T023000Z
+DTEND:20261125T043000Z
+SUMMARY:Becoming Ungovernable- AntiAuthoritarian Reading Circle
+LOCATION:Tuleburg Press\, 343 E Main St\, Stockton\, CA 95202\, USA
+DESCRIPTION:[TEACH-IN] — NorCal Resist — (Monthly) — Becoming Ungovernable is a zine reading circle based in the 209 centered around weeding out all forms of authoritarianism that creep their way into our lives in big and small ways. We gather weekly to read\, discuss\, and organize ways to keep each other safe!
 END:VEVENT
 BEGIN:VEVENT
-UID:3397e766c33e@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T030000Z
-DTEND:20261121T050000Z
+UID:8f3dcb8b4cd8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
 SUMMARY:Letter Writing to Political Prisoners
 LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — Join us for letter writing to political prisoners
 END:VEVENT
 BEGIN:VEVENT
-UID:e8181f467241@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T200000Z
-DTEND:20261115T220000Z
-SUMMARY:Community Self Defense Seminar
-LOCATION:3749 Stockton Blvd\, Unit A\, Sacramento
-DESCRIPTION:[TEACH-IN] — NorCal Resist — (Every Saturday) — Free and fun community self defense class courtesy of Toro Z Muay Thai!\nPlease wear workout clothes and make sure to bring a bottle of water and get hydrated before class! Sundays: please have trimmed nails.
-END:VEVENT
-BEGIN:VEVENT
-UID:1433de04c6e9@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T180000Z
-DTEND:20261120T200000Z
+UID:c3daa42b7b75@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T180000Z
+DTEND:20261217T200000Z
 SUMMARY:Food and Diaper Distro!
-LOCATION:George Sim Community Center\, 6207 Logan St\, Sacramento\, CA 95824\, USA
+LOCATION:3205 Hurley Way\, Sacramento\, CA 95864\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — All are welcome\; no ID required. No RSVP or paperwork requirements.
 END:VEVENT
 BEGIN:VEVENT
-UID:4815ad114db5@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T023000Z
-DTEND:20261118T043000Z
-SUMMARY:Becoming Ungovernable- AntiAuthoritarian Reading Circle
-LOCATION:HATCH Workshop\, 40 S Union St\, Stockton\, CA 95205\, USA
-DESCRIPTION:[TEACH-IN] — NorCal Resist — (Monthly) — Becoming Ungovernable is a zine reading circle based in the 209 centered around weeding out all forms of authoritarianism that creep their way into our lives in big and small ways. We gather weekly to read\, discuss\, and organize ways to keep each other safe!
+UID:ba0b001bf4fa@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T200000Z
+DTEND:20261128T220000Z
+SUMMARY:Farmers Market Scavenger Hunt!
+LOCATION:20th Street & K Street\, 20th St & K St\, Sacramento\, CA 95811\, USA
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Saturday) — Help provide meals to community members while at the same time reducing your food waste and meeting the requirements of SB 1383\, which requires commercial edible food generators to donate the maximum amount of their edible food that would otherwise be disposed of. By partnering u
 END:VEVENT
 BEGIN:VEVENT
-UID:383b09a308db@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T020000Z
-DTEND:20261119T040000Z
-SUMMARY:English Classes (All Levels)
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every other Wednesday) — Free English as a second language classes\, all are welcome to learn with us!   Online at  https://tinyurl.com/NorCalEnglish    Zoom Meeting Id 869 1415 7822 Passcode 456700
-END:VEVENT
-BEGIN:VEVENT
-UID:e33900806059@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
+UID:c966bb8c77b2@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
 SUMMARY:Free Auto Light Repairs
 LOCATION:2775 Cottage Way #15\, Sacramento
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — Every first and third Saturday of the month we check and fix auto lights at 2775 Cottage Way #15\, from 10am to noon. No RSVP\, just show up and get that light checked and fixed\, or to help out-- or both!
 END:VEVENT
 BEGIN:VEVENT
-UID:15d2a4367650@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T213000Z
-DTEND:20261115T233000Z
-SUMMARY:Farmers Market Scavenger Hunt!
-LOCATION:5750 Grant Ave\, Carmichael\, CA 95608
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Sunday) — Help provide meals to community members while at the same time reducing your food waste and meeting the requirements of SB 1383\, which requires commercial edible food generators to donate the maximum amount of their edible food that would otherwise be disposed of. By partnering u
-END:VEVENT
-BEGIN:VEVENT
-UID:952da4f8307d@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T020000Z
-DTEND:20261119T040000Z
+UID:14b0686ffc11@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261126T020000Z
+DTEND:20261126T040000Z
 SUMMARY:Weekly Anarchist Reading Group
 LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[TEACH-IN] — NorCal Resist — (Every Wednesday) — Join us for a weekly anarchist reading group.\n\nThis is a drop-in space\, copies of readings will be available at the door\, and we will  go over texts and discuss-- you do not need to do any reading/homework in advance!
 END:VEVENT
 BEGIN:VEVENT
-UID:1152ecd5c6fe@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:FREE Auto Light Repair Clinic
-LOCATION:2775 Cottage Way\, Sacramento\, CA 95825
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — FREE twice-monthly brake light check and repair clinic. Rain or shine! Bring your car\, and we'll fix your auto lights free of charge\, including head lights! Volunteers are welcome to come help out.
-END:VEVENT
-BEGIN:VEVENT
-UID:63980719f20a@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T170000Z
-DTEND:20261115T190000Z
-SUMMARY:Seeds of Solidarity Workday!
-LOCATION:8484 Lake Forest Dr\, Sacramento\, CA 95826\, USA
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Sunday) — Join us in growing food for the community! Bring gardening tools if you can
-END:VEVENT
-BEGIN:VEVENT
 UID:2e9b043962e0@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:Food Donation Drop-off
@@ -274,26 +220,69 @@ LOCATION:2775 Cottage Way #16\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — Help us feed our community! Every day\, families in our community go to bed hungry. Your donation helps us provide fresh groceries to folks in need!   How to help:    Drop off pantry staples\, pre-packaged meals\, or fresh produce on the second Saturday of every
 END:VEVENT
 BEGIN:VEVENT
-UID:cfae66a371f4@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T020000Z
-DTEND:20261120T040000Z
+UID:3a8a67ac7f6c@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T213000Z
+DTEND:20261122T233000Z
+SUMMARY:Farmers Market Scavenger Hunt!
+LOCATION:5750 Grant Ave\, Carmichael\, CA 95608
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Sunday) — Help provide meals to community members while at the same time reducing your food waste and meeting the requirements of SB 1383\, which requires commercial edible food generators to donate the maximum amount of their edible food that would otherwise be disposed of. By partnering u
+END:VEVENT
+BEGIN:VEVENT
+UID:a616cc16b229@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261127T020000Z
+DTEND:20261127T040000Z
 SUMMARY:Self Defense!
 LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Thursday) — Join us Thursdays at 6pm for a self defense course from the All-African Peoples Revolutionary Party. All kinds of bodies are welcome!
 END:VEVENT
 BEGIN:VEVENT
-UID:2599f82483f7@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
-SUMMARY:Farmers Market Scavenger Hunt!
-LOCATION:20th Street & K Street\, 20th St & K St\, Sacramento\, CA 95811\, USA
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every Saturday) — Help provide meals to community members while at the same time reducing your food waste and meeting the requirements of SB 1383\, which requires commercial edible food generators to donate the maximum amount of their edible food that would otherwise be disposed of. By partnering u
+UID:c468dd28f6e5@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261203T020000Z
+DTEND:20261203T040000Z
+SUMMARY:English Classes (All Levels)
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Every other Wednesday) — Free English as a second language classes\, all are welcome to learn with us!   Online at  https://tinyurl.com/NorCalEnglish    Zoom Meeting Id 869 1415 7822 Passcode 456700
+END:VEVENT
+BEGIN:VEVENT
+UID:1152ecd5c6fe@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:FREE Auto Light Repair Clinic
+LOCATION:2775 Cottage Way\, Sacramento\, CA 95825
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — (Monthly) — FREE twice-monthly brake light check and repair clinic. Rain or shine! Bring your car\, and we'll fix your auto lights free of charge\, including head lights! Volunteers are welcome to come help out.
+END:VEVENT
+BEGIN:VEVENT
+UID:e93f9081f8a2@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T200000Z
+DTEND:20261122T220000Z
+SUMMARY:Community Self Defense Seminar
+LOCATION:3749 Stockton Blvd\, Unit A\, Sacramento
+DESCRIPTION:[TEACH-IN] — NorCal Resist — (Every Saturday) — Free and fun community self defense class courtesy of Toro Z Muay Thai!\nPlease wear workout clothes and make sure to bring a bottle of water and get hydrated before class! Sundays: please have trimmed nails.
+END:VEVENT
+BEGIN:VEVENT
+UID:02d0c4b49d53@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Pro Se Asylum Clinic
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — If you're interested in volunteering\, email  norcalresist@gmail.com   To get on the waiting list\, please fill out this form: <a href="https://www.google.com/url?q=https://www.norcalr
+END:VEVENT
+BEGIN:VEVENT
+UID:1f74fa9fcf5b@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261204T030000Z
+DTEND:20261204T050000Z
+SUMMARY:Migra and Court Watch Training
+LOCATION:tinyurl.com/NCRDec03
+DESCRIPTION:[TEACH-IN] — NorCal Resist — Join us on Zoom!
 END:VEVENT
 BEGIN:VEVENT
 UID:dd729e1f1eef@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T020000Z
 DTEND:20261124T040000Z
 SUMMARY:History of American Far-Right Movements part 3 – SACRAMENTO FREE SCHOOL
@@ -301,26 +290,8 @@ LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — History of American Far-Right Movements with Minch  A know-your-enemies look at far right movements in the US\, including the roles of belief systems and how people responded. Each session will examine a different thread of the extreme American right: Neo-nazis\,
 END:VEVENT
 BEGIN:VEVENT
-UID:41e7b0d7ac62@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
-SUMMARY:Auto Light Repair and Community Table
-LOCATION:2118 Meadowview Rd\, Sacramento\, CA 95832
-DESCRIPTION:[MUTUAL AID] — NorCal Resist
-END:VEVENT
-BEGIN:VEVENT
-UID:b25f4e3c6fb3@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T230000Z
-DTEND:20261122T010000Z
-SUMMARY:Secure Web Surfing For Radicals: TailsOS and Tor – SACRAMENTO FREE SCHOOL
-LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — Secure Web Surfing For Radicals: TailsOS and Tor with Sonic and Bones  This class will be a training on how to use Tor browser and TailsOS to browse the internet for information in a more secure manner. Topics will include how Tor works\, basic threat modeling d
-END:VEVENT
-BEGIN:VEVENT
 UID:f1b707033fbd@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261125T020000Z
 DTEND:20261125T040000Z
 SUMMARY:Elements of Mutual Aid part 4 screening – SACRAMENTO FREE SCHOOL
@@ -328,24 +299,26 @@ LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
 DESCRIPTION:[MUTUAL AID] — NorCal Resist — Elements of Mutual Aid Film Series with   Sacramento Area Anarchist Collective  A four-part\, independently produced documentary series putting a finger on the pulse of community-led survival projects confronting crisis with care. Weaving together over 60 v
 END:VEVENT
 BEGIN:VEVENT
-UID:02d0c4b49d53@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
-SUMMARY:Pro Se Asylum Clinic
-DESCRIPTION:[MUTUAL AID] — NorCal Resist — If you're interested in volunteering\, email  norcalresist@gmail.com   To get on the waiting list\, please fill out this form: <a href="https://www.google.com/url?q=https://www.norcalr
+UID:f44f8f800a63@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Secure Web Surfing For Radicals: TailsOS and Tor – SACRAMENTO FREE SCHOOL
+LOCATION:2775 Cottage Way #15\, Sacramento\, CA 95825\, USA
+DESCRIPTION:[MUTUAL AID] — NorCal Resist — Secure Web Surfing For Radicals: TailsOS and Tor with Sonic and Bones  This class will be a training on how to use Tor browser and TailsOS to browse the internet for information in a more secure manner. Topics will include how Tor works\, basic threat modeling d
 END:VEVENT
 BEGIN:VEVENT
-UID:bc930cbf8f78@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T030000Z
-DTEND:20261117T050000Z
-SUMMARY:Migra Watch & Court Watch Training
-DESCRIPTION:[TEACH-IN] — NorCal Resist — Join us on Zoom: tinyurl.com/NCR1116
+UID:a1ed4768ffe4@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Holiday Toy Drop Off
+LOCATION:2775 Cottage Way\, Sacramento\, CA 95825\, USA
+DESCRIPTION:[MUTUAL AID] — NorCal Resist
 END:VEVENT
 BEGIN:VEVENT
 UID:c51b3c11a80b@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261125T023000Z
 DTEND:20261125T043000Z
 SUMMARY:Arden Local Tenant Solidarity Meeting
@@ -353,17 +326,17 @@ LOCATION:3532 Whitney Ave\, Sacramento\, CA 95821\, USA
 DESCRIPTION:[TENANT] — Sacramento Valley Tenants Union — (Monthly) — Facing a landlord problem? Join us a Tenant Solidarity Meeting! These meetings are all about collective learning and problem-solving — we’ll talk through things like rent hikes\, eviction threats and lack of repairs as well as what steps we can take to stand up to our landlords an
 END:VEVENT
 BEGIN:VEVENT
-UID:017bb40b392f@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T190000Z
-DTEND:20261121T210000Z
+UID:67faff9dea82@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
 SUMMARY:South Sac Tenant Solidarity Meeting
 LOCATION:Emanuel United Methodist Church\, 5954 44th St\, Sacramento\, CA 95824\, USA
 DESCRIPTION:[TENANT] — Sacramento Valley Tenants Union — (Monthly) — Facing a landlord problem? Join us at a Tenant Solidarity Meeting! These meetings are all about collective learning and problem-solving — we’ll talk through things like rent hikes\, eviction threats and lack of repairs as well as what steps we can take to stand up to our landlords
 END:VEVENT
 BEGIN:VEVENT
 UID:562b5b593273@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261204T023000Z
 DTEND:20261204T043000Z
 SUMMARY:General Meeting - Sac Valley Tenants Union
@@ -371,17 +344,17 @@ LOCATION:Flower Fist Art Market\, 1819 E St\, Sacramento\, CA 95811\, USA
 DESCRIPTION:[TENANT] — Sacramento Valley Tenants Union — (Monthly)
 END:VEVENT
 BEGIN:VEVENT
-UID:896fb95f9b82@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T020000Z
-DTEND:20261117T040000Z
-SUMMARY:Third Act Sacramento meeting
-LOCATION:Zoom
-DESCRIPTION:[ACTION] — 350 Sacramento — (Monthly) — Monthly meeting with guest speaker Deborah Moore\, strategist for the national Third Act  Banking on Our Future  campaign. Get the zoom link by emailing <a href="mailto:thirdact@350sacramento.org" i
+UID:7c895e97fcf9@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261201T013000Z
+DTEND:20261201T033000Z
+SUMMARY:Door Knocking: Lavender Courtyard
+LOCATION:1616 F St\, Sacramento\, CA 95814\, USA
+DESCRIPTION:[TENANT] — Sacramento Valley Tenants Union
 END:VEVENT
 BEGIN:VEVENT
 UID:3748deed90fc@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261208T020000Z
 DTEND:20261208T040000Z
 SUMMARY:General Meeting
@@ -389,20 +362,29 @@ LOCATION:909 12th St\, Sacramento\, CA 95814\, USA
 DESCRIPTION:[ACTION] — 350 Sacramento — (Monthly) — 350 Sacramento is inviting you to a scheduled Zoom meeting.  Topic: General Meeting Time: Sep 7\, 2026 06:00 PM Pacific Time (US and Canada)         Every month on the First Mon\, 6 occurrence(s) Please download and import the following iCalendar (.ics) files to your
 END:VEVENT
 BEGIN:VEVENT
-UID:79234ecb6dd3@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T003000Z
-DTEND:20261121T023000Z
+UID:47870367a9d7@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261222T020000Z
+DTEND:20261222T040000Z
+SUMMARY:Third Act Sacramento meeting
+LOCATION:Zoom
+DESCRIPTION:[ACTION] — 350 Sacramento — (Monthly) — Monthly meeting with guest speaker Deborah Moore\, strategist for the national Third Act  Banking on Our Future  campaign. Get the zoom link by emailing <a href="mailto:thirdact@350sacramento.org" i
+END:VEVENT
+BEGIN:VEVENT
+UID:db241ec08db8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T003000Z
+DTEND:20261128T023000Z
 SUMMARY:Join 48th/51st Street RESISTANCE Overpass Fridays
 LOCATION:This event’s address is private. Sign up for more details
 DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — Join us  - every Friday Rush Hour! \n\nWell folks! We kicked the midterms bottom and showed the world real American voters do not support this hateful regimes actions in our name with our tax dollars.!!! We regained control of house and senate! We have a real shot at some accountab — https://www.mobilize.us/eldoradoprogressives/event/776124/
 URL:https://www.mobilize.us/eldoradoprogressives/event/776124/
 END:VEVENT
 BEGIN:VEVENT
-UID:6025c5d0e993@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T193000Z
-DTEND:20261118T213000Z
+UID:ca46bcec25f2@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T193000Z
+DTEND:20261125T213000Z
 SUMMARY:Wednesday Lunch Hour @ the Capitol - Resist Fascism &  Medicare for All
 LOCATION:On the corner
 DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — Resist and Rise! Every Wednesday - lunch hour\nEvery Wednesday.\n15th and L st.\n11:30 to 1:00\n\nJoin us! \nWe rise up to speak out against the CRUEL and UNCONSTITUTIONAL ACTIONS OF THE TRUMP REGIME and ICE!!! \nWe rise up to demand Healthcare for All and People over Billionaires!\nStop — https://www.mobilize.us/eldoradoprogressives/event/813753/
@@ -410,7 +392,7 @@ URL:https://www.mobilize.us/eldoradoprogressives/event/813753/
 END:VEVENT
 BEGIN:VEVENT
 UID:50f59ca50fea@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:A Pint of Politics and #DoingSomething
@@ -419,74 +401,64 @@ DESCRIPTION:[MUTUAL AID] — Coalition Against Project 2025 — (Recurring) — 
 URL:https://www.mobilize.us/eldoradoprogressives/event/824605/
 END:VEVENT
 BEGIN:VEVENT
-UID:ae9fa0d2a0f3@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T200000Z
-DTEND:20261121T220000Z
+UID:5146987e4454@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T200000Z
+DTEND:20261128T220000Z
 SUMMARY:Howe & Arden RESISTS “ICE OUT FOR GOOD”
 LOCATION:Howe 'Bout Arden
 DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — Active protest on 4 corners of this busy intersection. Started  by two brothers Thommy and Allen. It has grown to a protest worth a visit every Saturday from noon -2pm. Protest Against I.C.E. \nAnd this facist group of thugs stealing our tax dollars while prices go up\, people loos — https://www.mobilize.us/eldoradoprogressives/event/857077/
 URL:https://www.mobilize.us/eldoradoprogressives/event/857077/
 END:VEVENT
 BEGIN:VEVENT
-UID:70abf7f99a81@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T193000Z
-DTEND:20261120T213000Z
+UID:d8dd68bf3f99@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261127T193000Z
+DTEND:20261127T213000Z
 SUMMARY:Natomas Resists!
 LOCATION:Corner of Truxel Rd & Del Paso Rd
 DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — Natomas Resists!\nFridays 11:30am - 1:00pm\n(heavy rains will cancel)\n\nJoin our peaceful corner protest every Friday 11:30am-1:00pm. Enjoy the fresh air and company of others standing up for our democracy\, our rights\, and our immigrant community!  We have a lot of fun getting honks — https://www.mobilize.us/eldoradoprogressives/event/873691/
 URL:https://www.mobilize.us/eldoradoprogressives/event/873691/
 END:VEVENT
 BEGIN:VEVENT
-UID:731da4c29fc2@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T000000Z
-DTEND:20261120T020000Z
+UID:fd68e4992aa5@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261211T000000Z
+DTEND:20261211T020000Z
 SUMMARY:Signs of Fascism @ J/16th
-DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — SIGNS OF FASCISM. 16th and J location.  \n\nNote: For the Sunday Arden location see https://www.mobilize.us/cap25/event/888947/\n\nSIGNS OF FASCISM. \n\nWHAT:\nBurma Shave style protest.  20 Signs of Fascism. A block long event. Join us\, WE HAVE THE SIGNS. Please come\, WEAR BLACK or dar — https://www.mobilize.us/eldoradoprogressives/event/873805/
+DESCRIPTION:[ACTION] — Coalition Against Project 2025 — NOVEMBER 19 CANCELLED. Please sign up for other dates. \n\nSIGNS OF FASCISM. 16th and J location.  \n\nNote: For the Sunday Arden location see https://www.mobilize.us/cap25/event/888947/\n\nSIGNS OF FASCISM. \n\nWHAT:\nBurma Shave style protest.  20 Signs of Fascism. A block long event. J — https://www.mobilize.us/eldoradoprogressives/event/873805/
 URL:https://www.mobilize.us/eldoradoprogressives/event/873805/
 END:VEVENT
 BEGIN:VEVENT
-UID:7f748046cd75@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T213000Z
-DTEND:20261115T233000Z
+UID:aabf3aa145d1@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261220T213000Z
+DTEND:20261220T233000Z
 SUMMARY:Signs of Fascism @ Howe/Arden
-DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — SIGNS OF FASCISM. \n\nNote: For the J & 16th event see https://www.mobilize.us/cap25/event/873805/\n\nWHAT\nBurma Shave style protest.  20 Signs of Fascism. A block long event. Join us\, WE HAVE THE SIGNS. Please come\, WEAR BLACK or dark colors\, bring a friend and HOLD a sign! Wear sun — https://www.mobilize.us/eldoradoprogressives/event/888947/
+DESCRIPTION:[ACTION] — Coalition Against Project 2025 — SIGNS OF FASCISM. \n\nNote: For the J & 16th event see https://www.mobilize.us/cap25/event/873805/\n\nWHAT\nBurma Shave style protest.  20 Signs of Fascism. A block long event. Join us\, WE HAVE THE SIGNS. Please come\, WEAR BLACK or dark colors\, bring a friend and HOLD a sign! Wear sun — https://www.mobilize.us/eldoradoprogressives/event/888947/
 URL:https://www.mobilize.us/eldoradoprogressives/event/888947/
 END:VEVENT
 BEGIN:VEVENT
-UID:aaf200a94292@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
+UID:9dc0b8f730c1@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T180000Z
+DTEND:20261128T200000Z
 SUMMARY:ICE Out Everywhere - Fruitridge
 DESCRIPTION:[ACTION] — Coalition Against Project 2025 — (Recurring) — ### ICE Out Everywhere\n\nThis lawless regime is tearing apart our communities all across the nation. ICE is kidnapping family and neighbors\, both former immigrants (aka citizens) as well as recent immigrants. Well\, we’re not going to stand for that\, are we?\n\nHell no!\n\n- We do not — https://www.mobilize.us/eldoradoprogressives/event/909432/
 URL:https://www.mobilize.us/eldoradoprogressives/event/909432/
 END:VEVENT
 BEGIN:VEVENT
-UID:35e159a5794f@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T170000Z
-DTEND:20261120T190000Z
-SUMMARY:Fair Oaks Indivisible Monthly Coffee Klatch
-LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[MEETING] — Indivisible — This a local Fair Oaks-Carmichael\, CA Indivisible event!\nWe gather once a month on the third Friday from 9-10 AM to build community\, share resources\, develop action plans and provide one another support during stressful times. Our location changes from time to time\, so sign up th — https://www.mobilize.us/eldoradoprogressives/event/915764/
-URL:https://www.mobilize.us/eldoradoprogressives/event/915764/
-END:VEVENT
-BEGIN:VEVENT
-UID:d885e6e99416@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T000000Z
-DTEND:20261118T020000Z
+UID:059b43442ed3@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T000000Z
+DTEND:20261125T020000Z
 SUMMARY:Tuesday Protest!
 DESCRIPTION:[ACTION] — Indivisible — (Recurring) — This a local WEEKLY Indivisible event!\n\nProtest Now! What's on your mind?\n\nWe are a group of people who have common goals to protect our Democracy\, stand  up for liberty and our planet via signs/posters and smiles.\n\nWe chose the corners of J and H streets\, where they cross Carlso — https://www.mobilize.us/eldoradoprogressives/event/931501/
 URL:https://www.mobilize.us/eldoradoprogressives/event/931501/
 END:VEVENT
 BEGIN:VEVENT
 UID:79f97e49f092@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261202T023000Z
 DTEND:20261202T043000Z
 SUMMARY:Indivisible Fair Oaks-Carmichael Monthly Gathering
@@ -495,28 +467,28 @@ DESCRIPTION:[MEETING] — Indivisible — This a local Indivisible event!\n\nWe 
 URL:https://www.mobilize.us/eldoradoprogressives/event/967302/
 END:VEVENT
 BEGIN:VEVENT
-UID:f04850dd0169@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T213000Z
-DTEND:20261115T233000Z
+UID:626307bd0470@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261122T213000Z
+DTEND:20261122T233000Z
 SUMMARY:Indivisible Citrus Heights
 LOCATION:DarkHeart Brewing Citrus Heights
-DESCRIPTION:[ACTION] — Indivisible — (Recurring) — This a local Indivisible event!  Every Sunday from 1:30-3:30 p.m.\nDarkHeart Brewing\, 7110 Auburn Blvd.\, Citrus Heights\, CA\n\nCome join us and write postcards for candidates -- learn from knowledgeable guests -- meet candidates in person -- and most of all\, join a community of open — https://www.mobilize.us/eldoradoprogressives/event/1004390/
+DESCRIPTION:[ACTION] — Indivisible — This a local Indivisible event!  Every Sunday from 1:30-3:30 p.m.\nDarkHeart Brewing\, 7110 Auburn Blvd.\, Citrus Heights\, CA\n\nCome join us and write postcards for candidates -- learn from knowledgeable guests -- meet candidates in person -- and most of all\, join a community of open — https://www.mobilize.us/eldoradoprogressives/event/1004390/
 URL:https://www.mobilize.us/eldoradoprogressives/event/1004390/
 END:VEVENT
 BEGIN:VEVENT
-UID:e6b821dbdb9d@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T014500Z
-DTEND:20261119T034500Z
+UID:b66cbf98e8e1@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T014500Z
+DTEND:20261217T034500Z
 SUMMARY:Galt Elementary/Middle School Board Protest
 LOCATION:Galt City Council & Meeting
-DESCRIPTION:[ACTION] — Coalition Against Project 2025 — Please come join us as we protest our Galt school board!!!\n\nWhy? Because of allegations\, bringing in their own personal political agendas and bias to their job with no hesitation\, talking during meetings about how it would be good to have ICE in our elementary and middle schools\, — https://www.mobilize.us/eldoradoprogressives/event/1037083/
+DESCRIPTION:[ACTION] — Coalition Against Project 2025 — Please come join us as we protest our Galt school board!!!\n\nWe will not be out 11/18\, due to the storm. Please stay safe!\n\nWhy? Because of allegations\, bringing in their own personal political agendas and bias to their job with no hesitation\, talking during meetings about how it — https://www.mobilize.us/eldoradoprogressives/event/1037083/
 URL:https://www.mobilize.us/eldoradoprogressives/event/1037083/
 END:VEVENT
 BEGIN:VEVENT
 UID:53571d719761@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261125T013000Z
 DTEND:20261125T033000Z
 SUMMARY:Sippin’ Pints & Speakin’ Politics
@@ -525,58 +497,28 @@ DESCRIPTION:[MUTUAL AID] — Coalition Against Project 2025 — (Recurring) — 
 URL:https://www.mobilize.us/eldoradoprogressives/event/1044349/
 END:VEVENT
 BEGIN:VEVENT
-UID:86da63cba2f3@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T000000Z
-DTEND:20261119T020000Z
-SUMMARY:Elvas Neighbors Protest
-LOCATION:Elvas Avenue
-DESCRIPTION:[ACTION] — Coalition Against Project 2025 — ELVAS NEIGHBORS PROTESTS\nSTARTS AGAIN \n\nLine the street on a corner of ELVAS AVENUE\, from McKINLEY to 46th ST. \nEVERY Wednesday\, 5 to 6pm changing to 4:30 to 5:30 after the time change. \n\nActive Rain CANCELS event\n\nStay just 10 mins or an hour. Please JOIN US\n\nFor 10/28 Consider — https://www.mobilize.us/eldoradoprogressives/event/1054317/
-URL:https://www.mobilize.us/eldoradoprogressives/event/1054317/
+UID:032720da40d6@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:FOOD 4 VETS
+LOCATION:Veterans Memorial Building - Parking Lot
+DESCRIPTION:[MUTUAL AID] — El Dorado Progressives - Indivisible El Dorado — In celebration of our local Veterans\, Indivisible El Dorado and El Dorado Veterans Resources will be holding a Holiday Food Drive for Veterans\, Food 4 Vets\, on December 5\, from 10 AM to noon at the Veterans Memorial Building parking lot in Placerville.\n\nWe invite all patriots to — https://www.mobilize.us/eldoradoprogressives/event/1082304/
+URL:https://www.mobilize.us/eldoradoprogressives/event/1082304/
 END:VEVENT
 BEGIN:VEVENT
-UID:13a0734a22a8@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T000000Z
-DTEND:20261118T020000Z
+UID:3d4be87022a5@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261125T000000Z
+DTEND:20261125T020000Z
 SUMMARY:Taco Bout'It Tuesday
 LOCATION:GSUL Youth & Families Center\, 2331 Alhambra Blvd.\, Sacramento\, CA\, 95817\, United States
-DESCRIPTION:[TEACH-IN] — Greater Sacramento Urban League — (Every Tuesday) — Good food\, real talk\, and new opportunities! Join us every Tuesday for wellness\, personal growth\, education and employment support\, and fun with your community. Register Here \n\n\n\n1st Tuesday: Think Tank – Turn your ideas into income through growth and confidence. \n\n\n\n\n2nd Tuesday — https://www.gsul.org/event/taco-boutit-tuesday-3/
-URL:https://www.gsul.org/event/taco-boutit-tuesday-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:863b3863c008@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T010000Z
-DTEND:20261118T030000Z
-SUMMARY:allcove Sacramento: Nurture in November
-LOCATION:GSUL Youth & Families Center\, 2331 Alhambra Blvd.\, Sacramento\, CA\, 95817\, United States
-DESCRIPTION:[TEACH-IN] — Greater Sacramento Urban League — Join us for a relaxing evening focused on mental health and regrounding. Enjoy hot meals and warm beverages\, receive care packages\, and participate in an empowering mental health workshop. — https://www.gsul.org/event/allcove-sacramento-nurture-in-november/
-URL:https://www.gsul.org/event/allcove-sacramento-nurture-in-november/
-END:VEVENT
-BEGIN:VEVENT
-UID:1d8eb0801614@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261118T100000Z
-DTEND:20261118T120000Z
-SUMMARY:Community Health Clinic
-LOCATION:GSUL Empowerment Center\, 3725 Marysville Blvd\, Sacramento\, CA\, 95835\, United States
-DESCRIPTION:[TEACH-IN] — Greater Sacramento Urban League — Greater Sacramento Urban League hosts a free monthly Community Health Clinic every 3rd Wednesday from 10:00 am to 2:00 pm at GSUL’s Empowerment Center in Del Paso Heights. \nLocal health providers offer health screenings as well as educational materials and resources. No appointme — https://www.gsul.org/event/community-health-clinic-3/
-URL:https://www.gsul.org/event/community-health-clinic-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:7d04039ea651@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T013000Z
-DTEND:20261119T033000Z
-SUMMARY:Black Boys 2 Men and Black Girls Heal
-LOCATION:GSUL Youth & Families Center\, 2331 Alhambra Blvd.\, Sacramento\, CA\, 95817\, United States
-DESCRIPTION:[TEACH-IN] — Greater Sacramento Urban League — Join us every 3rd Wednesday of the month for Black Boys 2 Men and Black Girls Heal! Designed for youth ages 13 and up\, we provide a safe\, supportive space to have real conversations\, practice self-care\, build self-esteem\, and grow with purpose alongside strong peers and mentors. — https://www.gsul.org/event/black-boys-2-men-and-black-girls-heal-2/
-URL:https://www.gsul.org/event/black-boys-2-men-and-black-girls-heal-2/
+DESCRIPTION:[TEACH-IN] — Greater Sacramento Urban League — Good food\, real talk\, and new opportunities! Join us every Tuesday for wellness\, personal growth\, education and employment support\, and fun with your community. Register Here \n\n\n\n1st Tuesday: Think Tank – Turn your ideas into income through growth and confidence. \n\n\n\n\n2nd Tuesday — https://www.gsul.org/event/taco-boutit-tuesday-4/
+URL:https://www.gsul.org/event/taco-boutit-tuesday-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:53d7fb4b0f32@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261211T170000Z
 DTEND:20261211T190000Z
 SUMMARY:Keys to HomeOwnership
@@ -586,7 +528,7 @@ URL:https://www.gsul.org/event/keys-to-homeownership-41/
 END:VEVENT
 BEGIN:VEVENT
 UID:bb45932763d9@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261128T220000Z
 DTEND:20261129T000000Z
 SUMMARY:Book Discussion: The Cross Quarter Mysteries
@@ -596,7 +538,7 @@ URL:https://www.lavenderlibrary.com/events/book-discussion-the-cross-quarter-mys
 END:VEVENT
 BEGIN:VEVENT
 UID:7f0c3369dbeb@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261126T080000Z
 DTEND:20261126T100000Z
 SUMMARY:Closed for Winter Holiday
@@ -605,7 +547,7 @@ URL:https://www.lavenderlibrary.com/events/closed-for-winter-holiday
 END:VEVENT
 BEGIN:VEVENT
 UID:d417c8c6fca1@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261124T030000Z
 DTEND:20261124T050000Z
 SUMMARY:PFLAG Sacramento Book Group
@@ -614,58 +556,68 @@ DESCRIPTION:[MEETING] — Lavender Library (LLACE) — Lavender Library 1414 21s
 URL:https://www.lavenderlibrary.com/events/pflag-sacramento-book-group-pntcj-rjdm3
 END:VEVENT
 BEGIN:VEVENT
-UID:d0fb49865d42@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T220000Z
-DTEND:20261122T000000Z
-SUMMARY:Wildflower Apiary\, a Queer Role Playing Games (RPG) club
+UID:5ca5c92db0f8@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261225T030000Z
+DTEND:20261225T050000Z
+SUMMARY:Latine Queer Group
 LOCATION:Lavender Library
-DESCRIPTION:[MEETING] — Lavender Library (LLACE) — (Every Saturday) — Queer creators\, queer themes\, queer players.  Each Month we'll play a specific game from an LGBTQIA+ Designer. Before and after the game\, we'll take a little bit of time to discuss the game and reflect on its queer themes. It's a little bit like a book club (but no need to read t — https://www.lavenderlibrary.com/events/wildflower-apiary-a-queer-role-playing-games-rpg-club-6wz2j
-URL:https://www.lavenderlibrary.com/events/wildflower-apiary-a-queer-role-playing-games-rpg-club-6wz2j
+DESCRIPTION:[MEETING] — Lavender Library (LLACE) — The Sacramento Latine Queer group is about creating connections within our community and supporting each other when times get hard. This is a space to learn about our cultural background via presentation nights and sharing what we know with each other.   This group meets monthly — https://www.lavenderlibrary.com/events/latine-queer-group-7ejhj-gc9kw-52tee-ct9x5-jswaw-7k754-4kr4e
+URL:https://www.lavenderlibrary.com/events/latine-queer-group-7ejhj-gc9kw-52tee-ct9x5-jswaw-7k754-4kr4e
 END:VEVENT
 BEGIN:VEVENT
-UID:7e6a7290e0e4@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T023000Z
-DTEND:20261120T043000Z
-SUMMARY:Eclectic? Trash? Book Club
-LOCATION:Lavender Library
-DESCRIPTION:[TEACH-IN] — Lavender Library (LLACE) — (Every Thursday) — Eclectic? Trash? Join the Lavender Library’s original book club!   This group meets on the first and third Thursday\, 6:30 – 8:00 p.m. — https://www.lavenderlibrary.com/events/6stdzgwbkn9t6x5-lhyd2-hgc2g-s6edg-xnz78-xzxph-r8ww7-m8sa4-sj485-baesc-elxra-r65m8-n58yw-asrgg-n5fkd-p2y3y
-URL:https://www.lavenderlibrary.com/events/6stdzgwbkn9t6x5-lhyd2-hgc2g-s6edg-xnz78-xzxph-r8ww7-m8sa4-sj485-baesc-elxra-r65m8-n58yw-asrgg-n5fkd-p2y3y
-END:VEVENT
-BEGIN:VEVENT
-UID:221eaa4aac4d@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T020000Z
-DTEND:20261119T040000Z
-SUMMARY:Queer Writers Salon
-LOCATION:Lavender Library
-DESCRIPTION:[MEETING] — Lavender Library (LLACE) — (Every Wednesday) — This monthly meetup will focus on creating a space for queer writers to work on their own projects independently but within the community\, providing protected writing time in a world that makes it hard to carve that time out for ourselves. Body double with buddies and pour your l — https://www.lavenderlibrary.com/events/zslkgke33rdpecj
-URL:https://www.lavenderlibrary.com/events/zslkgke33rdpecj
-END:VEVENT
-BEGIN:VEVENT
-UID:470b9ccdcb8c@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261117T030000Z
-DTEND:20261117T050000Z
+UID:ff954b21943f@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261222T030000Z
+DTEND:20261222T050000Z
 SUMMARY:Queer Magic Monday
 LOCATION:Lavender Library
-DESCRIPTION:[MEETING] — Lavender Library (LLACE) — Join us for a discussion of oracle and tarot cards\, their uses\, understanding the cards\, and practice. This is a safe and inclusive space for all to learn and explore the magic of these tools.   RSVP to Queer Magic Mondays by clicking here    This group meets monthly on the third — https://www.lavenderlibrary.com/events/magic-mondays-4asg7-4za2d-cxenm-snjx2-6dba5-a92mj-rf7lw-dabc7-97m6l-5aa9c-yyyd2-rs6kw-hhfn6-w6zdg-ll2at-934ye-ssfjc-frcdl-md2r8-t2s9a-wmsbr-b7eww-j62w5-yf5th-cdskd-c28ct-36kg6-kay4g-2wfbl-hxwp8-e3y3a
-URL:https://www.lavenderlibrary.com/events/magic-mondays-4asg7-4za2d-cxenm-snjx2-6dba5-a92mj-rf7lw-dabc7-97m6l-5aa9c-yyyd2-rs6kw-hhfn6-w6zdg-ll2at-934ye-ssfjc-frcdl-md2r8-t2s9a-wmsbr-b7eww-j62w5-yf5th-cdskd-c28ct-36kg6-kay4g-2wfbl-hxwp8-e3y3a
+DESCRIPTION:[MEETING] — Lavender Library (LLACE) — Join us for a discussion of oracle and tarot cards\, their uses\, understanding the cards\, and practice. This is a safe and inclusive space for all to learn and explore the magic of these tools.   RSVP to Queer Magic Mondays by clicking here    This group meets monthly on the third — https://www.lavenderlibrary.com/events/magic-mondays-4asg7-4za2d-cxenm-snjx2-6dba5-a92mj-rf7lw-dabc7-97m6l-5aa9c-yyyd2-rs6kw-hhfn6-w6zdg-ll2at-934ye-ssfjc-frcdl-md2r8-t2s9a-wmsbr-b7eww-j62w5-yf5th-cdskd-c28ct-36kg6-kay4g-2wfbl-hxwp8-gcs4f
+URL:https://www.lavenderlibrary.com/events/magic-mondays-4asg7-4za2d-cxenm-snjx2-6dba5-a92mj-rf7lw-dabc7-97m6l-5aa9c-yyyd2-rs6kw-hhfn6-w6zdg-ll2at-934ye-ssfjc-frcdl-md2r8-t2s9a-wmsbr-b7eww-j62w5-yf5th-cdskd-c28ct-36kg6-kay4g-2wfbl-hxwp8-gcs4f
 END:VEVENT
 BEGIN:VEVENT
-UID:37df2293b79d@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261115T210000Z
-DTEND:20261115T230000Z
+UID:6a666c38f8f0@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
 SUMMARY:Queer Crafternoon
 LOCATION:Lavender Library
-DESCRIPTION:[MEETING] — Lavender Library (LLACE) — (Every Sunday) — Calling all crafters! The Lavender Library hosts a monthly Queer Crafternoon\, a fun and creative afternoon of arts and crafts for all ages. All materials are provided\, but feel free to bring your own.   This group meets monthly on the first and third Sunday\, 1-3 p.m. — https://www.lavenderlibrary.com/events/g5dcwcx7a4z362h-45k4c-86z7z-crrx7-pgnhn-x4hxc-7sg3f-jwg7t-xaksk
-URL:https://www.lavenderlibrary.com/events/g5dcwcx7a4z362h-45k4c-86z7z-crrx7-pgnhn-x4hxc-7sg3f-jwg7t-xaksk
+DESCRIPTION:[MEETING] — Lavender Library (LLACE) — (Every Sunday) — Calling all crafters! The Lavender Library hosts a monthly Queer Crafternoon\, a fun and creative afternoon of arts and crafts for all ages. All materials are provided\, but feel free to bring your own.   This group meets monthly on the first and third Sunday\, 1-3 p.m. — https://www.lavenderlibrary.com/events/g5dcwcx7a4z362h-45k4c-86z7z-crrx7-pgnhn-x4hxc-7sg3f-jwg7t-xaksk-nm5ss
+URL:https://www.lavenderlibrary.com/events/g5dcwcx7a4z362h-45k4c-86z7z-crrx7-pgnhn-x4hxc-7sg3f-jwg7t-xaksk-nm5ss
+END:VEVENT
+BEGIN:VEVENT
+UID:618f64797e61@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Wildflower Apiary\, a Queer Role Playing Games (RPG) club
+LOCATION:Lavender Library
+DESCRIPTION:[MEETING] — Lavender Library (LLACE) — Queer creators\, queer themes\, queer players.  Each Month we'll play a specific game from an LGBTQIA+ Designer. Before and after the game\, we'll take a little bit of time to discuss the game and reflect on its queer themes. It's a little bit like a book club (but no need to read t — https://www.lavenderlibrary.com/events/wildflower-apiary-a-queer-role-playing-games-rpg-club-6wz2j-dxg9b
+URL:https://www.lavenderlibrary.com/events/wildflower-apiary-a-queer-role-playing-games-rpg-club-6wz2j-dxg9b
+END:VEVENT
+BEGIN:VEVENT
+UID:64ee28fcbd04@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261204T023000Z
+DTEND:20261204T043000Z
+SUMMARY:Eclectic? Trash? Book Club
+LOCATION:Lavender Library
+DESCRIPTION:[TEACH-IN] — Lavender Library (LLACE) — (Every Thursday) — Eclectic? Trash? Join the Lavender Library’s original book club!   This group meets on the first and third Thursday\, 6:30 – 8:00 p.m. — https://www.lavenderlibrary.com/events/6stdzgwbkn9t6x5-lhyd2-hgc2g-s6edg-xnz78-xzxph-r8ww7-m8sa4-sj485-baesc-elxra-r65m8-n58yw-asrgg-n5fkd-p2y3y-bw629
+URL:https://www.lavenderlibrary.com/events/6stdzgwbkn9t6x5-lhyd2-hgc2g-s6edg-xnz78-xzxph-r8ww7-m8sa4-sj485-baesc-elxra-r65m8-n58yw-asrgg-n5fkd-p2y3y-bw629
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd1add03ade@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T020000Z
+DTEND:20261217T040000Z
+SUMMARY:Queer Writers Salon
+LOCATION:Lavender Library
+DESCRIPTION:[MEETING] — Lavender Library (LLACE) — This monthly meetup will focus on creating a space for queer writers to work on their own projects independently but within the community\, providing protected writing time in a world that makes it hard to carve that time out for ourselves. Body double with buddies and pour your l — https://www.lavenderlibrary.com/events/ers6fm93w4f2xcr
+URL:https://www.lavenderlibrary.com/events/ers6fm93w4f2xcr
 END:VEVENT
 BEGIN:VEVENT
 UID:3cd073e40e31@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:Banned Book Club
@@ -674,7 +626,7 @@ URL:https://www.lavenderlibrary.com/events/68dcr5jz7z6fajz-ephwh-kmmh2-n7yca-xgh
 END:VEVENT
 BEGIN:VEVENT
 UID:61ac09ffde4c@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:LLACE Game Day
@@ -684,7 +636,7 @@ URL:https://www.lavenderlibrary.com/events/game-day-ygbwa-pacpz-8tlb9-tfjmc-z8fy
 END:VEVENT
 BEGIN:VEVENT
 UID:271d0b464353@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:Ace/Aro Group
@@ -694,7 +646,7 @@ URL:https://www.lavenderlibrary.com/events/ace/aro-8r7yp-ng686-47jd3-2rhd7-c9mxx
 END:VEVENT
 BEGIN:VEVENT
 UID:690859ef8e10@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261210T030000Z
 DTEND:20261210T050000Z
 SUMMARY:Bi+Pan Sacramento
@@ -704,7 +656,7 @@ URL:https://www.lavenderlibrary.com/events/hnrcj9ln75tfhby-mw9k6-5hgcy-6z4mk-c49
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f18c133bd7@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
 SUMMARY:GenderQuark
@@ -714,7 +666,7 @@ URL:https://www.lavenderlibrary.com/events/2wh794zp5ed48cn-gag3j-8kjfr
 END:VEVENT
 BEGIN:VEVENT
 UID:058bd32364e0@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261202T020000Z
 DTEND:20261202T040000Z
 SUMMARY:FTM Sacramento Support Group
@@ -723,28 +675,18 @@ DESCRIPTION:[MEETING] — Lavender Library (LLACE) — FTM Sacramento is a suppo
 URL:https://www.lavenderlibrary.com/events/hfj8855bk4kkbt3-psa6p-nlh5f-y5h5s-39a9d-lfpc7-hshsa-a7bpm-6dh2j
 END:VEVENT
 BEGIN:VEVENT
-UID:776c326a0996@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T170000Z
-DTEND:20261121T190000Z
-SUMMARY:Understanding the California State Budget Process - Training
-LOCATION:Unitarian Universalist Society of Sacramento
-DESCRIPTION:[TEACH-IN] — Sacramento ACT — https://www.sacact.org/events/2026/11/21/understanding-the-california-state-legislature
-URL:https://www.sacact.org/events/2026/11/21/understanding-the-california-state-legislature
-END:VEVENT
-BEGIN:VEVENT
-UID:5d4150b75a59@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261119T200000Z
-DTEND:20261119T220000Z
+UID:322338097da0@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261217T200000Z
+DTEND:20261217T220000Z
 SUMMARY:Multi-faith Prayer Vigil - Vigilia de oración Multi-religioso
 LOCATION:650 Capitol Mall
-DESCRIPTION:[ACTION] — Sacramento ACT — (Every Thursday) — https://www.sacact.org/events/2025/11/13/interfaith-prayer-vigil-vigilia-de-oracin-interreligiosa-5cwer-lams3-8zzab-h2t5y-mghhw-xfxph-6wwnn-nyyaz-m8f33-52ery-gxb7z-3gmhz-r45wg
-URL:https://www.sacact.org/events/2025/11/13/interfaith-prayer-vigil-vigilia-de-oracin-interreligiosa-5cwer-lams3-8zzab-h2t5y-mghhw-xfxph-6wwnn-nyyaz-m8f33-52ery-gxb7z-3gmhz-r45wg
+DESCRIPTION:[ACTION] — Sacramento ACT — https://www.sacact.org/events/2025/11/13/interfaith-prayer-vigil-vigilia-de-oracin-interreligiosa-5cwer-lams3-8zzab-h2t5y-mghhw-xfxph-6wwnn-nyyaz-m8f33-52ery-gxb7z-3gmhz
+URL:https://www.sacact.org/events/2025/11/13/interfaith-prayer-vigil-vigilia-de-oracin-interreligiosa-5cwer-lams3-8zzab-h2t5y-mghhw-xfxph-6wwnn-nyyaz-m8f33-52ery-gxb7z-3gmhz
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe8863df266@ragingcunt.com
-DTSTAMP:20261115T193002Z
+DTSTAMP:20261122T203116Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:Delegates Assembly (Recurring Quarterly)
@@ -753,19 +695,19 @@ DESCRIPTION:[ACTION] — Sacramento ACT — https://www.sacact.org/events/2025/5
 URL:https://www.sacact.org/events/2025/5/16/delegates-assembly-recurring-quarterly-3623a-mhwta-j42ch-t3bp5-dkbjl-5wwfh
 END:VEVENT
 BEGIN:VEVENT
-UID:328398d07e86@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261121T180000Z
-DTEND:20261121T200000Z
+UID:2114a89b73aa@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261128T180000Z
+DTEND:20261128T200000Z
 SUMMARY:Folsom Speaks:  We Will Not Be Silent!
 DESCRIPTION:[ACTION] — Sunrise Solidarity — (Recurring) — Join us in our ongoing weekly corner protest that started in February 2026 and has continued through rain\, thunder\, hail and 100 degree heat since then!\n\nThis is a peaceful\, respectful and family-friendly protest - originally focused on the lawlessness and harm being perpetuated — https://www.mobilize.us/sunrisesolidarity/event/1011745/
 URL:https://www.mobilize.us/sunrisesolidarity/event/1011745/
 END:VEVENT
 BEGIN:VEVENT
-UID:fbdbe9e2dc75@ragingcunt.com
-DTSTAMP:20261115T193002Z
-DTSTART:20261120T193000Z
-DTEND:20261120T213000Z
+UID:7abe6dffae6e@ragingcunt.com
+DTSTAMP:20261122T203116Z
+DTSTART:20261204T193000Z
+DTEND:20261204T213000Z
 SUMMARY:STAND UP FOR DEMOCRACY - Weekly Standout
 LOCATION:This event’s address is private. Sign up for more details
 DESCRIPTION:[ACTION] — Indivisible Elk Grove Laguna — (Recurring) — As our neighbors\, healthcare and freedom are being attacked\, Americans come together to demand regime change.\n\nCome join Indivisible Elk Grove - Laguna as we take action to protest against these actions threatening our democracy\, due process\, our bodies\, and our communities. \n\nTh — https://www.mobilize.us/indivisibleelkgrovelaguna/event/993203/
