@@ -6,45 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — Los Angeles
 X-WR-CALDESC:Real local organizing in Los Angeles\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
-UID:da3101f52c4d@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261122T170000Z
-DTEND:20261122T190000Z
-SUMMARY:SFV: Coffee with Comrades in Santa Clarita
-DESCRIPTION:[MEETING] — DSA Los Angeles — https://dsa-la.org/event/sfv-coffee-with-comrades-in-santa-clarita-2/
-URL:https://dsa-la.org/event/sfv-coffee-with-comrades-in-santa-clarita-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:48f4db1453f0@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261122T230000Z
-DTEND:20261123T010000Z
-SUMMARY:DSA-LA Parent Social
-DESCRIPTION:[MEETING] — DSA Los Angeles — https://dsa-la.org/event/dsa-la-parent-social-7/
-URL:https://dsa-la.org/event/dsa-la-parent-social-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:93428f103f9c@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261124T030000Z
-DTEND:20261124T050000Z
-SUMMARY:Mutual Aid Committee Meeting
-LOCATION:RSVP for Zoom Link
-DESCRIPTION:[MEETING] — DSA Los Angeles — Join the Mutual Aid Committee for our twice-monthly committee meeting\, where we’ll be discussing ongoing and upcoming committee work\, as well as helping folks get plugged into other work throughout the city. New members always welcome! \nPlease RSVP for meeting connection informat — https://dsa-la.org/event/mutual-aid-committee-meeting-10-2-2/
-URL:https://dsa-la.org/event/mutual-aid-committee-meeting-10-2-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:2944c6798c7e@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261125T020000Z
-DTEND:20261125T040000Z
-SUMMARY:Immigration Justice Committee Meeting
-DESCRIPTION:[MEETING] — DSA Los Angeles — https://dsa-la.org/event/immigration-justice-committee-meeting-18/
-URL:https://dsa-la.org/event/immigration-justice-committee-meeting-18/
-END:VEVENT
-BEGIN:VEVENT
 UID:b5bf31e28640@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261129T190000Z
 DTEND:20261129T210000Z
 SUMMARY:Mutual Aid Book Club - Capital Volume 1\, Chapter 1
@@ -52,37 +15,8 @@ DESCRIPTION:[MUTUAL AID] — DSA Los Angeles — https://dsa-la.org/event/mutual
 URL:https://dsa-la.org/event/mutual-aid-book-club-capital-volume-1-chapter-1/
 END:VEVENT
 BEGIN:VEVENT
-UID:2beae558b00f@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261122T223000Z
-DTEND:20261123T003000Z
-SUMMARY:Pico Union
-LOCATION:675 S Park View St\, Los Angeles\, CA 90057\, USA
-DESCRIPTION:[TENANT] — LA Tenants Union — Monthly meeting of Pico Union Local\nReunión mensual de la sección de Pico Union\n \nPlease text or leave a message at (323) 380-2264 if you would like to attend\nPor favor\, envía un mensaje de texto o deja un mensaje al (323) 380-2264 si deseas asistir — https://latenantsunion.org/event/pico-union-2/
-URL:https://latenantsunion.org/event/pico-union-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:9971ae8b4cb3@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261126T030000Z
-DTEND:20261126T050000Z
-SUMMARY:Downtown Local
-LOCATION:Skid Row History Museum & Archive\, 250 S Broadway\, Los Angeles\, CA 90012\, USA
-DESCRIPTION:[TENANT] — LA Tenants Union — (Every Wednesday) — Meetings open to the public\n7-9pm\n250 S Broadway\nLos Angeles CA 90012 — https://latenantsunion.org/event/downtown-local-99/
-URL:https://latenantsunion.org/event/downtown-local-99/
-END:VEVENT
-BEGIN:VEVENT
-UID:e73f0e91c8c4@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261126T030000Z
-DTEND:20261126T050000Z
-SUMMARY:Highland Park Local
-DESCRIPTION:[TENANT] — LA Tenants Union — (Every Wednesday) — Local Meetings:  \n2nd and 4th Wednesday of each month\, 7pm-9pm \nPlease email us at northeast.tenants@gmail.com for more information \n \n  \nReuniones de la Sección: \nCada segundo y cuarto miércoles de cada mes\, 7pm-9pm \nEnvíenos un correo electrónico a northwest.tenants@gmail.com p — https://latenantsunion.org/event/highland-park-local-11/
-URL:https://latenantsunion.org/event/highland-park-local-11/
-END:VEVENT
-BEGIN:VEVENT
 UID:efffaed89071@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261129T200000Z
 DTEND:20261129T220000Z
 SUMMARY:Pico Union - Kermes
@@ -92,7 +26,7 @@ URL:https://latenantsunion.org/event/pico-union-kermes/
 END:VEVENT
 BEGIN:VEVENT
 UID:07f9de51e57f@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261202T030000Z
 DTEND:20261202T050000Z
 SUMMARY:Koreatown - Misa Popular
@@ -101,7 +35,7 @@ URL:https://latenantsunion.org/event/koreatown-misa-popular-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc8add311ad9@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261203T023000Z
 DTEND:20261203T043000Z
 SUMMARY:Westside Local
@@ -110,8 +44,18 @@ DESCRIPTION:[TENANT] — LA Tenants Union — (Every Wednesday) — First and Th
 URL:https://latenantsunion.org/event/westside-local-11/
 END:VEVENT
 BEGIN:VEVENT
+UID:4c669022ede4@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261203T030000Z
+DTEND:20261203T050000Z
+SUMMARY:Downtown Local
+LOCATION:Skid Row History Museum & Archive\, 250 S Broadway\, Los Angeles\, CA 90012\, USA
+DESCRIPTION:[TENANT] — LA Tenants Union — (Every Wednesday) — Meetings open to the public\n7-9pm\n250 S Broadway\nLos Angeles CA 90012 — https://latenantsunion.org/event/downtown-local-100/
+URL:https://latenantsunion.org/event/downtown-local-100/
+END:VEVENT
+BEGIN:VEVENT
 UID:47abed682425@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261203T030000Z
 DTEND:20261203T050000Z
 SUMMARY:Lincoln Heights
@@ -121,7 +65,7 @@ URL:https://latenantsunion.org/event/lincoln-heights-41/
 END:VEVENT
 BEGIN:VEVENT
 UID:c0499aa3cca7@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261204T020000Z
 DTEND:20261204T040000Z
 SUMMARY:VyBe Local
@@ -131,7 +75,7 @@ URL:https://latenantsunion.org/event/vybe-local-53/
 END:VEVENT
 BEGIN:VEVENT
 UID:924f04933193@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
 SUMMARY:East Hollywood Local
@@ -141,7 +85,7 @@ URL:https://latenantsunion.org/event/east-hollywood-local-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:10a651057c4b@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261210T023000Z
 DTEND:20261210T043000Z
 SUMMARY:Echo Park Local
@@ -149,8 +93,17 @@ DESCRIPTION:[TENANT] — LA Tenants Union — Membership & Solidarity MeetingEve
 URL:https://latenantsunion.org/event/echo-park-local-7/
 END:VEVENT
 BEGIN:VEVENT
+UID:47a20244f773@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261210T030000Z
+DTEND:20261210T050000Z
+SUMMARY:Highland Park Local
+DESCRIPTION:[TENANT] — LA Tenants Union — (Every Wednesday) — Local Meetings:  \n2nd and 4th Wednesday of each month\, 7pm-9pm \nPlease email us at northeast.tenants@gmail.com for more information \n \n  \nReuniones de la Sección: \nCada segundo y cuarto miércoles de cada mes\, 7pm-9pm \nEnvíenos un correo electrónico a northwest.tenants@gmail.com p — https://latenantsunion.org/event/highland-park-local-12/
+URL:https://latenantsunion.org/event/highland-park-local-12/
+END:VEVENT
+BEGIN:VEVENT
 UID:026fe9dd3083@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:Hollywood Local
@@ -160,7 +113,7 @@ URL:https://latenantsunion.org/event/hollywood-local-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:e12ccf6ae178@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261217T030000Z
 DTEND:20261217T050000Z
 SUMMARY:Lincoln Heights Local
@@ -170,7 +123,7 @@ URL:https://latenantsunion.org/event/lincoln-heights-local-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:40d040cc7106@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261209T023000Z
 DTEND:20261209T043000Z
 SUMMARY:Initiate Justice Action General Meeting
@@ -178,17 +131,17 @@ DESCRIPTION:[MEETING] — Initiate Justice Action — Join IJ Action’s General
 URL:https://www.mobilize.us/ijaction/event/810465/
 END:VEVENT
 BEGIN:VEVENT
-UID:867ffb14c033@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
+UID:8159a7dc8c3c@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
 SUMMARY:Open Farm Days
-DESCRIPTION:[MUTUAL AID] — Black Thumb Farm — (Recurring) — Join us for a volunteer day on our farm during our Open Farm Days. We will be mulching and beautifying our space in Mission Hills and preparing for our grand opening in 2027. Come lend a hand. All tools will be provided. We will have water to refill water bottles. There is parkin — https://www.mobilize.us/blackthumbfarm/event/1038509/
+DESCRIPTION:[MUTUAL AID] — Black Thumb Farm — Join us for a volunteer day on our farm during our Open Farm Days. We will be mulching and beautifying our space in Mission Hills and preparing for our grand opening in 2027. Come lend a hand. All tools will be provided. We will have water to refill water bottles. There is parkin — https://www.mobilize.us/blackthumbfarm/event/1038509/
 URL:https://www.mobilize.us/blackthumbfarm/event/1038509/
 END:VEVENT
 BEGIN:VEVENT
 UID:94f2ac902125@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:Informational Session
@@ -197,18 +150,18 @@ URL:https://www.mobilize.us/blackthumbfarm/event/1079765/
 END:VEVENT
 BEGIN:VEVENT
 UID:7134ff649c4a@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 SUMMARY:Jubilee Celebration
-DESCRIPTION:[MUTUAL AID] — Black Thumb Farm — (Recurring) — Volunteers are needed for our Farmraiser Jubilee Celebration at Black Thumb Farm on December 5th from 10am to 2pm. \n\nThe tentative volunteer schedule/ shifts are as follows: \n\nShift 1 (Highly Suggested) - Arrival & Set Up - 8am - 10am (Start time may change)\nShift 2 - Event Stati — https://www.mobilize.us/blackthumbfarm/event/1080374/
+DESCRIPTION:[MUTUAL AID] — Black Thumb Farm — (Recurring) — Volunteers are needed for our Farmraiser Jubilee Celebration at Black Thumb Farm on December 5th from 10am to 2pm. \n\n*We are currently looking for volunteers to help guide parking between 12pm-2pm\n\nThe tentative volunteer schedule/ shifts are as follows: \n\nShift 1 (Highly Suggest — https://www.mobilize.us/blackthumbfarm/event/1080374/
 URL:https://www.mobilize.us/blackthumbfarm/event/1080374/
 END:VEVENT
 BEGIN:VEVENT
-UID:8b64d828e2d5@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261127T160000Z
-DTEND:20261127T180000Z
+UID:79387b858a4f@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261204T160000Z
+DTEND:20261204T180000Z
 SUMMARY:Mano a Mano Food Distribution Volunteer Sign Up
 LOCATION:Pasadena Community Job Center (PCJC)
 DESCRIPTION:[MUTUAL AID] — National Day Laborer Organizing Network — (Recurring) — Please join the Mano a Mano program in distributing highly needed food baskets! We need as many volunteers to join us for food distribution the **Pasadena Community Job Center (PCJC)** every Friday! Please sign up below and share this form with your friends and family.\n\n**Backgro — https://www.mobilize.us/ndlon/event/867935/
@@ -216,7 +169,7 @@ URL:https://www.mobilize.us/ndlon/event/867935/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8eb9516e437@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:Tropical Meme Society bridge drop
@@ -226,7 +179,7 @@ URL:https://www.mobilize.us/tropicalmemesociety/event/869465/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7af329117b@ragingcunt.com
-DTSTAMP:20261122T203116Z
+DTSTAMP:20261129T213020Z
 DTSTART:20270109T230000Z
 DTEND:20270110T010000Z
 SUMMARY:Tropical Meme Society monthly mtg
@@ -235,58 +188,48 @@ DESCRIPTION:[MEETING] — tropical meme society — Come one\, come all to the m
 URL:https://www.mobilize.us/tropicalmemesociety/event/874885/
 END:VEVENT
 BEGIN:VEVENT
-UID:109601ded440@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261124T150000Z
-DTEND:20261124T170000Z
-SUMMARY:Our Future OUR Vote NC
-LOCATION:NC State Board of Elections on Halifax Mall
-DESCRIPTION:[ACTION] — May Day Strong — This November\, it’s going to take all of us to protect free and fair elections\, so that WE\, the people of North Carolina\, get to decide our future. We’ve already seen how people in power in our state and in the White House are trying to silence Black and brown voters\, students\, w — https://www.mobilize.us/tropicalmemesociety/event/1070352/
-URL:https://www.mobilize.us/tropicalmemesociety/event/1070352/
-END:VEVENT
-BEGIN:VEVENT
-UID:4b45b922e645@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261126T154500Z
-DTEND:20261126T174500Z
+UID:4441c0fd0d43@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261203T154500Z
+DTEND:20261203T174500Z
 SUMMARY:West LA Freeway Brigade
 DESCRIPTION:[ACTION] — Indivisible Westside Los Angeles — (Recurring) — Come join local activists from Indivisible Westside LA as we give commuters the morning anti-fascism boost they need! Remind our fellow Angelenos that we're standing up against this out-of-control regime and they can too! \n\nParking on the street or at the CVS/Trader Joe's at Sepu — https://www.mobilize.us/indivisiblewestsidela/event/804561/
 URL:https://www.mobilize.us/indivisiblewestsidela/event/804561/
 END:VEVENT
 BEGIN:VEVENT
-UID:3e21825961f5@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261126T230000Z
-DTEND:20261127T010000Z
+UID:03a16fc1b2c6@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261203T230000Z
+DTEND:20261204T010000Z
 SUMMARY:Venice & Santa Monica   Let's Take Back Our Streets Weekly Protest
 LOCATION:Corner of Lincoln Blvd & California Ave- between Ralph's & Ross
 DESCRIPTION:[ACTION] — Indivisible Westside Los Angeles — (Recurring) — Calling  Santa Monica\, Venice and West Side Resisters!    \n\nJoin us for our weekly protest!  \n\nWe've moved  south to  the corner of Lincoln Blvd and California Ave (between Ralph's & Ross) with our signs and noise makers. (Honking encouraged) Have some Lemonade\, sit in beach chai — https://www.mobilize.us/indivisiblewestsidela/event/893106/
 URL:https://www.mobilize.us/indivisiblewestsidela/event/893106/
 END:VEVENT
 BEGIN:VEVENT
-UID:ed7d6e628d67@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
+UID:e4730eeb2d19@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
 SUMMARY:IWLA Friday Freeway Brigade at Cloverfield & the 10
 DESCRIPTION:[ACTION] — Indivisible Westside Los Angeles — (Recurring) — Join us for a Friday Happy Hour as we give commuters and others spicy and informative messages to help them resist the tangerine toddler's attempts to drive us into despair. Action is the antidote!\n\nWe meet at 4pm on the west side of the Cloverfield overpass at the 10 Fwy. Bring — https://www.mobilize.us/indivisiblewestsidela/event/1042734/
 URL:https://www.mobilize.us/indivisiblewestsidela/event/1042734/
 END:VEVENT
 BEGIN:VEVENT
-UID:4303f39bea88@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
+UID:aea30a2333c2@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
 SUMMARY:Election Defenders Weekly Hangout
 LOCATION:Los Angeles
 DESCRIPTION:[MEETING] — Resist Trump Campaign — (Recurring) — Election Defenders is a weekly organizing call to learn\, plan and promote resistance to authoritarian interference in our democratic elections.\n\nWe act in service of democracy and in line with lawful\, nonviolent civil resistance against authoritarians.\n\nThe meeting will be hosted — https://www.mobilize.us/resisttrumpcampaign/event/1006328/
 URL:https://www.mobilize.us/resisttrumpcampaign/event/1006328/
 END:VEVENT
 BEGIN:VEVENT
-UID:89c41416a5a5@ragingcunt.com
-DTSTAMP:20261122T203116Z
-DTSTART:20261124T190000Z
-DTEND:20261124T210000Z
+UID:7d9cee4a28da@ragingcunt.com
+DTSTAMP:20261129T213020Z
+DTSTART:20261201T190000Z
+DTEND:20261201T210000Z
 SUMMARY:Podcasting for Democracy Weekly Hangout
 DESCRIPTION:[MEETING] — Resist Trump Campaign — (Recurring) — Podcasting for Democracy is an online hangout for anyone interested in using podcasting to strengthen democracy through meaningful conversations and community storytelling.\n\nWhether you're an experienced podcaster\, thinking about starting one\, or simply curious about how podcasts — https://www.mobilize.us/resisttrumpcampaign/event/1010704/
 URL:https://www.mobilize.us/resisttrumpcampaign/event/1010704/
