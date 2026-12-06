@@ -6,33 +6,16 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — Riverside
 X-WR-CALDESC:Real local organizing in Riverside\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
-UID:c246fccb1fd5@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261202T030000Z
-DTEND:20261202T050000Z
-SUMMARY:Immigrant Justice Meeting
-DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Tuesday) — Join us to discuss how to keep our neighbors safe and push back against ALPR's! Meeting will be held in Discord.
-END:VEVENT
-BEGIN:VEVENT
-UID:1aaf94df234e@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261207T003000Z
-DTEND:20261207T023000Z
-SUMMARY:Steering Committee Meeting
-LOCATION:Zoom Link available on Discord
-DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Sunday) — The Steering Committee (SC) is the administrative arm of the chapter and is responsible for executing the will of the chapter's members. All members are encouraged to join SC meetings to provide input and ensure the SC is moving in tandem with the will of the Chapter. Meeting inf
-END:VEVENT
-BEGIN:VEVENT
-UID:a8d302b5a5bb@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261203T030000Z
-DTEND:20261203T050000Z
-SUMMARY:Labor Committee Meeting
-DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Wednesday) — Planning for Rant and File\, Socialist Job Fair\, and Labor Solidarity in general. Join  here  via zoom
+UID:1698d5ccedf5@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20270106T030000Z
+DTEND:20270106T050000Z
+SUMMARY:Budget\, Finance\, and Fundraising Team Meeting
+DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Tuesday) — Join the BFF Team as we go over the Chapter’s finances. This includes budgeting\, planning and executing fundraising\, and working on fiscal policies. Check out our channel on IE DSA’s Discord server for more info.
 END:VEVENT
 BEGIN:VEVENT
 UID:66305ff8c312@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261211T020000Z
 DTEND:20261211T040000Z
 SUMMARY:Outreach Team Meeting & Workshop
@@ -40,8 +23,16 @@ LOCATION:Discord\, Meeting Room 2
 DESCRIPTION:[TEACH-IN] — Inland Empire DSA — (Every other Thursday) — Come through while the Outreach Team discusses the outcome of past IE DSA events & also workshop the types of actions\, socials\, teach-ins\, etc we'd want IE DSA to tackle for the future.
 END:VEVENT
 BEGIN:VEVENT
+UID:11a7a589cfc4@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261216T030000Z
+DTEND:20261216T050000Z
+SUMMARY:Immigrant Justice Meeting
+DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Tuesday) — Join us to discuss how to keep our neighbors safe and push back against ALPR's! Meeting will be held in Discord.
+END:VEVENT
+BEGIN:VEVENT
 UID:1db5833c3638@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:Palestine Solidarity Working Group Meeting
@@ -49,8 +40,25 @@ LOCATION:IE Discord - Meeting Room A
 DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Wednesday) — Come join us virtually to work on local actionable items for Palestine!
 END:VEVENT
 BEGIN:VEVENT
+UID:1aaf94df234e@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:Steering Committee Meeting
+LOCATION:Zoom Link available on Discord
+DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Sunday) — The Steering Committee (SC) is the administrative arm of the chapter and is responsible for executing the will of the chapter's members. All members are encouraged to join SC meetings to provide input and ensure the SC is moving in tandem with the will of the Chapter. Meeting inf
+END:VEVENT
+BEGIN:VEVENT
+UID:90d91a65f5b0@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261217T030000Z
+DTEND:20261217T050000Z
+SUMMARY:Labor Committee Meeting
+DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Wednesday) — Planning for Rant and File\, Socialist Job Fair\, and Labor Solidarity in general. Join  here  via zoom
+END:VEVENT
+BEGIN:VEVENT
 UID:6eb4d6f6fd58@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:Political Education Committee
@@ -58,50 +66,60 @@ LOCATION:https://us06web.zoom.us/j/87413700847?pwd=9ED7cML1EsJuAb2CgnzK33QLkFQ6p
 DESCRIPTION:[TEACH-IN] — Inland Empire DSA — (Monthly) — Monthly meetings to recap the past month's activity\, prepare for the upcoming month\, and plan for the future! Join us in Discord to hear what we are cookin' up\, to offer feedback\, and get involved in the struggle to develop class consciousness!
 END:VEVENT
 BEGIN:VEVENT
-UID:7fa8134892f1@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261209T030000Z
-DTEND:20261209T050000Z
-SUMMARY:Budget\, Finance\, and Fundraising Team Meeting
-DESCRIPTION:[MEETING] — Inland Empire DSA — (Every other Tuesday) — Join the BFF Team as we go over the Chapter’s finances. This includes budgeting\, planning and executing fundraising\, and working on fiscal policies. Check out our channel on IE DSA’s Discord server for more info.
+UID:23261c255321@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Comms Committee Meeting
+DESCRIPTION:[MEETING] — Inland Empire DSA
 END:VEVENT
 BEGIN:VEVENT
-UID:644abe5589f6@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261222T030000Z
-DTEND:20261222T050000Z
-SUMMARY:What is Organizing?
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join IE DSA's Political Education Committee for an intro-level presentation and discussion on What Is Organizing? We'll break down what organizing is\, how it's different from activism or volunteering\, and how ordinary people in the Inland Empire build real collective
+UID:63d54b08da78@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261221T023000Z
+DTEND:20261221T043000Z
+SUMMARY:A Southside Gaming Social!
+LOCATION:The Hungry Dragon\, 24620 Jefferson Ave a\, Murrieta\, CA 92562\, USA
+DESCRIPTION:[MEETING] — Inland Empire DSA — Calling all Inland Empire Southsiders! It's time to bring your nerdy sides out for a fun night of socializing and games. Whether you're playing cooperatively or competitively\, with cards games or in a board game of skill\, tonight is the perfect night find community with other lik
 END:VEVENT
 BEGIN:VEVENT
-UID:4733836cb3f7@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20270117T080000Z
-DTEND:20270117T100000Z
-SUMMARY:IE DSA Local Chapter Convention
-DESCRIPTION:[MEETING] — Inland Empire DSA — Description\, RSVP\, and time TBD
+UID:028f5eb66125@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261208T030000Z
+DTEND:20261208T050000Z
+SUMMARY:What is Imperialism?
+LOCATION:https://iedsa.solidarity.tech/what-is-imperialism-2
+DESCRIPTION:[MEETING] — Inland Empire DSA — Join IE DSA's Political Education Committee  for a presentation and discussion about imperialism!  Tonight you'll learn all about the socialist definition of imperialism and how/why imperialist nations like our own support themselves through the exploitation of the global s
 END:VEVENT
 BEGIN:VEVENT
-UID:048d86ccb0d4@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261204T030000Z
-DTEND:20261204T050000Z
-SUMMARY:Anti-ALPR Campaign Planning
-LOCATION:https://dsausa.zoom.us/j/82951017314
-DESCRIPTION:[MEETING] — Inland Empire DSA — This will be a call with our regional organizer\, David\, to help IJ plan out a strategic campaign centered around combating ALPRs (automated license plate readers). This is open to anyone interested in learning more about campaign planning\, members of IJ or anyone who hates mass s
-END:VEVENT
-BEGIN:VEVENT
-UID:641795ac8740@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261201T001500Z
-DTEND:20261201T021500Z
+UID:7841f5e513fa@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261210T021500Z
+DTEND:20261210T041500Z
 SUMMARY:Convention Planning Committee Meeting
 LOCATION:vc: 1536823174144987257
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join the CPC as we plan our chapter's 2nd Annual Local Convention!
+DESCRIPTION:[MEETING] — Inland Empire DSA — Join the CPC as we discuss all things 2nd Annual Local Convention!
+END:VEVENT
+BEGIN:VEVENT
+UID:cf9a4550fea7@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261209T030000Z
+DTEND:20261209T050000Z
+SUMMARY:Budget\, Finance\, and Fundraising Team meeting
+LOCATION:https://us06web.zoom.us/j/7533893010
+DESCRIPTION:[MEETING] — Inland Empire DSA — Join the BFF Team as we go over the Chapter’s finances. This includes budgeting\, planning and executing fundraising\, and working on fiscal policies. Check out our channel on IE DSA’s Discord server for more info.
+END:VEVENT
+BEGIN:VEVENT
+UID:0a1e8122ab8d@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261216T030000Z
+DTEND:20261216T050000Z
+SUMMARY:New Member Onboarding
+DESCRIPTION:[MEETING] — Inland Empire DSA — Join our monthly IE DSA New Member On-Boarding!     This is a group on-boarding event on Zoom (about 60–75 minutes) where you’ll meet other new members\, learn about what Inland Empire DSA is working on\, and find ways to get involved. The session is intera
 END:VEVENT
 BEGIN:VEVENT
 UID:4307dac67480@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261218T030000Z
 DTEND:20261218T050000Z
 SUMMARY:Political Education Committee Meeting
@@ -109,60 +127,16 @@ LOCATION:Meeting will be held in Discord
 DESCRIPTION:[MEETING] — Inland Empire DSA — Monthly meetings to recap the past month's activity\, prepare for the upcoming month\, and plan for the future! Join us in Discord to hear what we are cookin' up\, to offer feedback\, and get involved in the struggle to develop class consciousness!
 END:VEVENT
 BEGIN:VEVENT
-UID:7a5ecaed573b@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Southside Book Club
-LOCATION:Coffee Bean & Tea Leaf Menifee
-DESCRIPTION:[TEACH-IN] — Inland Empire DSA — We are reading Blackshirts and Reds and discussing it in our IE DSA Southside region! Each book club will cover a successive chapter of the book until we finish! Please join us if you live in the area!
-END:VEVENT
-BEGIN:VEVENT
-UID:0a1e8122ab8d@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261216T030000Z
-DTEND:20261216T050000Z
-SUMMARY:New Member Onboarding
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join our monthly IE DSA New Member On-Boarding!     This is a group on-boarding event on Zoom (about 60–75 minutes) where you’ll meet other new members\, learn about what Inland Empire DSA is working on\, and find ways to get involved. The session is intera
-END:VEVENT
-BEGIN:VEVENT
-UID:4895ca0c2bfa@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261208T030000Z
-DTEND:20261208T050000Z
-SUMMARY:What is Imperialism?
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join IE DSA's Political Education Committee  for a presentation and discussion about imperialism!    Tonight you'll learn all about the socialist definition of imperialism and how/why imperialist nations like our own support themselves through the e
-END:VEVENT
-BEGIN:VEVENT
-UID:42dee3951399@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261221T023000Z
-DTEND:20261221T043000Z
-SUMMARY:A Southside Gaming Social!
-LOCATION:https://maps.app.goo.gl/rwgJNviCwF6QLq9LA
-DESCRIPTION:[MEETING] — Inland Empire DSA — Calling all Inland Empire Southsiders! It's time to bring your nerdy sides out for a fun night of socializing and games. Whether you're playing cooperatively or competitively\, with cards games or in a board game of skill\, tonight is the perfect night find community with other lik
-END:VEVENT
-BEGIN:VEVENT
-UID:f4f36068c2f8@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261201T033000Z
-DTEND:20261201T053000Z
-SUMMARY:Electoral Committee Meeting
-LOCATION:vc: 1536822739346784287
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join the Electoral Committee (EC) for our regular meeting\, where we’ll discuss campaign updates\, endorsement work\, upcoming priorities\, and committee business. This meeting will be held virtually. For meeting details and access information\, please see the Electoral Committee chan
-END:VEVENT
-BEGIN:VEVENT
-UID:d9e4e8fe83b7@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261202T030000Z
-DTEND:20261202T050000Z
-SUMMARY:Budget\, Finance\, and Fundraising Team meeting
-LOCATION:https://us06web.zoom.us/j/7533893010
-DESCRIPTION:[MEETING] — Inland Empire DSA — Join the BFF Team as we go over the Chapter’s finances. This includes budgeting\, planning and executing fundraising\, and working on fiscal policies. Check out our channel on IE DSA’s Discord server for more info.
+UID:4733836cb3f7@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20270117T080000Z
+DTEND:20270117T100000Z
+SUMMARY:IE DSA Local Chapter Convention
+DESCRIPTION:[MEETING] — Inland Empire DSA — Description\, RSVP\, and time TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:ada5dc1780ba@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:"Light" Lit Circle @Qamaria
@@ -170,8 +144,24 @@ LOCATION:12729 W Foothill Blvd\, Rancho Cucamonga\, CA 91739
 DESCRIPTION:[MEETING] — Inland Empire DSA — Hello comrades! Let's meet up and talk socialism! This is basically a pol-ed social\, so bring a friend! At a "Light" Lit Circle\, rather than books\, we take some time to read an article or two\, make friends\, and just having a chill time just talkin' bout socialism! This will be th
 END:VEVENT
 BEGIN:VEVENT
+UID:644abe5589f6@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261222T030000Z
+DTEND:20261222T050000Z
+SUMMARY:What is Organizing?
+DESCRIPTION:[MEETING] — Inland Empire DSA — Join IE DSA's Political Education Committee for an intro-level presentation and discussion on What Is Organizing? We'll break down what organizing is\, how it's different from activism or volunteering\, and how ordinary people in the Inland Empire build real collective
+END:VEVENT
+BEGIN:VEVENT
+UID:ca08b5749569@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261221T080000Z
+DTEND:20261221T100000Z
+SUMMARY:Winter Break!
+DESCRIPTION:[MEETING] — Inland Empire DSA
+END:VEVENT
+BEGIN:VEVENT
 UID:9083eb2b6444@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261209T023000Z
 DTEND:20261209T043000Z
 SUMMARY:December Delegate Meeting
@@ -180,7 +170,7 @@ URL:https://ielabor.org/event/december-delegate-meeting-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:52853d30ab6f@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261211T210000Z
 DTEND:20261211T230000Z
 SUMMARY:Politics & Policy Committee Meeting
@@ -188,22 +178,51 @@ DESCRIPTION:[MEETING] — Inland Empire Labor Council — The Committee on Polit
 URL:https://ielabor.org/event/politics-policy-committee-meeting-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:6da971fd16ab@ragingcunt.com
-DTSTAMP:20261129T213020Z
-DTSTART:20261222T020000Z
-DTEND:20261222T040000Z
-SUMMARY:Riverside All Of Us or None November Meeting
+UID:054e0f9c6282@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261225T170000Z
+DTEND:20261225T190000Z
+SUMMARY:Office Closure
+DESCRIPTION:[ACTION] — Starting Over Inc — (Every Friday) — https://www.startingoverinc.org/events/office-closure
+URL:https://www.startingoverinc.org/events/office-closure
+END:VEVENT
+BEGIN:VEVENT
+UID:d02c91c412ad@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261210T020000Z
+DTEND:20261210T040000Z
+SUMMARY:Prison Board Preparation Family Workshop
+LOCATION:Starting Over Inc
+DESCRIPTION:[TEACH-IN] — Starting Over Inc — (Every Wednesday) — https://www.startingoverinc.org/events/prison-board-preparation-family-workshop-gpbml-6p5gy-mzxjj-hfccz-s9edl-fdeax-dl6ay-z624l-c29rt-rrdrg
+URL:https://www.startingoverinc.org/events/prison-board-preparation-family-workshop-gpbml-6p5gy-mzxjj-hfccz-s9edl-fdeax-dl6ay-z624l-c29rt-rrdrg
+END:VEVENT
+BEGIN:VEVENT
+UID:e407a1042dca@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:[Date Change] Riverside All Of Us or None December Meeting
 DESCRIPTION:[ACTION] — Starting Over Inc — Join us for a POTLUCK for our July Meeting!  Riverside All Of Us or None is part of a national organizing initiative of currently and formerly incarcerated people & allies advocating for the rights\, futures\, & dignity of those impacted by incarceration. RAOUON meets on the third — https://www.startingoverinc.org/events/riverside-all-of-us-or-none-monthly-meeting-xpxzt-hggjp-bpmls-gnmsc-n5zzg-x57ck-az8jk-8gtbt-ddnth-mzs4d-hc2m2
 URL:https://www.startingoverinc.org/events/riverside-all-of-us-or-none-monthly-meeting-xpxzt-hggjp-bpmls-gnmsc-n5zzg-x57ck-az8jk-8gtbt-ddnth-mzs4d-hc2m2
 END:VEVENT
 BEGIN:VEVENT
 UID:68d1c7966c92@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Build\, Believe\, Become: 8th Annual Fundraiser
 LOCATION:Benedict Castle
 DESCRIPTION:[ACTION] — Starting Over Inc — Join us for our 8th Annual Fundraiser Gala on December 12th\, 2026 at Benedict Castle.  Believe\, Build\, Become: The Power of Belonging  celebrates the thousands of reentering community members who’ve walked through our doors. This year’s gala will directly benefit our transitional — https://www.startingoverinc.org/events/build-believe-become-8th-annual-fundraiser
 URL:https://www.startingoverinc.org/events/build-believe-become-8th-annual-fundraiser
+END:VEVENT
+BEGIN:VEVENT
+UID:c005f9bb6460@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Food for LiFE
+LOCATION:6355 Riverside Avenue
+DESCRIPTION:[ACTION] — Starting Over Inc — (Every Saturday) — Fresh groceries are available bimonthly\, on every second and fourth Saturday of the month from 8 AM to 12 PM. Bags are provided.   Contact  office@startingoverinc.org  for questions\, to volunteer\, or to donate. You can also reach us at: (951) 898-0862 — https://www.startingoverinc.org/events/food-for-life-w3l92-3z2pt-48765-pcanr-4yd94-tm7pn-pa6em-nyaz2-m6r7d-j746b-66ks9-y3ylw-6lr6n-aa564-frdjn-3nm5r-zrp77
+URL:https://www.startingoverinc.org/events/food-for-life-w3l92-3z2pt-48765-pcanr-4yd94-tm7pn-pa6em-nyaz2-m6r7d-j746b-66ks9-y3ylw-6lr6n-aa564-frdjn-3nm5r-zrp77
 END:VEVENT
 END:VCALENDAR

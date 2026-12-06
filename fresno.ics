@@ -7,12 +7,40 @@ X-WR-CALNAME:RAGINGCUNT — Fresno
 X-WR-CALDESC:Real local organizing in Fresno\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
 UID:78ba64b59174@ragingcunt.com
-DTSTAMP:20261129T213020Z
+DTSTAMP:20261206T213420Z
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
 SUMMARY:Fresno Chapter Meeting ✊🏽
 LOCATION:Fresno Office
 DESCRIPTION:[MEETING] — PowerCA Action — Turn your passion into action! Join us as we dive deeper into the issues we are facing in Fresno. We are coming together as folks who care about our communities to build community\, map out where in Fresno we see these issues occurring\, and learn how to take action on them togethe — https://www.mobilize.us/powercaaction/event/1046896/
 URL:https://www.mobilize.us/powercaaction/event/1046896/
+END:VEVENT
+BEGIN:VEVENT
+UID:67c2dbede4fb@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20270129T020000Z
+DTEND:20270129T040000Z
+SUMMARY:Statewide Membership Power Calls 2027
+DESCRIPTION:[MUTUAL AID] — PowerCA Action — (Recurring) — Get in\, loser\, we're exposing greedy utility CEOs and exploitative billionaires! Join us on Dec 17\, 2026 6:00 PM to 7:15 PM for "The Corporate Burn Book" a Mean Girls themed digital rally and interactive workshop where we spill the tea on rate hikes\, outrageous executive bonuses\, — https://www.mobilize.us/powercaaction/event/1083891/
+URL:https://www.mobilize.us/powercaaction/event/1083891/
+END:VEVENT
+BEGIN:VEVENT
+UID:50f923693684@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261211T020000Z
+DTEND:20261211T040000Z
+SUMMARY:Fresno Utilities Hike Text and Phone Bank
+DESCRIPTION:[ACTION] — PowerCA Action — The City of Fresno wants to raise our water and sewer bills starting January 1\, 2027. By 2031\, Fresno families could be paying up to $215+ more a year!\nFresno families are already feeling crushed by rising costs of rent\, gas\, groceries and healthcare. The City wants us to give mo — https://www.mobilize.us/powercaaction/event/1084109/
+URL:https://www.mobilize.us/powercaaction/event/1084109/
+END:VEVENT
+BEGIN:VEVENT
+UID:b301f9d877c6@ragingcunt.com
+DTSTAMP:20261206T213420Z
+DTSTART:20261229T170000Z
+DTEND:20261229T190000Z
+SUMMARY:Stop The Proposed Fresno Water Bill Increase: Pack City Hall! December 29th
+LOCATION:Fresno City Hall
+DESCRIPTION:[ACTION] — PowerCA Action — The City of Fresno wants to raise our water and sewer bills starting January 1\, 2027. By 2031\, Fresno families could be paying up to $215+ more a year! Fresno families are already feeling crushed by rising costs of rent\, gas\, groceries and healthcare. The City wants us to give mo — https://www.mobilize.us/powercaaction/event/1084126/
+URL:https://www.mobilize.us/powercaaction/event/1084126/
 END:VEVENT
 END:VCALENDAR
