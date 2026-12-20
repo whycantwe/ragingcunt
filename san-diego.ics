@@ -6,111 +6,36 @@ METHOD:PUBLISH
 X-WR-CALNAME:RAGINGCUNT — San Diego
 X-WR-CALDESC:Real local organizing in San Diego\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
-UID:32b302b2d4ca@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T153000Z
-DTEND:20261216T173000Z
-SUMMARY:Weekly 22nd Street Bridge Bannering Over Hwy 94 | Wednesdays
-LOCATION:22nd St. Bridge over Hwy 94
-DESCRIPTION:[ACTION] — Visibility Brigade San Diego — We provide large physical messaging in the real world to connect with and activate voters to demonstrate that resistance is possible. Bring a sign for cars on the bridge or just wave to the cars passing below. You can also bring a flag\, chair\, bubbles\, music\, or anything else you — https://www.mobilize.us/visibilitybrigadesandiego/event/859696/
-URL:https://www.mobilize.us/visibilitybrigadesandiego/event/859696/
-END:VEVENT
-BEGIN:VEVENT
-UID:87ba7872f5f2@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261217T233000Z
-DTEND:20261218T013000Z
-SUMMARY:Meade Ave Bridge Bannering Over I-805
-LOCATION:Meade Ave Bridge Over I-805
-DESCRIPTION:[ACTION] — Visibility Brigade San Diego — Meet on the Meade Ave bridge over I-805.\n\nWe provide large physical messaging in the real world to connect with and activate voters to demonstrate that resistance is possible. Bring a sign for cars on the bridge or just wave to the cars passing below. You can also bring a flag\, c — https://www.mobilize.us/visibilitybrigadesandiego/event/860202/
-URL:https://www.mobilize.us/visibilitybrigadesandiego/event/860202/
-END:VEVENT
-BEGIN:VEVENT
-UID:57eacfabbae3@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261214T233000Z
-DTEND:20261215T013000Z
-SUMMARY:6th Ave Bridge Bannering Over I-5
-LOCATION:6th Avenue Bridge Over I-5
-DESCRIPTION:[ACTION] — Visibility Brigade San Diego — There is street parking\, but a lot of it is metered\; Linda will have quarters with her on the bridge in case you need some.  There aren't meters on the bridge itself so try to nab a spot there first. \n\nWe provide large physical messaging in the real world to connect with and acti — https://www.mobilize.us/visibilitybrigadesandiego/event/921496/
-URL:https://www.mobilize.us/visibilitybrigadesandiego/event/921496/
-END:VEVENT
-BEGIN:VEVENT
-UID:a370e21dc069@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T153000Z
-DTEND:20261218T173000Z
-SUMMARY:Feet on the Street - Pop Up Protest every 3rd Friday Edition
-LOCATION:Bay Boulevard Park
-DESCRIPTION:[ACTION] — Indivisible — Pop Up Bridge Protest\n\nFriday\, December 18\, 2026h*\n7:30 to 8:30am\nF Street over the 5 freeway\nnavigate and park at Bay Boulevard Park\n\n**we are planning this to be a monthly\, 3rd Friday of the month event!  So many eyes see these signs on their way to work.**\n\n*A core principle b — https://www.mobilize.us/visibilitybrigadesandiego/event/1034144/
-URL:https://www.mobilize.us/visibilitybrigadesandiego/event/1034144/
-END:VEVENT
-BEGIN:VEVENT
-UID:98062e6076ed@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T150000Z
-DTEND:20261218T170000Z
+UID:3facfb320c88@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20270108T150000Z
+DTEND:20270108T170000Z
 SUMMARY:Bridge Visibility Mariposa Overpass
 DESCRIPTION:[ACTION] — Activate San Diego — (Recurring) — Resist ICE\, tax breaks for the wealthy\, the lawlessness coming from the White House\, arrests of nonviolent immigrants\, violations of Due Process\, ignoring the U.S. Constitution\, destruction of long standing International treaties and foreign aid and the disappearance of humanitar — https://www.mobilize.us/visibilitybrigadesandiego/event/1084921/
 URL:https://www.mobilize.us/visibilitybrigadesandiego/event/1084921/
 END:VEVENT
 BEGIN:VEVENT
-UID:8b7687895578@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T160000Z
-DTEND:20261216T180000Z
-SUMMARY:Bridge Visibility Dallas Overpass Popup
-DESCRIPTION:[ACTION] — Activate San Diego — Resist ICE\, tax breaks for the wealthy\, the lawlessness coming from the White House\, arrests of nonviolent immigrants\, violations of Due Process\, ignoring the U.S. Constitution\, destruction of long standing International treaties and foreign aid and the disappearance of humanitar — https://www.mobilize.us/visibilitybrigadesandiego/event/1085334/
-URL:https://www.mobilize.us/visibilitybrigadesandiego/event/1085334/
+UID:75413e1cc5b0@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261230T160000Z
+DTEND:20261230T180000Z
+SUMMARY:Bridge Visibility Grossmont College Overpass Popup
+LOCATION:Grossmont College Drive over CA-125
+DESCRIPTION:[ACTION] — Activate San Diego — Resist ICE\, tax breaks for the wealthy\, the lawlessness coming from the White House\, arrests of nonviolent immigrants\, violations of Due Process\, ignoring the U.S. Constitution\, destruction of long standing International treaties and foreign aid and the disappearance of humanitar — https://www.mobilize.us/visibilitybrigadesandiego/event/1086259/
+URL:https://www.mobilize.us/visibilitybrigadesandiego/event/1086259/
 END:VEVENT
 BEGIN:VEVENT
-UID:234a4f04c979@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T170000Z
-DTEND:20261219T190000Z
-SUMMARY:Growing & Glowing: Hands-on Cooking with a focus on pregnant and new-parents
-LOCATION:4061 Fairmount Ave\, San Diego\, CA 92105\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every other Saturday) — Foodshed Coop is proud to present Growing & Glowing\, a series of hands-on cooking classes for pregnant and new parents. Every family that attends this free class gets a $15 voucher to our Saturday market\, because #farmersfoodismedicine.     🗓️ Saturdays 9-10am
-END:VEVENT
-BEGIN:VEVENT
-UID:7ebeb3270c71@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:San Diego Artists Unified Monthly Meeting
-LOCATION:Centro Cultural de la Raza\, 2004 Park Blvd\, San Diego\, CA 92101\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Flyer
-END:VEVENT
-BEGIN:VEVENT
-UID:68b6a025cfcd@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
-LOCATION:Encinitas Blvd & El Camino Real.\, Encinitas
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday)
-END:VEVENT
-BEGIN:VEVENT
-UID:346784ea19cd@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261217T183000Z
-DTEND:20261217T203000Z
-SUMMARY:ICE out of SD Rally
-LOCATION:Edward J.Schwartz federal Building\, 880 Front St\, San Diego\, CA 92101\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday) — Join concerned residents\, activists\, and organizers outside the Edward J. Schwartz Federal Building in Downtown San Diego to demonstrate staunch opposition to ICE\, the mistreatment of human beings in their custody\, and the illegal detention of innocent people.
-END:VEVENT
-BEGIN:VEVENT
-UID:c37a6bb7d038@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261227T180000Z
-DTEND:20261227T200000Z
-SUMMARY:Garden Workshop in Bonita
-LOCATION:Sweetwater Community Garden\, 5354 Sweetwater Rd\, Bonita\, CA 91902\, USA
-DESCRIPTION:[TEACH-IN] — Activist San Diego — (Monthly) — Flyer
+UID:e876260325b9@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:South Bay Banner Drop
+LOCATION:H Street & Interstate 5 Business Loop\, H St & I-5BL\, Chula Vista\, CA 91910\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — H Street over I-5 in Chula Vista. Park at Trolley Station or on the street. Lead by Rev. Danny
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff313ebe463@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20261225T200000Z
 DTEND:20261225T220000Z
 SUMMARY:Care not Cages - Courthouse Rally
@@ -118,26 +43,17 @@ LOCATION:1100 Union St\, San Diego\, CA 92101\, USA
 DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Where: San Diego County Courthouse  Demand CARE NOT CAGES and share stories of loved ones struggling with mental illness who are incarcerated and mistreated.  More Info
 END:VEVENT
 BEGIN:VEVENT
-UID:0871e473c8e9@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261214T000000Z
-DTEND:20261214T020000Z
+UID:387a7b105e85@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20270111T000000Z
+DTEND:20270111T020000Z
 SUMMARY:DSA Book Club -How to Hide an Empire
 LOCATION:Logan Heights
 DESCRIPTION:[TEACH-IN] — Activist San Diego — (Monthly) — A History of the Greater United States by Daniel Immerwahr Chapters 9-12 - Feb 14\, Chapters 13-17 March 8\, Chapters 18-22 April 12.  All welcome\, <a href="https://www.google.com/url?q=https://dsasandiego.org/events&sa=D&source=calendar&usd=2&usg=AOvVaw2hKSKBk-N
 END:VEVENT
 BEGIN:VEVENT
-UID:039c335a364b@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20270106T030000Z
-DTEND:20270106T050000Z
-SUMMARY:Veterans For Peace Meeting
-LOCATION:4170 Front St\, San Diego\, CA 92103\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Monthly meeting is at the Hillcrest First Unitarian Universalist Church 4170 Front St. Room 323 All are welcome.  Flyer      Zoom also available.      <a href="https://us02web.zoom.u
-END:VEVENT
-BEGIN:VEVENT
 UID:212eae35f397@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270109T020000Z
 DTEND:20270109T040000Z
 SUMMARY:Monthly Community Self-Defense Coalition
@@ -146,7 +62,7 @@ DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Flyer   We invite
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe71e785bf4@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270108T183000Z
 DTEND:20270108T203000Z
 SUMMARY:Food Distribution and Clothing Swap City Heights
@@ -154,80 +70,35 @@ LOCATION:4455 Wightman St\, San Diego\, CA 92105\, USA
 DESCRIPTION:[MUTUAL AID] — Activist San Diego — (Monthly) — At Officer Jeremy Henwood Memorial Park 4455 Wightman Street  San Diego\, ca 92105   Flyer  Bagging begins at 10:30 Distribution at noon.
 END:VEVENT
 BEGIN:VEVENT
-UID:2e32a49a9bcf@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T233000Z
-DTEND:20261219T013000Z
+UID:20b1afc1de75@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261223T003000Z
+DTEND:20261223T023000Z
+SUMMARY:Demonstrate for Democracy - Mira Mesa
+LOCATION:Mira Mesa Boulevard & Westview Parkway\, Mira Mesa Blvd & Westview Pkwy\, San Diego\, CA 92126\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Tuesday) — Make Good Trouble and Demonstrate for Democracy! Every Tuesday 4:30-6:30 Mira Mesa Blvd & Westview Parkway\, Mira Mesa. Bring your signs!  Flyer
+END:VEVENT
+BEGIN:VEVENT
+UID:21c4f9f86bbd@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261224T153000Z
+DTEND:20261224T173000Z
 SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
-LOCATION:Encinitas Blvd & El Camino Real.\, Encinitas
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday)
-END:VEVENT
-BEGIN:VEVENT
-UID:dc4d7ce66dd9@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Ocean Beach Peace Vigil
-LOCATION:Newport Ave & Abbott St\, San Diego\, CA 92107\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday) — Flyer
-END:VEVENT
-BEGIN:VEVENT
-UID:6ae84538fed3@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
-LOCATION:Chesterfield Dr & S Coast Hwy 101\, Encinitas (Magic Carpet Ride statue)\, Cardiff by the Sea\, CA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday)
-END:VEVENT
-BEGIN:VEVENT
-UID:5f70eb24b248@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T230000Z
-DTEND:20261217T010000Z
-SUMMARY:East County Banner Drop
-LOCATION:Severin/Fuerte overpass I-8 Severin Dr La Mesa\, CA 91941
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Wednesday) — Bridge Visibility Severin Overpass         Come with your large banners\, flags and word scrabble block signs.  Resist tyranny\, attacks on the Constitution and the rule of law!  Meet on the Severin/ Fuerte overpass.  Every Wednesday 3:00-4:30 pm.
-END:VEVENT
-BEGIN:VEVENT
-UID:0d6bb01b0be4@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261215T153000Z
-DTEND:20261215T173000Z
-SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
-LOCATION:Rancho Santa Fe & San Marcos Blvd\, San Marcos
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Tuesday)
-END:VEVENT
-BEGIN:VEVENT
-UID:0e905e94f9ab@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T010000Z
-DTEND:20261218T030000Z
-SUMMARY:North Park Banner Drop
-LOCATION:4371 Boundary St\, San Diego\, CA 92116\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday) — Location: Meade Ave Bridge Over I-805. We provide large physical messaging in the real world to connect with and activate voters to demonstrate that resistance is possible. Bring a sign for cars on the bridge or just wave to the cars passing below. \n\nInfo/Register link: https://
-END:VEVENT
-BEGIN:VEVENT
-UID:5a4e720726df@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T003000Z
-DTEND:20261218T023000Z
-SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
 LOCATION:Palomar Airport Rd & El Camino Real\, Carlsbad
 DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday)
 END:VEVENT
 BEGIN:VEVENT
-UID:8418fb15b66d@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261217T010000Z
-DTEND:20261217T030000Z
+UID:7d122aeec74f@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261224T010000Z
+DTEND:20261224T030000Z
 SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
 LOCATION:N Coast Hwy & Mission Ave\, Oceanside\, CA 92054
 DESCRIPTION:[ACTION] — Activist San Diego — (Every Wednesday)
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7bebf4b3d9@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
@@ -235,35 +106,17 @@ LOCATION:Magic carpet ride\, 2324 S Coast Hwy 101\, Cardiff\, CA 92007\, USA
 DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — Magic Carpet Ride statue
 END:VEVENT
 BEGIN:VEVENT
-UID:4ef05e3869c8@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T003000Z
-DTEND:20261216T023000Z
-SUMMARY:Demonstrate for Democracy - Mira Mesa
-LOCATION:Mira Mesa Boulevard & Westview Parkway\, Mira Mesa Blvd & Westview Pkwy\, San Diego\, CA 92126\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Tuesday) — Make Good Trouble and Demonstrate for Democracy! Every Tuesday 4:30-6:30 Mira Mesa Blvd & Westview Parkway\, Mira Mesa. Bring your signs!  Flyer
-END:VEVENT
-BEGIN:VEVENT
-UID:ca6766dd4352@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Ocean Beach Peace Vigil
-LOCATION:32.751084\, -117.242325
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Saturday) — The corner of West Point Loma Blvd and Sunset Cliffs Blvd\, San Diego\, CA  More Info
-END:VEVENT
-BEGIN:VEVENT
-UID:3f1afb869dfd@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Palestine Vigil at Kook Statue Cardiff
-LOCATION:South Coast Highway 101 & Chesterfield Drive\, S Coast Hwy 101 & Chesterfield Dr\, Encinitas\, CA 92007\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — Chris is the lead.
+UID:4cd695a129a0@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261225T010000Z
+DTEND:20261225T030000Z
+SUMMARY:North Park Banner Drop
+LOCATION:4371 Boundary St\, San Diego\, CA 92116\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday) — Location: Meade Ave Bridge Over I-805. We provide large physical messaging in the real world to connect with and activate voters to demonstrate that resistance is possible. Bring a sign for cars on the bridge or just wave to the cars passing below. \n\nInfo/Register link: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:49295267da45@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:DSA Book Club -How to Hide an Empire
@@ -271,52 +124,169 @@ LOCATION:Logan Heights
 DESCRIPTION:[TEACH-IN] — Activist San Diego — (Monthly) — A History of the Greater United States by Daniel Immerwahr Chapters 9-12 - Feb 14\, Chapters 13-17 March 8\, Chapters 18-22 April 12.  All welcome\,  RSVP  for location    Flyer
 END:VEVENT
 BEGIN:VEVENT
-UID:cb1fcf5fd76d@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261218T003000Z
-DTEND:20261218T023000Z
+UID:cdb7dacbf52f@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T213000Z
+DTEND:20261220T233000Z
+SUMMARY:Occupy Otay Sunday Action
+LOCATION:Otay Mesa Detention Center\, 7488 Calzada De La Fuente\, San Diego\, CA 92154\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — Bring a sigh\, music\, friends\, your voice.\\  Flyer
+END:VEVENT
+BEGIN:VEVENT
+UID:063ea4443612@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261226T010000Z
+DTEND:20261226T030000Z
+SUMMARY:Ocean Beach Peace Vigil
+LOCATION:Newport Ave & Abbott St\, San Diego\, CA 92107\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday) — Flyer
+END:VEVENT
+BEGIN:VEVENT
+UID:4b94a61da488@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261225T003000Z
+DTEND:20261225T023000Z
+SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
+LOCATION:Palomar Airport Rd & El Camino Real\, Carlsbad
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday)
+END:VEVENT
+BEGIN:VEVENT
+UID:a608603f078f@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
+SUMMARY:Otay Mesa Vigil
+LOCATION:Otay Mesa Detention Center\, 7488 Calzada De La Fuente\, San Diego\, CA 92154\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — Bring music\, drums\, kites\, signs\, friends.  This Sunday. And every Sunday. ✨ We gather to show up\, to bear witness\, and to offer hope + solidarity to the hostages inside.  We listen. We take direct information from the hostages about what they actually need. And
+END:VEVENT
+BEGIN:VEVENT
+UID:d21156bfdbb1@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261222T153000Z
+DTEND:20261222T173000Z
+SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
+LOCATION:Rancho Santa Fe & San Marcos Blvd\, San Marcos
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Tuesday)
+END:VEVENT
+BEGIN:VEVENT
+UID:f47ea24b789e@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261225T003000Z
+DTEND:20261225T023000Z
 SUMMARY:Kensington Neighborhood Banner Drop
 LOCATION:3938 Adams Ave\, San Diego\, CA 92116\, USA
 DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday) — Adams Ave. Bridge over I-15. 3938 Adams Ave. 92116  Adams Ave. Neighbors United for Democracy  CONTACT PERSON: Susan (   adamsave2026@gmail.com )
 END:VEVENT
 BEGIN:VEVENT
-UID:7638fb52b430@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261217T153000Z
-DTEND:20261217T173000Z
+UID:3f1afb869dfd@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Palestine Vigil at Kook Statue Cardiff
+LOCATION:South Coast Highway 101 & Chesterfield Drive\, S Coast Hwy 101 & Chesterfield Dr\, Encinitas\, CA 92007\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — Chris is the lead.
+END:VEVENT
+BEGIN:VEVENT
+UID:46f064e1eedc@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T213000Z
+DTEND:20261220T233000Z
+SUMMARY:Solidarity event at Otay Mesa Detention Center
+LOCATION:Otay Mesa Detention Center\, 7488 Calzada De La Fuente\, San Diego\, CA 92154\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — San Diego Families for Justice.  See Flyer
+END:VEVENT
+BEGIN:VEVENT
+UID:bedebb6b74b8@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261225T233000Z
+DTEND:20261226T013000Z
 SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
-LOCATION:Palomar Airport Rd & El Camino Real\, Carlsbad
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday)
+LOCATION:Encinitas Blvd & El Camino Real.\, Encinitas
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday)
+END:VEVENT
+BEGIN:VEVENT
+UID:c37a6bb7d038@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:Garden Workshop in Bonita
+LOCATION:Sweetwater Community Garden\, 5354 Sweetwater Rd\, Bonita\, CA 91902\, USA
+DESCRIPTION:[TEACH-IN] — Activist San Diego — (Monthly) — Flyer
+END:VEVENT
+BEGIN:VEVENT
+UID:039c335a364b@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20270106T030000Z
+DTEND:20270106T050000Z
+SUMMARY:Veterans For Peace Meeting
+LOCATION:4170 Front St\, San Diego\, CA 92103\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Monthly meeting is at the Hillcrest First Unitarian Universalist Church 4170 Front St. Room 323 All are welcome.  Flyer      Zoom also available.      <a href="https://us02web.zoom.u
 END:VEVENT
 BEGIN:VEVENT
 UID:513ada246ab7@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270114T030000Z
 DTEND:20270114T050000Z
 SUMMARY:Let's Unpack Our Whiteness
 DESCRIPTION:[ACTION] — Activist San Diego — (Monthly) — Dialogues is a monthly practice of community care and political grounding—so whether we are in the heat of crisis\, planning a campaign\, or taking action in the streets\, we remain resourced and rooted in our values. By building resilience and relationships together\, we’re able to
 END:VEVENT
 BEGIN:VEVENT
-UID:e876260325b9@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:South Bay Banner Drop
-LOCATION:H Street & Interstate 5 Business Loop\, H St & I-5BL\, Chula Vista\, CA 91910\, USA
-DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday) — H Street over I-5 in Chula Vista. Park at Trolley Station or on the street. Lead by Rev. Danny
+UID:5262de5d7b6d@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261223T230000Z
+DTEND:20261224T010000Z
+SUMMARY:East County Banner Drop
+LOCATION:Severin/Fuerte overpass I-8 Severin Dr La Mesa\, CA 91941
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Wednesday) — Bridge Visibility Severin Overpass         Come with your large banners\, flags and word scrabble block signs.  Resist tyranny\, attacks on the Constitution and the rule of law!  Meet on the Severin/ Fuerte overpass.  Every Wednesday 3:00-4:30 pm.
 END:VEVENT
 BEGIN:VEVENT
-UID:e2a887d604a7@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T000000Z
-DTEND:20261216T020000Z
+UID:324c13d2e2f5@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261224T183000Z
+DTEND:20261224T203000Z
+SUMMARY:ICE out of SD Rally
+LOCATION:Edward J.Schwartz federal Building\, 880 Front St\, San Diego\, CA 92101\, USA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Thursday) — Join concerned residents\, activists\, and organizers outside the Edward J. Schwartz Federal Building in Downtown San Diego to demonstrate staunch opposition to ICE\, the mistreatment of human beings in their custody\, and the illegal detention of innocent people.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae84538fed3@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:RALLY for JUSTICE in PALESTINE & EVERYWHERE\, WEEKLY OPPORTUNITIES in North County
+LOCATION:Chesterfield Dr & S Coast Hwy 101\, Encinitas (Magic Carpet Ride statue)\, Cardiff by the Sea\, CA
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Sunday)
+END:VEVENT
+BEGIN:VEVENT
+UID:9b4b0a0ba0a0@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:Ocean Beach Peace Vigil
+LOCATION:32.751084\, -117.242325
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Saturday) — The corner of West Point Loma Blvd and Sunset Cliffs Blvd\, San Diego\, CA  More Info
+END:VEVENT
+BEGIN:VEVENT
+UID:291476926b87@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261223T000000Z
+DTEND:20261223T020000Z
 SUMMARY:Rally Against Genocide\, SdProJustice\, North County San Diego\, CA:
 LOCATION:\, Rancho Santa Fe & San Marcos Blvd\, San Marcos
 DESCRIPTION:[ACTION] — Activist San Diego — (Every Tuesday)
 END:VEVENT
 BEGIN:VEVENT
+UID:4b8ec4185b77@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261226T003000Z
+DTEND:20261226T023000Z
+SUMMARY:Rally Against Genocide\, Rally for Justice\, North County San Diego\, CA:
+LOCATION:Encinitas Blvd & El Camino Real.\, Encinitas
+DESCRIPTION:[ACTION] — Activist San Diego — (Every Friday)
+END:VEVENT
+BEGIN:VEVENT
 UID:4de62d1f301d@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270109T220000Z
 DTEND:20270110T000000Z
 SUMMARY:General Meeting
@@ -324,15 +294,24 @@ DESCRIPTION:[TENANT] — Tenant Councils of San Diego — (Monthly) — Every se
 END:VEVENT
 BEGIN:VEVENT
 UID:20142677086c@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20261223T033000Z
 DTEND:20261223T053000Z
 SUMMARY:Organizing Committee Meeting
 DESCRIPTION:[TENANT] — Tenant Councils of San Diego — (Every other Tuesday)
 END:VEVENT
 BEGIN:VEVENT
+UID:1a29d05b15be@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261229T023000Z
+DTEND:20261229T043000Z
+SUMMARY:Amn'styInt'rn'lMtg
+LOCATION:The Station\, 2204 Fern St.\, San Diego\, CA 92104
+DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — Join us for our regularly-scheduled Amnesty International Group 137 meeting. We meet the second and fourth Mondays of every month from 6:30 - 8:30 pm. We'll be writing letters on urgent actions and discussing plans for future events. For more information\, please visit <a href
+END:VEVENT
+BEGIN:VEVENT
 UID:54c6c2afd2ab@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270108T020000Z
 DTEND:20270108T040000Z
 SUMMARY:KNSJ.CmUnityRadioMtg
@@ -340,33 +319,41 @@ LOCATION:Friends Center Round Room
 DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — General Meeting - Newcomers welcome!      At this time we are conducting virtual meetings the first Thursday of each month.  To join download the Zoom app\, send an email to  info@KNSJ.org  or text 619-283-1100\, and
 END:VEVENT
 BEGIN:VEVENT
-UID:b6ac16aaf42e@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261215T023000Z
-DTEND:20261215T043000Z
-SUMMARY:Amn'styInt'rn'lMtg
-LOCATION:The Station\, 2204 Fern St.\, San Diego\, CA 92104
-DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — Join us for our regularly-scheduled Amnesty International Group 137 meeting. We meet the second and fourth Mondays of every month from 6:30 - 8:30 pm. We'll be writing letters on urgent actions and discussing plans for future events. For more information\, please visit http://www.
-END:VEVENT
-BEGIN:VEVENT
-UID:b7a4b49f7f8d@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:OB.PeaceVigil
-DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Every Saturday) — CodePink
-END:VEVENT
-BEGIN:VEVENT
-UID:f4e2bebee63e@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T170000Z
-DTEND:20261219T190000Z
+UID:33c7deec7bdd@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
 SUMMARY:PDAEndWar&Ocp'nZm
 DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly)
 END:VEVENT
 BEGIN:VEVENT
+UID:658e1c68f60d@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261223T080000Z
+DTEND:20261223T100000Z
+SUMMARY:PRC Bulletin
+LOCATION:Online
+DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Every Wednesday)
+END:VEVENT
+BEGIN:VEVENT
+UID:18e850acd6d4@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261222T020000Z
+DTEND:20261222T040000Z
+SUMMARY:ActvstSDCmUnityMtg
+DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — ActivistSDCommUnityMeeting:\nPotluck at 6pm\, Meeting at 6:30
+END:VEVENT
+BEGIN:VEVENT
+UID:d96e11e1be08@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:OB.PeaceVigil
+DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Every Saturday) — CodePink
+END:VEVENT
+BEGIN:VEVENT
 UID:d808ec8516a6@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20261226T013000Z
 DTEND:20261226T033000Z
 SUMMARY:TrtMIDntMstrtMIMtg
@@ -374,65 +361,58 @@ LOCATION:Boys Club\, Imperial Ave.
 DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — The families invite you to us for this second special social get-together of this month!  At the Boys Club on Imperial Ave.   Please RSVP.  Contact Cheryl Canson at  cheryl.canson2@gmail.com    Mothers Against
 END:VEVENT
 BEGIN:VEVENT
-UID:c29b76c88b7c@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261216T080000Z
-DTEND:20261216T100000Z
-SUMMARY:PRC Bulletin
-LOCATION:Online
-DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Every Wednesday)
-END:VEVENT
-BEGIN:VEVENT
 UID:3d7c8c3cb2a6@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:PeaceChurchWorship
 DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Every Sunday)
 END:VEVENT
 BEGIN:VEVENT
-UID:18e850acd6d4@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261222T020000Z
-DTEND:20261222T040000Z
-SUMMARY:ActvstSDCmUnityMtg
-DESCRIPTION:[ACTION] — Peace Resource Center of San Diego — (Monthly) — ActivistSDCommUnityMeeting:\nPotluck at 6pm\, Meeting at 6:30
+UID:2d0e65c45095@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20270104T003000Z
+DTEND:20270104T023000Z
+SUMMARY:Youth4Climate + Youth v. Oil Alumni Social
+LOCATION:\, San Diego\, California\,
+DESCRIPTION:[ACTION] — SanDiego350 — Join us to make vision boards for 2027 and meet alumni of Youth4Climate and Youth v. Oil to hear about what they’ve been up to after high school. \nIf you have old magazine or other things you’d be willing to let us use for vision boards\, please bring them!\nLocation: TBD\nIf you ar — https://sandiego350.org/event/civi_event_1897/
+URL:https://sandiego350.org/event/civi_event_1897/
 END:VEVENT
 BEGIN:VEVENT
 UID:38c96df86494@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270220T200000Z
 DTEND:20270220T220000Z
 SUMMARY:Data Center Town Hall
 LOCATION:PANA @ 5555 University Ave\, San Diego\, California\, 92105
-DESCRIPTION:[ACTION] — SanDiego350 — Join us for an in-person Community Town Hall Meeting in partnership with Environmental Health Coalition\, Climate Action Campaign\, Sierra Club SD\, and Take Action San Diego with educational speakers\, interactive activities\, and organization booths. We will be providing free lunch — https://sandiego350.org/event/civi_event_1896/
+DESCRIPTION:[ACTION] — SanDiego350 — Join us for an in-person Community Town Hall Meeting in partnership with Environmental Health Coalition\, Climate Action Campaign\, Sierra Club SD\, Take Action San Diego\, and San Diego United with educational speakers\, interactive activities\, and organization booths. We will be pro — https://sandiego350.org/event/civi_event_1896/
 URL:https://sandiego350.org/event/civi_event_1896/
 END:VEVENT
 BEGIN:VEVENT
-UID:df291e4d2946@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261230T030000Z
-DTEND:20261230T050000Z
-SUMMARY:SDVFP Executive Committee Zoom Meeting
-LOCATION:Join Zoom Meeting https://us02web.zoom.us/j/81758523198?pwd=Jx9SIbRYq8QFflQS415KRyZzHb4mfp.1
-DESCRIPTION:[ACTION] — San Diego Veterans For Peace — (Monthly) — Join Zoom Meeting  https://us02web.zoom.us/j/ 81758523198?pwd= Jx9SIbRYq8QFflQS415KRyZzHb4mfp .1
-END:VEVENT
-BEGIN:VEVENT
-UID:b22ac9e3bad5@ragingcunt.com
-DTSTAMP:20261214T044346Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:OB Gaza Peace Rally
-LOCATION:Sunset Cliffs Boulevard & West Point Loma Boulevard\, Sunset Cliffs Blvd & W Point Loma Blvd\, San Diego\, CA 92107\, USA
-DESCRIPTION:[ACTION] — San Diego Veterans For Peace — (Every Saturday) — Bring a friend.
-END:VEVENT
-BEGIN:VEVENT
 UID:ad42a1dd5987@ragingcunt.com
-DTSTAMP:20261214T044346Z
+DTSTAMP:20261220T180413Z
 DTSTART:20270106T030000Z
 DTEND:20270106T050000Z
 SUMMARY:Monthly Chapter 91 Meeting
 LOCATION:4190 Front St\, San Diego\, CA 92103\, USA
 DESCRIPTION:[ACTION] — San Diego Veterans For Peace — (Monthly) — First Unitarian Universalist Church of San Diego   4190 Front St. Room 323  San Diego\, CA 92103  You can also attend on Zoom\, using this link:     http
+END:VEVENT
+BEGIN:VEVENT
+UID:62b56606ab40@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:OB Gaza Peace Rally
+LOCATION:Sunset Cliffs Boulevard & West Point Loma Boulevard\, Sunset Cliffs Blvd & W Point Loma Blvd\, San Diego\, CA 92107\, USA
+DESCRIPTION:[ACTION] — San Diego Veterans For Peace — (Every Saturday) — Bring a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:df291e4d2946@ragingcunt.com
+DTSTAMP:20261220T180413Z
+DTSTART:20261230T030000Z
+DTEND:20261230T050000Z
+SUMMARY:SDVFP Executive Committee Zoom Meeting
+LOCATION:Join Zoom Meeting https://us02web.zoom.us/j/81758523198?pwd=Jx9SIbRYq8QFflQS415KRyZzHb4mfp.1
+DESCRIPTION:[ACTION] — San Diego Veterans For Peace — (Monthly) — Join Zoom Meeting  https://us02web.zoom.us/j/ 81758523198?pwd= Jx9SIbRYq8QFflQS415KRyZzHb4mfp .1
 END:VEVENT
 END:VCALENDAR
