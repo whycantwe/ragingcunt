@@ -7,7 +7,7 @@ X-WR-CALNAME:RAGINGCUNT — Oakland
 X-WR-CALDESC:Real local organizing in Oakland\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
 UID:8ce77cacb3e0@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270121T030000Z
 DTEND:20270121T050000Z
 SUMMARY:🌹 Housing Committee Monthly Meeting - January
@@ -17,7 +17,7 @@ URL:https://www.eastbaydsa.org/events/6195/2027-01-20-housing-committee-monthly-
 END:VEVENT
 BEGIN:VEVENT
 UID:c0e208e2b238@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270318T020000Z
 DTEND:20270318T040000Z
 SUMMARY:🌹 Housing Committee Monthly Meeting - March
@@ -27,7 +27,7 @@ URL:https://www.eastbaydsa.org/events/6196/2027-03-17-housing-committee-monthly-
 END:VEVENT
 BEGIN:VEVENT
 UID:25a1e31bd33d@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270218T030000Z
 DTEND:20270218T050000Z
 SUMMARY:🌹 Housing Committee Monthly Meeting - February
@@ -37,7 +37,7 @@ URL:https://www.eastbaydsa.org/events/6197/2027-02-17-housing-committee-monthly-
 END:VEVENT
 BEGIN:VEVENT
 UID:d407670e3288@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270108T023000Z
 DTEND:20270108T043000Z
 SUMMARY:🌹Divest from Apartheid Community Engagement Meeting🌹
@@ -46,7 +46,7 @@ URL:https://www.eastbaydsa.org/events/6112/2027-01-07-divest-from-apartheid-comm
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdaf7eedaf8@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270117T020000Z
 DTEND:20270117T040000Z
 SUMMARY:Inaugural Celebration Dance for Claudia Jiménez!
@@ -55,18 +55,8 @@ DESCRIPTION:[MEETING] — East Bay DSA — Come celebrate our victory with the s
 URL:https://www.eastbaydsa.org/events/6198/2027-01-16-inaugural-celebration-dance-for-claudia-jimenez/
 END:VEVENT
 BEGIN:VEVENT
-UID:209e6b81a18e@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270108T023000Z
-DTEND:20270108T043000Z
-SUMMARY:🌹 SFS 11: Building Socialism After the Midterms [Socialist Fundamentals '26 Finale!]
-LOCATION:1610 Harrison St Suite D\, Oakland\, CA\, 94609
-DESCRIPTION:[MEETING] — East Bay DSA — Join East Bay DSA's Political Education Committee for the last session of Socialist Fundamentals 2026: a participatory panel on current events and democratic organization in the movement for socialism.  In the spirit of democracy\, rather than having a fixed set of panel — https://www.eastbaydsa.org/events/6199/2027-01-07-sfs-11-building-socialism-after-the-midterms-socialist-fundamentals-26-finale/
-URL:https://www.eastbaydsa.org/events/6199/2027-01-07-sfs-11-building-socialism-after-the-midterms-socialist-fundamentals-26-finale/
-END:VEVENT
-BEGIN:VEVENT
 UID:a8b75519f3f4@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270123T180000Z
 DTEND:20270123T200000Z
 SUMMARY:Solano-Napa Region (SoNaR) Quarterly Branch Meeting
@@ -75,8 +65,18 @@ DESCRIPTION:[MEETING] — East Bay DSA — Live or work in Solano or Napa county
 URL:https://www.eastbaydsa.org/events/6134/2027-01-23-solano-napa-region-sonar-quarterly-branch-meeting/
 END:VEVENT
 BEGIN:VEVENT
+UID:5997d858f1e9@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:🌹Divest From Apartheid Campaign Meeting🌹
+LOCATION:1610 Harrison Street\, Oakland\, CA\, 94612
+DESCRIPTION:[MEETING] — East Bay DSA — Please join us for our biweekly campaign meeting\, where we will coordinate and plan our local actions to sup — https://www.eastbaydsa.org/events/6200/2027-01-10-divest-from-apartheid-campaign-meeting/
+URL:https://www.eastbaydsa.org/events/6200/2027-01-10-divest-from-apartheid-campaign-meeting/
+END:VEVENT
+BEGIN:VEVENT
 UID:6c3833d7114d@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270129T023000Z
 DTEND:20270129T043000Z
 SUMMARY:🌹 Anti-Imperialism Committee Meeting
@@ -86,7 +86,7 @@ URL:https://www.eastbaydsa.org/events/6139/2027-01-28-anti-imperialism-committee
 END:VEVENT
 BEGIN:VEVENT
 UID:0e9b124fa993@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270326T013000Z
 DTEND:20270326T033000Z
 SUMMARY:🌹Anti-Imperialism Committee Meeting
@@ -95,38 +95,27 @@ DESCRIPTION:[MEETING] — East Bay DSA — Join us for our monthly Anti-Imperial
 URL:https://www.eastbaydsa.org/events/6140/2027-03-25-anti-imperialism-committee-meeting/
 END:VEVENT
 BEGIN:VEVENT
-UID:cf1e4cec76e1@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:🌹Divest From Apartheid Campaign Meeting🌹
-LOCATION:1610 Harrison Street\, Oakland\, CA\, 94612
-DESCRIPTION:[MEETING] — East Bay DSA — Please join us for our biweekly campaign meeting\, where we will coordinate and plan our local actions to sup — https://www.eastbaydsa.org/events/6142/2026-12-20-divest-from-apartheid-campaign-meeting/
-URL:https://www.eastbaydsa.org/events/6142/2026-12-20-divest-from-apartheid-campaign-meeting/
+UID:1271603c196f@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+SUMMARY:Alameda County EIP Art Build
+DESCRIPTION:[MEETING] — East Bay DSA — Join East Bay DSA's Divest from Apartheid campaign as we create banners and signs to bring to an upcoming protest on January 12th to push Alameda County to honor its pledge to divest from genocide. We'll provide the materials\, you bring a friend and your creativity! — https://www.eastbaydsa.org/events/6202/2027-01-10-alameda-county-eip-art-build/
+URL:https://www.eastbaydsa.org/events/6202/2027-01-10-alameda-county-eip-art-build/
 END:VEVENT
 BEGIN:VEVENT
-UID:7931e2465752@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T020000Z
-DTEND:20261224T040000Z
+UID:42eba01dbb5d@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261231T020000Z
+DTEND:20261231T040000Z
 SUMMARY:MD x SCN Santa Rita ICE Watch & Jail Support
 LOCATION:5325 Broder Boulevard\, Dublin\, CA\, 94568
-DESCRIPTION:[KNOW UR RIGHTS] — East Bay DSA — (Every Wednesday) — We keep us safe! Come protect our neighbors from ICE and support our neighbors being released from imprisonment. We will be providing support by doing ICE watch for our neighbors at risk of being abducted as well as supportin — https://www.eastbaydsa.org/events/6105/2026-12-23-md-x-scn-santa-rita-ice-watch-jail-support/
-URL:https://www.eastbaydsa.org/events/6105/2026-12-23-md-x-scn-santa-rita-ice-watch-jail-support/
-END:VEVENT
-BEGIN:VEVENT
-UID:d21b427525f5@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T020000Z
-DTEND:20261224T040000Z
-SUMMARY:Stop Cop Nation food prep
-LOCATION:1610 Harrison Street\, Oakland\, CA\, 94612
-DESCRIPTION:[MEETING] — East Bay DSA — We're distributing medical kits to our houseless neighbors on Thursday and also want to prep some food to go with it! Come for a chill and impactful time\, where we'll make some food and get our packets together. \n  blockcops@eastba — https://www.eastbaydsa.org/events/6147/2026-12-23-stop-cop-nation-food-prep/
-URL:https://www.eastbaydsa.org/events/6147/2026-12-23-stop-cop-nation-food-prep/
+DESCRIPTION:[KNOW UR RIGHTS] — East Bay DSA — (Every Wednesday) — We keep us safe! Come protect our neighbors from ICE and support our neighbors being released from imprisonment. We will be providing support by doing ICE watch for our neighbors at risk of being abducted as well as supportin — https://www.eastbaydsa.org/events/6144/2026-12-30-md-x-scn-santa-rita-ice-watch-jail-support/
+URL:https://www.eastbaydsa.org/events/6144/2026-12-30-md-x-scn-santa-rita-ice-watch-jail-support/
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b7dbbf5f94@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270102T223000Z
 DTEND:20270103T003000Z
 SUMMARY:🌹Migrants Defense Committee Meeting
@@ -135,8 +124,17 @@ DESCRIPTION:[MEETING] — East Bay DSA — (Every Saturday) — <p style="font-s
 URL:https://www.eastbaydsa.org/events/6092/2027-01-02-migrants-defense-committee-meeting/
 END:VEVENT
 BEGIN:VEVENT
+UID:9baf4a71f85c@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270107T041000Z
+DTEND:20270107T061000Z
+SUMMARY:CalSTRS Divest! Campaign Meeting
+DESCRIPTION:[MEETING] — East Bay DSA — (Every Wednesday) — Join us as we plan our campaign to help California teachers get their pension fund to divest from companies complicit in human rights abuses in Palestine.  Divest from Apartheid!  Retire Genocide!   \n More info <a href="https://linktr.ee/ebdsa_calstrs_ — https://www.eastbaydsa.org/events/6205/2027-01-06-calstrs-divest-campaign-meeting/
+URL:https://www.eastbaydsa.org/events/6205/2027-01-06-calstrs-divest-campaign-meeting/
+END:VEVENT
+BEGIN:VEVENT
 UID:82f5afabb9c2@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270115T020000Z
 DTEND:20270115T040000Z
 SUMMARY:No Space For ICE Business Canvassing Training
@@ -145,7 +143,7 @@ URL:https://www.eastbaydsa.org/events/6097/2027-01-14-no-space-for-ice-business-
 END:VEVENT
 BEGIN:VEVENT
 UID:d8fc711c295c@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T020000Z
 DTEND:20270107T040000Z
 SUMMARY:Solidarity Tech Training
@@ -153,17 +151,17 @@ DESCRIPTION:[TEACH-IN] — East Bay DSA — (Every Wednesday) — Solidarity Tec
 URL:https://www.eastbaydsa.org/events/6071/2027-01-06-solidarity-tech-training/
 END:VEVENT
 BEGIN:VEVENT
-UID:78345329593e@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T020000Z
-DTEND:20261222T040000Z
+UID:6c68f3e88836@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270105T020000Z
+DTEND:20270105T040000Z
 SUMMARY:Palantir out of PG&E Meeting
-DESCRIPTION:[MEETING] — East Bay DSA — (Every Monday) — Join the Divest from Apartheid campaign as we plan our work to pressure PG&E to end their contract with Palantir — https://www.eastbaydsa.org/events/5949/2026-12-21-palantir-out-of-pg-e-meeting/
-URL:https://www.eastbaydsa.org/events/5949/2026-12-21-palantir-out-of-pg-e-meeting/
+DESCRIPTION:[MEETING] — East Bay DSA — (Every Monday) — Join the Divest from Apartheid campaign as we plan our work to pressure PG&E to end their contract with Palantir — https://www.eastbaydsa.org/events/6009/2027-01-04-palantir-out-of-pg-e-meeting/
+URL:https://www.eastbaydsa.org/events/6009/2027-01-04-palantir-out-of-pg-e-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c719e0d4f80@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Tech Team Monthly Meeting
@@ -172,7 +170,7 @@ URL:https://www.eastbaydsa.org/events/6153/2027-01-12-tech-team-monthly-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ac26ba79a62@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270109T183000Z
 DTEND:20270109T203000Z
 SUMMARY:🌹Red Sprouts Family Day
@@ -181,8 +179,18 @@ DESCRIPTION:[MEETING] — East Bay DSA — Join us for play and education in the
 URL:https://www.eastbaydsa.org/events/6154/2027-01-09-red-sprouts-family-day/
 END:VEVENT
 BEGIN:VEVENT
+UID:834d44ce4b39@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270207T210000Z
+DTEND:20270207T230000Z
+SUMMARY:🌹 DSA 101 🌹
+LOCATION:1610 Harrison Street\, Oakland\, CA\, 94612
+DESCRIPTION:[MEETING] — East Bay DSA — (Every Sunday) — Welcome to East Bay DSA! \n Interested in learning more about the organization that's winning electoral campaigns\, organizing workplaces\, fighting for our neighbors\, and building a better future? Come check us out! \n We'll be going through the basics of how DSA work — https://www.eastbaydsa.org/events/6218/2027-02-07-dsa-101/
+URL:https://www.eastbaydsa.org/events/6218/2027-02-07-dsa-101/
+END:VEVENT
+BEGIN:VEVENT
 UID:77030491bd8b@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261229T033000Z
 DTEND:20261229T053000Z
 SUMMARY:🌹 ICE out of the Bay: Community Patrol Training
@@ -190,8 +198,18 @@ DESCRIPTION:[TEACH-IN] — East Bay DSA — <p style="box-sizing: border-box\; m
 URL:https://www.eastbaydsa.org/events/6164/2026-12-28-ice-out-of-the-bay-community-patrol-training/
 END:VEVENT
 BEGIN:VEVENT
+UID:209e6b81a18e@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270108T023000Z
+DTEND:20270108T043000Z
+SUMMARY:🌹 SFS 11: Building Socialism After the Midterms [Socialist Fundamentals '26 Finale!]
+LOCATION:1610 Harrison St Suite D\, Oakland\, CA\, 94609
+DESCRIPTION:[MEETING] — East Bay DSA — Join East Bay DSA's Political Education Committee for the last session of Socialist Fundamentals 2026: a participatory panel on current events and democratic organization in the movement for socialism.  In the spirit of democracy\, rather than having a fixed set of panel — https://www.eastbaydsa.org/events/6199/2027-01-07-sfs-11-building-socialism-after-the-midterms-socialist-fundamentals-26-finale/
+URL:https://www.eastbaydsa.org/events/6199/2027-01-07-sfs-11-building-socialism-after-the-midterms-socialist-fundamentals-26-finale/
+END:VEVENT
+BEGIN:VEVENT
 UID:5f395f544af0@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270115T030000Z
 DTEND:20270115T050000Z
 SUMMARY:🌹Socialists of Color (SoC) Working Group Meeting
@@ -201,7 +219,7 @@ URL:https://www.eastbaydsa.org/events/6165/2027-01-14-socialists-of-color-soc-wo
 END:VEVENT
 BEGIN:VEVENT
 UID:f673e3ff1891@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270111T020000Z
 DTEND:20270111T040000Z
 SUMMARY:🌹Musicians of EBDSA: January meeting
@@ -210,8 +228,27 @@ DESCRIPTION:[MEETING] — East Bay DSA — Musicians of EBDSA invite you to join
 URL:https://www.eastbaydsa.org/events/6166/2027-01-10-musicians-of-ebdsa-january-meeting/
 END:VEVENT
 BEGIN:VEVENT
+UID:ee717e89af6c@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270106T023000Z
+DTEND:20270106T043000Z
+SUMMARY:⚓️ The Fiction Faction 01/05
+DESCRIPTION:[MEETING] — East Bay DSA — Please join us at 6:30 pm on Jan 5 2027 Via zoom for a virtual Fiction Faction. We are reading the history of bees by Maja Lunde. Please RSVP for Zoom link! \n <img src="https://s3.amazonaws.com/solidarity.tech/image_uploads/images/000/076/429/original/RackMultipart2026122 — https://www.eastbaydsa.org/events/6220/2027-01-05-the-fiction-faction-01-05/
+URL:https://www.eastbaydsa.org/events/6220/2027-01-05-the-fiction-faction-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b42958f913@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261230T020000Z
+DTEND:20261230T040000Z
+SUMMARY:Divest from Apartheid Media Team Meeting
+LOCATION:1610 Harrison Street\, Oakland\, CA\, 94612
+DESCRIPTION:[MEETING] — East Bay DSA — (Every Tuesday) — Join the East Bay DSA Divest from Apartheid Media Team Meeting.  Use your creative skills to help the team create media to publicize the campaign. — https://www.eastbaydsa.org/events/6225/2026-12-29-divest-from-apartheid-media-team-meeting/
+URL:https://www.eastbaydsa.org/events/6225/2026-12-29-divest-from-apartheid-media-team-meeting/
+END:VEVENT
+BEGIN:VEVENT
 UID:3e10a0495596@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270114T030000Z
 DTEND:20270114T050000Z
 SUMMARY:🌹 Chochenyo Baylands and Valley Branch Monthly General Meeting
@@ -220,7 +257,7 @@ URL:https://www.eastbaydsa.org/events/5952/2027-01-13-chochenyo-baylands-and-val
 END:VEVENT
 BEGIN:VEVENT
 UID:d23b027c88d7@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270124T210000Z
 DTEND:20270124T230000Z
 SUMMARY:🌹 East Bay Organizing Fair 🌹
@@ -229,18 +266,8 @@ DESCRIPTION:[MEETING] — East Bay DSA — Let's start 2027 off the right way - 
 URL:https://www.eastbaydsa.org/events/6063/2027-01-24-east-bay-organizing-fair/
 END:VEVENT
 BEGIN:VEVENT
-UID:15a099e5d232@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
-SUMMARY:Propaganda Committee Meeting
-LOCATION:1610 Harrison Street\, Oakland\, CA\, 94611
-DESCRIPTION:[MEETING] — East Bay DSA — Biweekly meeting of the Propaganda Committee.  Please RSVP for the Zoom link and so we can get an accurate headcount for dinner! — https://www.eastbaydsa.org/events/5501/2026-12-22-propaganda-committee-meeting/
-URL:https://www.eastbaydsa.org/events/5501/2026-12-22-propaganda-committee-meeting/
-END:VEVENT
-BEGIN:VEVENT
 UID:9bb8abb1bc25@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:🌹 January General Meeting
@@ -249,38 +276,8 @@ DESCRIPTION:[MEETING] — East Bay DSA — East Bay DSA’s fight for a socialis
 URL:https://www.eastbaydsa.org/events/5569/2027-01-17-january-general-meeting/
 END:VEVENT
 BEGIN:VEVENT
-UID:81389d98b938@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261225T000000Z
-DTEND:20261225T020000Z
-SUMMARY:🌹 Stop Cop Nation Medpack Distribution
-LOCATION:1610 Harrison Street\, Suite D\, Oakland\, CA\, 94612
-DESCRIPTION:[MUTUAL AID] — East Bay DSA — Come help Stop Cop Nation distribute water and medpacks - the bundles of bandages\, socks\, electrolytes\, and similar supplies we offer to our unhoused neighbors! We will meet at the East Bay DSA Office and then carpool to a nearby \nencampment. Please \nbring a tote or grocery ba — https://www.eastbaydsa.org/events/5859/2026-12-24-stop-cop-nation-medpack-distribution/
-URL:https://www.eastbaydsa.org/events/5859/2026-12-24-stop-cop-nation-medpack-distribution/
-END:VEVENT
-BEGIN:VEVENT
-UID:0c807c0f0fda@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T030000Z
-DTEND:20261222T050000Z
-SUMMARY:🌹 Stop Cop Nation General Meeting
-LOCATION:1610 Harrison St\, Oakland\, CA\, 94612
-DESCRIPTION:[MEETING] — East Bay DSA — The goal of the Stop Cop Nation Working Group is to build militant abolitionist knowledge and organizing in the DSA chapter and the East Bay\, specific to our communities. We host skill-sharing and political education events centered on radical anti-carceral organizing history — https://www.eastbaydsa.org/events/5869/2026-12-21-stop-cop-nation-general-meeting/
-URL:https://www.eastbaydsa.org/events/5869/2026-12-21-stop-cop-nation-general-meeting/
-END:VEVENT
-BEGIN:VEVENT
-UID:83a3c57f9446@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T223000Z
-DTEND:20261227T003000Z
-SUMMARY:Stop Cop Nation Community Cookout
-LOCATION:1610 Harrison Street\, Suite D\, Oakland\, CA\, 94612
-DESCRIPTION:[MEETING] — East Bay DSA — Come join Stop Cop Nation for a community cookout with our unhoused neighbors. We'll be grilling hotdogs for all\, plus plenty of snacks and drinks.  Please RSVP so we can coordinate logistics and keep in touch the day of. Let us know if it's your first time doing mutual a — https://www.eastbaydsa.org/events/5862/2026-12-26-stop-cop-nation-community-cookout/
-URL:https://www.eastbaydsa.org/events/5862/2026-12-26-stop-cop-nation-community-cookout/
-END:VEVENT
-BEGIN:VEVENT
 UID:ee9a41d9ff21@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270112T023000Z
 DTEND:20270112T043000Z
 SUMMARY:🌹 Stop Cop Nation Packing Medical Kits
@@ -290,7 +287,7 @@ URL:https://www.eastbaydsa.org/events/5875/2027-01-11-stop-cop-nation-packing-me
 END:VEVENT
 BEGIN:VEVENT
 UID:abd704a19d0a@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:⚓️ The Fiction Faction 12/27
@@ -299,17 +296,8 @@ DESCRIPTION:[MEETING] — East Bay DSA — The Solano Napa branch of EBDSA invit
 URL:https://www.eastbaydsa.org/events/5276/2026-12-27-the-fiction-faction-12-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:0e36b1bdf547@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270106T020000Z
-DTEND:20270106T040000Z
-SUMMARY:West-North Oakland Local Meeting
-LOCATION:4799 Shattuck Ave. Ste 12\, Oakland\, CA 94609
-DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — West-North Oakland Local Meeting   All tenants are welcome to attend TANC's West-North Oakland Local meeting. Bring any organizing or landlord issue you have.           Contact  westnorthtanc@gmail.com for any questions
-END:VEVENT
-BEGIN:VEVENT
 UID:13e8e527ae58@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T020000Z
 DTEND:20270107T040000Z
 SUMMARY:Central Oakland Local Meeting
@@ -317,81 +305,90 @@ LOCATION:Tamarack\, 1501 Harrison St\, Oakland\, CA 94612\, USA
 DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — The Central Oakland Local of Tenant and Neighborhood Councils meets to coordinate our organizing every other Wednesday at Tamarack\, 6pm\, with optional Zoom attendance.   Join Zoom Meeting <a href="https://us02web.zoom.us/j/86547624862?pwd=WVBFL01FeDBvUy9iYVJYVy9RanV
 END:VEVENT
 BEGIN:VEVENT
-UID:ba82fd3b581d@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T030000Z
-DTEND:20261222T050000Z
-SUMMARY:SF Local Meeting
-LOCATION:Adobe Books & Arts Cooperative\, 3130 24th St\, San Francisco\, CA 94110\, USA
-DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — All tenants are welcome to attend TANC's SF Local meeting. Bring any organizing or landlord issue you have.    Zoom Meeting Info:            Message   info@sftanc.com     for meeting link
-END:VEVENT
-BEGIN:VEVENT
-UID:660ace6a6d3b@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
-SUMMARY:East of Lake Local Meeting (Hybrid)
-LOCATION:Oakland Public Library: César E. Chávez Branch\, 3301 E 12th St #271\, Oakland\, CA 94601\, USA
-DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Every Tuesday) — East of the Lake includes the area east of Lake Merritt through East Oakland. Is this where you live? Join the East of the Lake meeting! Email   TANCEastOfLake@protonmail.com   for Zoom link.
-END:VEVENT
-BEGIN:VEVENT
-UID:db88f8c90727@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270106T040000Z
-DTEND:20270106T060000Z
-SUMMARY:South Bay Local Meeting
-DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — SB Local’s meeting for tenants in San Jose and the surrounding cities. Meetings feature updates on our current projects\, outreach and organizing planning\, and political education in all facets of the tenant movement.        We meet first Tuesd
-END:VEVENT
-BEGIN:VEVENT
-UID:4a4f454bf333@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T030000Z
-DTEND:20261224T050000Z
-SUMMARY:Berkeley Local Meeting
-LOCATION:The Grassroots House\, 2022 Blake St\, Berkeley\, CA 94704\, USA
-DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — All tenants are welcome to attend TANC's Berkeley Local meeting. Bring any organizing or landlord issue you have. Reach out to   tancberkeley@gmail.com   to get plugged in!
-END:VEVENT
-BEGIN:VEVENT
 UID:3b3511716dc2@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
 SUMMARY:Marin Local Meeting
 DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — Join Zoom Meeting   https://zoom.us/join  Meeting ID: 886 7373 8947 Email marintenants@gmail.com for password \n\nJoin with Google Meet: https://meet.google.com/gmy-mojb-rmm\n\nLearn more about Meet at: https://support.google.c
 END:VEVENT
 BEGIN:VEVENT
-UID:470d39553c06@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T173000Z
-DTEND:20261222T193000Z
+UID:adf7f36b83c4@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270105T030000Z
+DTEND:20270105T050000Z
+SUMMARY:SF Local Meeting
+LOCATION:Bound Together Bookstore\, 1369 Haight St\, San Francisco\, CA 94117\, USA
+DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — All tenants are welcome to attend TANC's SF Local meeting. Bring any organizing or landlord issue you have.    Zoom Meeting Info:              Message   TANCSanFrancisco@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:adf3099917a4@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261230T020000Z
+DTEND:20261230T040000Z
+SUMMARY:East of Lake Local Meeting (Hybrid)
+LOCATION:Oakland Public Library: César E. Chávez Branch\, 3301 E 12th St #271\, Oakland\, CA 94601\, USA
+DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Every Tuesday) — East of the Lake includes the area east of Lake Merritt through East Oakland. Is this where you live? Join the East of the Lake meeting! Email   TANCEastOfLake@protonmail.com   for Zoom link.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1871f12eef2@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270128T030000Z
+DTEND:20270128T050000Z
+SUMMARY:Berkeley Local Meeting
+LOCATION:The Grassroots House\, 2022 Blake St\, Berkeley\, CA 94704\, USA
+DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — All tenants are welcome to attend TANC's Berkeley Local meeting. Bring any organizing or landlord issue you have. Reach out to   tancberkeley@gmail.com   to get plugged in!
+END:VEVENT
+BEGIN:VEVENT
+UID:0e36b1bdf547@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:West-North Oakland Local Meeting
+LOCATION:4799 Shattuck Ave. Ste 12\, Oakland\, CA 94609
+DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — West-North Oakland Local Meeting   All tenants are welcome to attend TANC's West-North Oakland Local meeting. Bring any organizing or landlord issue you have.           Contact  westnorthtanc@gmail.com for any questions
+END:VEVENT
+BEGIN:VEVENT
+UID:db88f8c90727@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270106T040000Z
+DTEND:20270106T060000Z
+SUMMARY:South Bay Local Meeting
+DESCRIPTION:[TENANT] — Tenant and Neighborhood Councils (TANC) — (Monthly) — SB Local’s meeting for tenants in San Jose and the surrounding cities. Meetings feature updates on our current projects\, outreach and organizing planning\, and political education in all facets of the tenant movement.        We meet first Tuesd
+END:VEVENT
+BEGIN:VEVENT
+UID:4aa6f2bfb1e9@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261229T173000Z
+DTEND:20261229T193000Z
 SUMMARY:Keep People Housed Oakland - Drop In Hours (Tuesday's)
 LOCATION:East Oakland Collective\, 7800 MacArthur Blvd\, Oakland\, CA 94605\, USA
-DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Tuesday) — East Oakland Collective has partnered with Keep People Housed – Oakland (KPH)\, to help prevent Oakland residents at-risk of homelessness and displacement from losing their housing.\n\nKPH is a collaborative led by Bay Area Community Services (BACS)\, partnering with many non-profit — https://tockify.com/eastoaklandcollective/detail/402/1797960600000
-URL:https://tockify.com/eastoaklandcollective/detail/402/1797960600000
+DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Tuesday) — East Oakland Collective has partnered with Keep People Housed – Oakland (KPH)\, to help prevent Oakland residents at-risk of homelessness and displacement from losing their housing.\n\nKPH is a collaborative led by Bay Area Community Services (BACS)\, partnering with many non-profit — https://tockify.com/eastoaklandcollective/detail/402/1798565400000
+URL:https://tockify.com/eastoaklandcollective/detail/402/1798565400000
 END:VEVENT
 BEGIN:VEVENT
-UID:797c5aaadc79@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T173000Z
-DTEND:20261224T193000Z
+UID:b4c869a1f81b@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261231T173000Z
+DTEND:20261231T193000Z
 SUMMARY:Keep People Housed Oakland - Drop In Hours (Thursday's)
 LOCATION:East Oakland Collective\, 7800 MacArthur Blvd\, Oakland\, CA 94605\, USA
-DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Thursday) — East Oakland Collective has partnered with Keep People Housed – Oakland (KPH)\, to help prevent Oakland residents at-risk of homelessness and displacement from losing their housing.\n\nKPH is a collaborative led by Bay Area Community Services (BACS)\, partnering with many non-profit — https://tockify.com/eastoaklandcollective/detail/405/1798133400000
-URL:https://tockify.com/eastoaklandcollective/detail/405/1798133400000
+DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Thursday) — East Oakland Collective has partnered with Keep People Housed – Oakland (KPH)\, to help prevent Oakland residents at-risk of homelessness and displacement from losing their housing.\n\nKPH is a collaborative led by Bay Area Community Services (BACS)\, partnering with many non-profit — https://tockify.com/eastoaklandcollective/detail/405/1798738200000
+URL:https://tockify.com/eastoaklandcollective/detail/405/1798738200000
 END:VEVENT
 BEGIN:VEVENT
-UID:bac924d40ef5@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T190000Z
-DTEND:20261224T210000Z
+UID:8590d6d579db@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
 SUMMARY:Food & Supply Distribution - Grocery Day
 LOCATION:EOC Distribution Hub\, 7800 MacArthur Blvd\, Oakland\, CA 94605\, USA
-DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Thursday) — Experiencing food insecurity? In need of * FREE * groceries? Stop by our distribution hub for free\, fresh and healthy catered meals from local restaurants and groceries. Come shop our market for fresh groceries-- produce\, meat\, and shelf stable goods.\n\nRegistration required onsit — https://tockify.com/eastoaklandcollective/detail/370/1798138800000
-URL:https://tockify.com/eastoaklandcollective/detail/370/1798138800000
+DESCRIPTION:[MUTUAL AID] — East Oakland Collective — (Every Thursday) — Experiencing food insecurity? In need of * FREE * groceries? Stop by our distribution hub for free\, fresh and healthy catered meals from local restaurants and groceries. Come shop our market for fresh groceries-- produce\, meat\, and shelf stable goods.\n\nRegistration required onsit — https://tockify.com/eastoaklandcollective/detail/370/1798743600000
+URL:https://tockify.com/eastoaklandcollective/detail/370/1798743600000
 END:VEVENT
 BEGIN:VEVENT
 UID:91229ca78a67@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T173000Z
 DTEND:20270107T193000Z
 SUMMARY:Older Adult Coffee Hour
@@ -401,7 +398,7 @@ URL:https://tockify.com/eastoaklandcollective/detail/427/1799343000000
 END:VEVENT
 BEGIN:VEVENT
 UID:3773fdecd56e@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270112T030000Z
 DTEND:20270112T050000Z
 SUMMARY:OTU General Meeting
@@ -410,7 +407,7 @@ DESCRIPTION:[MEETING] — Oakland Tenants Union — (Monthly)
 END:VEVENT
 BEGIN:VEVENT
 UID:408a67d561c3@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Virtual Tenant Clinic
@@ -418,17 +415,8 @@ LOCATION:https://www.eventbrite.com/e/virtual-tenant-clinic-tickets-197925747538
 DESCRIPTION:[TENANT] — Oakland Tenants Union — (Monthly) — Problems with your landlord? Join OTU's Community Counselors on Zoom to get solutions! This event is free and open to all Oakland tenants.    Register here    or call (5
 END:VEVENT
 BEGIN:VEVENT
-UID:2cc0190b740a@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270103T230000Z
-DTEND:20270104T010000Z
-SUMMARY:Main Library Tenant Clinic
-LOCATION:Oakland Public Library\, 125 14th St\, Oakland\, CA 94612\, USA
-DESCRIPTION:[TENANT] — Oakland Tenants Union — (Monthly) — Problems with your landlord? Learn your rights at our in-person tenant clinic at the Oakland Main Library! Appointments are first-come\, first-served. Bring your lease and/or any other relevant documents.
-END:VEVENT
-BEGIN:VEVENT
 UID:5aa50aa89bc6@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270120T020000Z
 DTEND:20270120T040000Z
 SUMMARY:Tuesday Tenants Rights Clinic
@@ -436,18 +424,27 @@ LOCATION:https://www.eventbrite.com/e/west-oakland-tenants-rights-clinic-tickets
 DESCRIPTION:[TENANT] — Oakland Tenants Union — (Monthly) — Problems with your landlord? OTU's Community Counselors will be at the Oakland Main Library to answer your tenants rights questions. This event is free and open to all Oakland tenants. Make an appointment <a href="https://www.eventbrite.com/e/west-oakland-tenants-rights-clinic-ti
 END:VEVENT
 BEGIN:VEVENT
-UID:6785bb3bac8e@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T200000Z
-DTEND:20261226T220000Z
-SUMMARY:Defend Democracy: San Ramon City Hall
+UID:2cc0190b740a@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270103T230000Z
+DTEND:20270104T010000Z
+SUMMARY:Main Library Tenant Clinic
+LOCATION:Oakland Public Library\, 125 14th St\, Oakland\, CA 94612\, USA
+DESCRIPTION:[TENANT] — Oakland Tenants Union — (Monthly) — Problems with your landlord? Learn your rights at our in-person tenant clinic at the Oakland Main Library! Appointments are first-come\, first-served. Bring your lease and/or any other relevant documents.
+END:VEVENT
+BEGIN:VEVENT
+UID:6f1b915ef20b@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Defend Democracy: Peace Corner San Ramon
 LOCATION:San Ramon City Hall
 DESCRIPTION:[ACTION] — Indivisible Tri-Valley — (Recurring) — **Join us every Saturday as we stand together to defend our democracy and strengthen our community!**\n\nThe results of the midterm elections were a great success for our democracy\, but there remains much work to be done.   We continue to rally every Saturday to point out the ongoi — https://www.mobilize.us/indivisible-east-bay/event/795295/
 URL:https://www.mobilize.us/indivisible-east-bay/event/795295/
 END:VEVENT
 BEGIN:VEVENT
 UID:15cf556f1b3d@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270103T230000Z
 DTEND:20270104T010000Z
 SUMMARY:Overpass Visibility Brigade: Bridge of Solidarity I-80 Berkeley
@@ -457,7 +454,7 @@ URL:https://www.mobilize.us/indivisible-east-bay/event/812461/
 END:VEVENT
 BEGIN:VEVENT
 UID:72a8a5d6116a@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T233000Z
 DTEND:20270108T013000Z
 SUMMARY:Overpass Visibility Brigade: Adams @I-580
@@ -466,7 +463,7 @@ URL:https://www.mobilize.us/indivisible-east-bay/event/817664/
 END:VEVENT
 BEGIN:VEVENT
 UID:25dd4c671305@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T000000Z
 DTEND:20270107T020000Z
 SUMMARY:Overpass Visibility Brigade Action: I-80 Richmond
@@ -475,36 +472,36 @@ DESCRIPTION:[MUTUAL AID] — Indivisible East Bay — (Recurring) — ### Join u
 URL:https://www.mobilize.us/indivisible-east-bay/event/835810/
 END:VEVENT
 BEGIN:VEVENT
-UID:dd73b862f494@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T230000Z
-DTEND:20261224T010000Z
+UID:625d4ccc0c87@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261230T230000Z
+DTEND:20261231T010000Z
 SUMMARY:Pleasanton Overpass Brigade
 LOCATION:Santa Rita Rd 580 Overpass
-DESCRIPTION:[MUTUAL AID] — Indivisible Tri-Valley — (Recurring) — Overpass messages are seen by over 10\,000 vehicles during commute hours. Meet and join the team to make creative messages reflecting current political environment and calling for actions!\n\nJoin us for big message on the overpass as well as passerbys!\n\nWendy's Challenge: Help to f — https://www.mobilize.us/indivisible-east-bay/event/873210/
+DESCRIPTION:[MUTUAL AID] — Indivisible Tri-Valley — Overpass messages are seen by over 10\,000 vehicles during commute hours. Meet and join the team to make creative messages reflecting current political environment and calling for actions!\n\nJoin us for big message on the overpass as well as passerbys!\n\nWendy's Challenge: Help to f — https://www.mobilize.us/indivisible-east-bay/event/873210/
 URL:https://www.mobilize.us/indivisible-east-bay/event/873210/
 END:VEVENT
 BEGIN:VEVENT
-UID:fe1a0e12dd5a@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T154500Z
-DTEND:20261222T174500Z
+UID:48a8725c0392@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261229T154500Z
+DTEND:20261229T174500Z
 SUMMARY:Overpass Visibility Brigade Action: Boston Ave. on I-580 Oakland
 DESCRIPTION:[MUTUAL AID] — Indivisible East Bay — (Recurring) — ### Join us for a morning commute overpass visibility event on 580 in Oakland!\n\nWe’ll use huge letters to spell out a timely\, inspiring message for passing drivers. Our goal is to welcome folks into the resistance. During the morning commute\, we can expect to reach people in over — https://www.mobilize.us/indivisible-east-bay/event/873399/
 URL:https://www.mobilize.us/indivisible-east-bay/event/873399/
 END:VEVENT
 BEGIN:VEVENT
-UID:462d77dee45d@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T153000Z
-DTEND:20261221T173000Z
+UID:27487c4e2c4d@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261228T153000Z
+DTEND:20261228T173000Z
 SUMMARY:Overpass Visibility Brigade Action: Hwy 13 Oakland
 DESCRIPTION:[MUTUAL AID] — Indivisible East Bay — (Recurring) — Start your week off getting in "Some Good Trouble"! Join us for an overpass visibility event in Oakland over Hwy-13 @Joaquin Miller/Lincoln Mountain/Monterey.\n\nWe’ll use huge letters to spell out an inspiring message for passing cars during the morning commute and wave to cars ho — https://www.mobilize.us/indivisible-east-bay/event/878266/
 URL:https://www.mobilize.us/indivisible-east-bay/event/878266/
 END:VEVENT
 BEGIN:VEVENT
 UID:44dded5ffb00@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261228T203000Z
 DTEND:20261228T223000Z
 SUMMARY:Volunteer at Open Heart Kitchen
@@ -513,7 +510,7 @@ URL:https://www.mobilize.us/indivisible-east-bay/event/879477/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d40dfd8633f@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270104T000000Z
 DTEND:20270104T020000Z
 SUMMARY:ITV Democracy Reform Workgroup Meeting
@@ -523,7 +520,7 @@ URL:https://www.mobilize.us/indivisible-east-bay/event/998349/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a6335a3e26f@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
 SUMMARY:ITV Immigration Justice Workgroup Meeting
@@ -533,7 +530,7 @@ URL:https://www.mobilize.us/indivisible-east-bay/event/1007765/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f65d1503267@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270108T230000Z
 DTEND:20270109T010000Z
 SUMMARY:ITV Singing Resistance - Practice in the Park
@@ -542,26 +539,36 @@ DESCRIPTION:[MUTUAL AID] — Indivisible Tri-Valley — (Recurring) — This is 
 URL:https://www.mobilize.us/indivisible-east-bay/event/1023833/
 END:VEVENT
 BEGIN:VEVENT
-UID:72b697c2c585@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T000000Z
-DTEND:20261226T020000Z
-SUMMARY:Peace Corner Castro Valley Friday Demonstrations
-DESCRIPTION:[ACTION] — Eden Area Indivisible — This a local Indivisible event! Every Friday from 4:00 to 5:30 pm at the corner of Redwood Rd and Castro Valley Blvd. Join us as we say NO to fascism and the MAGA attempt to dismantle our democracy. Supported by Eden Area Indivisible\, Castro Valley Democratic Club and other local — https://www.mobilize.us/edenareaindivisible/event/794558/
-URL:https://www.mobilize.us/edenareaindivisible/event/794558/
+UID:4c6c528d2482@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270110T213000Z
+DTEND:20270110T233000Z
+SUMMARY:ITV General Meeting
+LOCATION:Vic's All Star Kitchen
+DESCRIPTION:[MEETING] — Indivisible Tri-Valley — (Recurring) — Indivisible Tri-Valley (ITV) meets once a month on second Sunday 1t 1:30-3:30 pm for general meeting.  \n\nPlease join us for getting know our members\, and finding out how to plug yourself into workgroups and teams we have to keep everything going.  \n\nIn January each workgroup will — https://www.mobilize.us/indivisible-east-bay/event/1086506/
+URL:https://www.mobilize.us/indivisible-east-bay/event/1086506/
 END:VEVENT
 BEGIN:VEVENT
-UID:e25b2614264d@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T000000Z
-DTEND:20261224T020000Z
+UID:7d22b04cd072@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270114T013000Z
+DTEND:20270114T033000Z
+SUMMARY:Community Meals at Goodness Village
+DESCRIPTION:[MUTUAL AID] — Indivisible Tri-Valley — (Recurring) — Indivisible Tri-Valley has been providing a monthly dinner to the residents of Goodness Village in Livermore for over a year and we would love to grow our circle of volunteers. Goodness Village is a community organization giving formerly unhoused neighbors a safe tiny home and al — https://www.mobilize.us/indivisible-east-bay/event/1086617/
+URL:https://www.mobilize.us/indivisible-east-bay/event/1086617/
+END:VEVENT
+BEGIN:VEVENT
+UID:c241e3a73b27@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
 SUMMARY:Peace Corner Castro Valley Wednesday Demonstration
-DESCRIPTION:[ACTION] — Eden Area Indivisible — (Recurring) — Join us as we say NO to fascism and the MAGA attempt to dismantle our democracy. Note new times!\nEvery Wednesday from 4:00 to 5:30 pm \nCorner of Redwood Rd and Castro Valley Blvd. \n\nSupported by Eden Area Indivisible\, Castro Valley Democratic Club and other local groups. — https://www.mobilize.us/edenareaindivisible/event/794560/
+DESCRIPTION:[ACTION] — Eden Area Indivisible — Join us as we say NO to fascism and the MAGA attempt to dismantle our democracy. Note new times!\nEvery Wednesday from 4:00 to 5:30 pm \nCorner of Redwood Rd and Castro Valley Blvd. \n\nSupported by Eden Area Indivisible\, Castro Valley Democratic Club and other local groups. — https://www.mobilize.us/edenareaindivisible/event/794560/
 URL:https://www.mobilize.us/edenareaindivisible/event/794560/
 END:VEVENT
 BEGIN:VEVENT
 UID:44bd1c3d20a8@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270103T233000Z
 DTEND:20270104T013000Z
 SUMMARY:Visibility Brigade Strobridge Overpass
@@ -569,37 +576,37 @@ DESCRIPTION:[MUTUAL AID] — Eden Area Indivisible — (Recurring) — Beam on u
 URL:https://www.mobilize.us/edenareaindivisible/event/1061657/
 END:VEVENT
 BEGIN:VEVENT
-UID:256a02295ce6@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T000000Z
-DTEND:20261226T020000Z
+UID:05d55ff5f7a5@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
 SUMMARY:Face Down Fascism
 DESCRIPTION:[MUTUAL AID] — Together We Will Albany Berkeley — (Recurring) — Join your neighbors every Friday\, 4-5pm for a peaceful protest for all ages on Gilman Street at Santa Fe during the busy rush hour. \n\nWhy protest? Because it's easier than hiding a family in your attic!\n\nBring signs and noisemakers! — https://www.mobilize.us/togetherwewillalbanyberkeley/event/906141/
 URL:https://www.mobilize.us/togetherwewillalbanyberkeley/event/906141/
 END:VEVENT
 BEGIN:VEVENT
-UID:3f45a29370a4@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T233000Z
-DTEND:20261224T013000Z
+UID:c59b5c946064@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261230T233000Z
+DTEND:20261231T013000Z
 SUMMARY:Berkeley Rush Hour Resistance
 LOCATION:Berkeley University Ave. Pedestrian Bridge over I-80
-DESCRIPTION:[ACTION] — Together We Will Albany Berkeley — (Recurring) — Join us every Wednesday from 3:30 to 5pm. We're on the bike/pedestrian overpass on I-80\, just south of University Avenue to help peacefully display one large sign in each direction during evening rush hour.\n\nParking is easiest on the bay side of the bridge at Brickyard Cove Park — https://www.mobilize.us/togetherwewillalbanyberkeley/event/974678/
+DESCRIPTION:[ACTION] — Together We Will Albany Berkeley — Join us every Wednesday from 3:30 to 5pm. We're on the bike/pedestrian overpass on I-80\, just south of University Avenue to help peacefully display one large sign in each direction during evening rush hour.\n\nParking is easiest on the bay side of the bridge at Brickyard Cove Park — https://www.mobilize.us/togetherwewillalbanyberkeley/event/974678/
 URL:https://www.mobilize.us/togetherwewillalbanyberkeley/event/974678/
 END:VEVENT
 BEGIN:VEVENT
-UID:48e944fd2018@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T080000Z
-DTEND:20261221T100000Z
-SUMMARY:Where Do We Sleep? Sleep Out Virgil
-LOCATION:199 Seawall Drive
-DESCRIPTION:[ACTION] — Wood Street Commons — https://www.woodstreetcommons.org/events/where-do-we-sleep-sleep-out-virgil
-URL:https://www.woodstreetcommons.org/events/where-do-we-sleep-sleep-out-virgil
+UID:f51f077e295d@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270128T173000Z
+DTEND:20270128T193000Z
+SUMMARY:Wood Street Film screening
+LOCATION:AIA East Bay Office
+DESCRIPTION:[TEACH-IN] — Wood Street Commons — https://www.woodstreetcommons.org/events/wood-street-film-premier-mk29w-m5psl-myklj-dbrfz-7t5gb-krlj3-ss448-7k83l-5kman-tljkx-226t9-795w7-kxl3g
+URL:https://www.woodstreetcommons.org/events/wood-street-film-premier-mk29w-m5psl-myklj-dbrfz-7t5gb-krlj3-ss448-7k83l-5kman-tljkx-226t9-795w7-kxl3g
 END:VEVENT
 BEGIN:VEVENT
 UID:bd9f4568af1e@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270123T150000Z
 DTEND:20270123T170000Z
 SUMMARY:Fashion Show Fundraiser
@@ -608,8 +615,28 @@ DESCRIPTION:[ACTION] — Wood Street Commons — https://www.woodstreetcommons.o
 URL:https://www.woodstreetcommons.org/events/fashion-show-fundraiser
 END:VEVENT
 BEGIN:VEVENT
+UID:90cb70f1be97@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270123T130000Z
+DTEND:20270123T150000Z
+SUMMARY:Wood Street Film screening
+LOCATION:Oakland Public Library
+DESCRIPTION:[TEACH-IN] — Wood Street Commons — https://www.woodstreetcommons.org/events/wood-street-film-premier-mk29w-m5psl-myklj-dbrfz-7t5gb-krlj3-ss448-7k83l-5kman-tljkx-226t9-795w7
+URL:https://www.woodstreetcommons.org/events/wood-street-film-premier-mk29w-m5psl-myklj-dbrfz-7t5gb-krlj3-ss448-7k83l-5kman-tljkx-226t9-795w7
+END:VEVENT
+BEGIN:VEVENT
+UID:014f9ee1f237@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:The 18th Annual Oscar Grant Vigil
+LOCATION:Fruitvale BART Station
+DESCRIPTION:[ACTION] — Oakland Privacy — The 18th Annual Oscar Grant Vigil will take place on Friday\, January 1\, 2027\, from 12:00 PM to 4:00 PM at the Fruitvale BART Station (Oscar Grant Plaza) in Oakland\, California. — https://tockify.com/oaklandprivacy/detail/931/1798833600000
+URL:https://tockify.com/oaklandprivacy/detail/931/1798833600000
+END:VEVENT
+BEGIN:VEVENT
 UID:d8413ad3ab0a@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:An Evening with EFF: Privacy\, Democracy\, and AI
@@ -619,7 +646,7 @@ URL:https://tockify.com/oaklandprivacy/detail/930/1799539200000
 END:VEVENT
 BEGIN:VEVENT
 UID:015dceb133bf@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270118T190000Z
 DTEND:20270118T210000Z
 SUMMARY:MLK’s Radical Legacy March

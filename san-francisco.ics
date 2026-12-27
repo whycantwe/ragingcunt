@@ -7,7 +7,7 @@ X-WR-CALNAME:RAGINGCUNT — San Francisco
 X-WR-CALDESC:Real local organizing in San Francisco\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
 UID:df477aa91c4f@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T030000Z
 DTEND:20270107T050000Z
 SUMMARY:Tenant Organizing Working Group Meeting
@@ -15,44 +15,17 @@ LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[TENANT] — DSA San Francisco — (Monthly) — Please RSVP for the meeting here   We meet to help tenants form tenant councils\, creating more security for tenants facing eviction and other oppressive conditions. All tenants and tenant all
 END:VEVENT
 BEGIN:VEVENT
-UID:afee4dec9950@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270112T030000Z
-DTEND:20270112T050000Z
-SUMMARY:SF EWOC Local Meeting
-LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every 4 weeks) — Join organizers\, volunteers\, workers\, and interested comrades every four weeks on Monday for our San Francisco EWOC local meeting at 7PM in person (1916 McAllister) and on Zoom!  You don't need to be a volunteer or organizer with EWOC to attend. We have lots of projects going on
-END:VEVENT
-BEGIN:VEVENT
-UID:b7a1035af360@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270108T030000Z
-DTEND:20270108T050000Z
-SUMMARY:Immigrant Justice regular meeting
-LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — This is a hybrid meeting. In-person attendance highly encouraged!     RSVP  (RSVP to the virtual event for a zoom link)
-END:VEVENT
-BEGIN:VEVENT
-UID:5df95a05c502@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
+UID:d1fd0e8c6119@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270128T020000Z
+DTEND:20270128T040000Z
 SUMMARY:🐣 What Is DSA?
 LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — New members\, old members and the socialism-curious are welcome to join this orientation where we'll discuss some common useful terminology and DSA's theory of change\, and introduce you to some of our current projects.    When?   Monthly on the third Wedn
 END:VEVENT
 BEGIN:VEVENT
-UID:ad8bb5b6708b@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270117T020000Z
-DTEND:20270117T040000Z
-SUMMARY:🐣HWG Food Service [NEW LOCATION]
-LOCATION:Patricia’s Green Picnic Area\, 499 1/2 Hayes St\, San Francisco\, CA 94102\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Join the DSA Homelessness Working Group for a food service in the Hayes Valley to serve food for our unhoused neighbors and hand out literature and flyers to passerby. We'll meet at the Patricia's Green picnic area.
-END:VEVENT
-BEGIN:VEVENT
 UID:4b698bb60110@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270114T024500Z
 DTEND:20270114T044500Z
 SUMMARY:🌹 DSA SF General Meeting
@@ -60,53 +33,35 @@ LOCATION:Kelly Cullen Community\, 220 Golden Gate Ave\, San Francisco\, CA 94102
 DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Join us for our monthly DSA SF General Meeting! You'll hear the latest updates from our chapter priority campaigns\, socialize with socialists\, and take care of our chapter business.  Business starts promptly at 7 pm so please arrive by 6:45 to check-in\, have a bite to eat\,
 END:VEVENT
 BEGIN:VEVENT
-UID:a33827759ff5@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261229T030000Z
-DTEND:20261229T050000Z
-SUMMARY:Labor Working Group Meeting
+UID:afee4dec9950@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270112T030000Z
+DTEND:20270112T050000Z
+SUMMARY:SF EWOC Local Meeting
 LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every 4 weeks) — Join the DSA SF Labor working group every 3rd Monday for our generalmeeting at 7PM in person (1916 McAllister) and on Zoom!  If you're joining via Zoom\, click  here .\n\nJoi
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every 4 weeks) — Join organizers\, volunteers\, workers\, and interested comrades every four weeks on Monday for our San Francisco EWOC local meeting at 7PM in person (1916 McAllister) and on Zoom!  You don't need to be a volunteer or organizer with EWOC to attend. We have lots of projects going on
 END:VEVENT
 BEGIN:VEVENT
-UID:98fb4b8cc959@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270107T020000Z
-DTEND:20270107T040000Z
-SUMMARY:EWOC Fundamentals of Workplace Organizing
+UID:ad8bb5b6708b@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270117T020000Z
+DTEND:20270117T040000Z
+SUMMARY:🐣HWG Food Service [NEW LOCATION]
+LOCATION:Patricia’s Green Picnic Area\, 499 1/2 Hayes St\, San Francisco\, CA 94102\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Join the DSA Homelessness Working Group for a food service in the Hayes Valley to serve food for our unhoused neighbors and hand out literature and flyers to passerby. We'll meet at the Patricia's Green picnic area.
+END:VEVENT
+BEGIN:VEVENT
+UID:b7a1035af360@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:Immigrant Justice regular meeting
 LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every Wednesday) — RSVP here:  https://dsasf.solidarity.tech/ewoc-fundamentals-of-workplace-organizing-jan   Emergency Workplace Organizing Committee (EWOC) is a collaboration between national DSA and the
-END:VEVENT
-BEGIN:VEVENT
-UID:b0285f6b22d3@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
-SUMMARY:Social Housing Working Group🏘️
-LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every other Tuesday) — Help us make social housing a reality in San Francisco!    Social housing is permanently decommodified\, democratically controlled by residents\, sustainable\, accessible\, and for everyone - but especially for those who need it most.   This meeting is in person and
-END:VEVENT
-BEGIN:VEVENT
-UID:e23ddc5cc7db@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270108T020000Z
-DTEND:20270108T040000Z
-SUMMARY:🍏 Education Board Open Meeting 🌹
-LOCATION:Zoom only! RSVP to get a link
-DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — An open meeting of the chapter Education Board\, which sets education policy for the chapter and develops educational and training resources.                    This will
-END:VEVENT
-BEGIN:VEVENT
-UID:d5af9df57e74@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261225T173000Z
-DTEND:20261225T193000Z
-SUMMARY:D1 Coffee with Comrades
-LOCATION:Breck's\, 2 Clement St\, San Francisco\, CA 94118\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every Friday) — Casual coffee chat with your Richmond District comrades!
+DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — This is a hybrid meeting. In-person attendance highly encouraged!     RSVP  (RSVP to the virtual event for a zoom link)
 END:VEVENT
 BEGIN:VEVENT
 UID:8e952ded44c4@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270110T210000Z
 DTEND:20270110T230000Z
 SUMMARY:🐣 What is DSA?
@@ -114,16 +69,8 @@ LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — New members\, old members and the socialism-curious are welcome to join this orientation where we'll discuss some common useful terminology and DSA's theory of change\, and introduce you to some of our current projects.   When?   Monthly on the third Wednesday. <br
 END:VEVENT
 BEGIN:VEVENT
-UID:d02e58d67d7e@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270111T010000Z
-DTEND:20270111T030000Z
-SUMMARY:Tenderloin Healing Circle Working Group Meeting
-DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Come share topic suggestions\, reading materials and other ideas for upcoming Healing Circles!  Agenda:  RSVP:  https://dsasf.solidarity.tech/tenderloin-healing-circle-working-group-
-END:VEVENT
-BEGIN:VEVENT
 UID:f4e8bf63e95f@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
 SUMMARY:🐣 Tenderloin Healing Circle
@@ -131,8 +78,44 @@ LOCATION:Kelly Cullen Community\, 220 Golden Gate Ave\, San Francisco\, CA 94102
 DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — All are welcome to attend the Tenderloin Healing Circle. The healing circle is a great way to connect\, reflect and share food with other DSA members and folks in the Tenderloin community.\n\n6:00 pm - Food\n6:30 pm - Circle Begins\n\nHealing circle is like group therapy\, each week the
 END:VEVENT
 BEGIN:VEVENT
+UID:e23ddc5cc7db@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270108T020000Z
+DTEND:20270108T040000Z
+SUMMARY:🍏 Education Board Open Meeting 🌹
+LOCATION:Zoom only! RSVP to get a link
+DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — An open meeting of the chapter Education Board\, which sets education policy for the chapter and develops educational and training resources.                    This will
+END:VEVENT
+BEGIN:VEVENT
+UID:c5e37b4d0c64@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270101T173000Z
+DTEND:20270101T193000Z
+SUMMARY:D1 Coffee with Comrades
+LOCATION:Breck's\, 2 Clement St\, San Francisco\, CA 94118\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every Friday) — Casual coffee chat with your Richmond District comrades!
+END:VEVENT
+BEGIN:VEVENT
+UID:411e6ac54261@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+SUMMARY:D9 Coffee with Comrades
+LOCATION:Robin's Café\, 3153 17th St #1332\, San Francisco\, CA 94110\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every Monday) — Casual coffee chat with your Mission District comrades!
+END:VEVENT
+BEGIN:VEVENT
+UID:98fb4b8cc959@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270107T020000Z
+DTEND:20270107T040000Z
+SUMMARY:EWOC Fundamentals of Workplace Organizing
+LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every Wednesday) — RSVP here:  https://dsasf.solidarity.tech/ewoc-fundamentals-of-workplace-organizing-jan   Emergency Workplace Organizing Committee (EWOC) is a collaboration between national DSA and the
+END:VEVENT
+BEGIN:VEVENT
 UID:4c8cccf62a08@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270112T023000Z
 DTEND:20270112T043000Z
 SUMMARY:Homelessness Working Group Regular Meeting
@@ -140,8 +123,42 @@ LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[MEETING] — DSA San Francisco — (Every other Monday) — Join DSA SF's Homelessness Working Group for our bi-monthly meeting\, in person and on Zoom. We'll be discussing our ongoing work and organizing\, as well as planning for the future.           Meeting is
 END:VEVENT
 BEGIN:VEVENT
+UID:da6e9257ca3b@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:Social Housing Working Group🏘️
+LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every other Tuesday) — Help us make social housing a reality in San Francisco!    Social housing is permanently decommodified\, democratically controlled by residents\, sustainable\, accessible\, and for everyone - but especially for those who need it most.   This meeting is in person and
+END:VEVENT
+BEGIN:VEVENT
+UID:d02e58d67d7e@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270111T010000Z
+DTEND:20270111T030000Z
+SUMMARY:Tenderloin Healing Circle Working Group Meeting
+DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Come share topic suggestions\, reading materials and other ideas for upcoming Healing Circles!  Agenda:  RSVP:  https://dsasf.solidarity.tech/tenderloin-healing-circle-working-group-
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf9eb510d91@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270123T220000Z
+DTEND:20270124T000000Z
+SUMMARY:🐣 Canvass Workers With EWOC!
+DESCRIPTION:[ACTION] — DSA San Francisco — (Monthly) — RSVP here:  https://dsasf.solidarity.tech/canvass-workers-with-sf-ewoc   The SF local of the Emergency Workplace Organizing Committee (EWOC) wants more workers to be aware of their power and potential
+END:VEVENT
+BEGIN:VEVENT
+UID:a33827759ff5@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261229T030000Z
+DTEND:20261229T050000Z
+SUMMARY:Labor Working Group Meeting
+LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
+DESCRIPTION:[MEETING] — DSA San Francisco — (Every 4 weeks) — Join the DSA SF Labor working group every 3rd Monday for our generalmeeting at 7PM in person (1916 McAllister) and on Zoom!  If you're joining via Zoom\, click  here .\n\nJoi
+END:VEVENT
+BEGIN:VEVENT
 UID:07e0df423ceb@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261230T023000Z
 DTEND:20261230T043000Z
 SUMMARY:Ecosocialist Bi-Weekly Meeting
@@ -149,25 +166,25 @@ LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[MEETING] — DSA San Francisco — (Every other Tuesday) — Decarbonize\, decommodify\, decolonize\, and demand a radical Green New Deal! Join the Ecosocialist Working Group's bi-weekly meeting\, in-person at 1916 McAllister or on zoom.  Masks are recommended and encouraged  RSVP: <a href="https://dsasf.solidarity.tech/ecosocialis
 END:VEVENT
 BEGIN:VEVENT
-UID:cdf9eb510d91@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270123T220000Z
-DTEND:20270124T000000Z
-SUMMARY:🐣 Canvass Workers With EWOC!
-DESCRIPTION:[ACTION] — DSA San Francisco — (Monthly) — RSVP here:  https://dsasf.solidarity.tech/canvass-workers-with-sf-ewoc   The SF local of the Emergency Workplace Organizing Committee (EWOC) wants more workers to be aware of their power and potential
+UID:2880fc9324ee@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270125T010000Z
+DTEND:20270125T030000Z
+SUMMARY:Tenderloin Healing Circle Working Group
+LOCATION:https://us02web.zoom.us/j/88952346288?pwd=a4ekbLCZZkV0PAbSq4mq1sCFJTAH00.1
+DESCRIPTION:[MEETING] — DSA San Francisco — (Monthly) — Come share topic suggestions\, reading materials and other ideas for upcoming Healing Circles!\n\nAgenda: TBD
 END:VEVENT
 BEGIN:VEVENT
-UID:1a353d2d516f@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T170000Z
-DTEND:20261221T190000Z
-SUMMARY:D9 Coffee with Comrades
-LOCATION:Robin's Café\, 3153 17th St #1332\, San Francisco\, CA 94110\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — (Every Monday) — Casual coffee chat with your Mission District comrades!
+UID:6606155d9748@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270130T040000Z
+DTEND:20270130T060000Z
+SUMMARY:🐣 DSA SF Labor + SF EWOC Social 🌹
+DESCRIPTION:[MEETING] — DSA San Francisco — RSVP here:  https://luma.com/ngvy4job   Kick off the year with a joint social between the DSA SF Labor Working Group and the San Francisco local of the Emergency Workplace Organizing Committee (EWOC)! Whether you're a union member\, orga
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea213e5db8f@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270109T020000Z
 DTEND:20270109T040000Z
 SUMMARY:🐣 PalSol Maker Friday
@@ -175,75 +192,28 @@ LOCATION:1916 McAllister St\, San Francisco\, CA 94115\, USA
 DESCRIPTION:[MEETING] — DSA San Francisco — Join the Palestine Solidarity working group for a maker Friday to make some cards for our  No Appetite for Apartheid
 END:VEVENT
 BEGIN:VEVENT
-UID:b6fa5bedf6e6@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T020000Z
-DTEND:20261222T040000Z
-SUMMARY:☃️ PalSol Holiday Hang
-LOCATION:Little Shamrock\, 807 Lincoln Wy\, San Francisco\, CA 94122\, USA
-DESCRIPTION:[MEETING] — DSA San Francisco — °❆⋆.ೃ࿔*:･⛄❄︎༄ Let's hangout! Get to the know the working group + what we're planning for the next few months\, and just hang with each other! Little Shamrock usually has some nice winter cocktails and also lots of tables for games + darts. CASH ONLY. ⛄❄︎༄°❆⋆.ೃ࿔*:･  <a href="
-END:VEVENT
-BEGIN:VEVENT
-UID:6606155d9748@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270130T040000Z
-DTEND:20270130T060000Z
-SUMMARY:🐣 DSA SF Labor + SF EWOC Social 🌹
-DESCRIPTION:[MEETING] — DSA San Francisco — RSVP here:  https://luma.com/ngvy4job   Kick off the year with a joint social between the DSA SF Labor Working Group and the San Francisco local of the Emergency Workplace Organizing Committee (EWOC)! Whether you're a union member\, orga
-END:VEVENT
-BEGIN:VEVENT
-UID:d9e7fc039d40@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261222T220000Z
-DTEND:20261223T000000Z
+UID:fcc5b3ffd78e@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261229T220000Z
+DTEND:20261230T000000Z
 SUMMARY:20-Minute Tuesdays at 2pm ~ in Mission Bernal
 LOCATION:Mission St @ Virginia Ave  (btwn 29th & 30th)
-DESCRIPTION:[ACTION] — Indivisible SF — (Every Tuesday) — Come join us every Tuesday for a quick 20 minutes of fun sign-waving protest at Mission and Virginia.  Get those drivers honking! — https://indivisiblesf.org/events/2026/12/22/twenty-minute-tuesdays-at-mission-and-virginia
-URL:https://indivisiblesf.org/events/2026/12/22/twenty-minute-tuesdays-at-mission-and-virginia
+DESCRIPTION:[ACTION] — Indivisible SF — Come join us every Tuesday for a quick 20 minutes of fun sign-waving protest at Mission and Virginia.  Get those drivers honking! — https://indivisiblesf.org/events/2026/12/29/twenty-minute-tuesdays-at-mission-and-virginia
+URL:https://indivisiblesf.org/events/2026/12/29/twenty-minute-tuesdays-at-mission-and-virginia
 END:VEVENT
 BEGIN:VEVENT
-UID:0e9826a812dc@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T203000Z
-DTEND:20261221T223000Z
+UID:89cb1b66e9d8@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261228T203000Z
+DTEND:20261228T223000Z
 SUMMARY:No Monarch Mondays
 LOCATION:In front of the Tesla Showroom
-DESCRIPTION:[ACTION] — Indivisible SF — (Every Monday) — Join us to stand up for democracy\, civil liberties\, and the planet\, and against the fascist/authoritarian Trump Regime! ABOLISH ICE! NO WAR ON IRAN! — https://indivisiblesf.org/events/2026/11/30/no-monarch-mondays-9xm47-b9pcx-dpy7k
-URL:https://indivisiblesf.org/events/2026/11/30/no-monarch-mondays-9xm47-b9pcx-dpy7k
-END:VEVENT
-BEGIN:VEVENT
-UID:e601cdf7269d@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T200000Z
-DTEND:20261226T220000Z
-SUMMARY:Trump Regime Takedown: Every Saturday
-LOCATION:Tesla San Francisco
-DESCRIPTION:[ACTION] — Indivisible SF — Join us at Van Ness and O’Farrell every Saturday at noon. Formerly Tesla Takedown. — https://indivisiblesf.org/events/2026/11/21/trump-regime-takedown-every-saturday-4xgdc-tm3xm-lhaew-jhlj8
-URL:https://indivisiblesf.org/events/2026/11/21/trump-regime-takedown-every-saturday-4xgdc-tm3xm-lhaew-jhlj8
-END:VEVENT
-BEGIN:VEVENT
-UID:1110222ea192@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261224T200000Z
-DTEND:20261224T220000Z
-SUMMARY:We Won't Stand For This: Pro Peace Vigil with Spiritual Friends Sangha
-LOCATION:San Francisco City Hall
-DESCRIPTION:[ACTION] — Indivisible SF — 20 minute\, minimally guided meditation\, followed by a supportive gathering to connect\, as desired. All who wish to ground in peace are welcome. — https://indivisiblesf.org/events/2026/11/19/we-wont-stand-for-this-pro-peace-vigil-with-spiritual-friends-ep8sw-wc77s-bhtex
-URL:https://indivisiblesf.org/events/2026/11/19/we-wont-stand-for-this-pro-peace-vigil-with-spiritual-friends-ep8sw-wc77s-bhtex
-END:VEVENT
-BEGIN:VEVENT
-UID:a05fca5be302@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T200000Z
-DTEND:20261221T220000Z
-SUMMARY:ICE Out of Our Skies: San Francisco Airport
-LOCATION:San Francisco Airport\, International Terminal
-DESCRIPTION:[ACTION] — Indivisible SF — Join us at the San Francisco International Airport for the National  ICE Out of Our SKIES  Day of Airport Action on December 21st. — https://indivisiblesf.org/events/2026/12/21/ice-out-of-our-skies-san-francisco-airport
-URL:https://indivisiblesf.org/events/2026/12/21/ice-out-of-our-skies-san-francisco-airport
+DESCRIPTION:[ACTION] — Indivisible SF — Join us to stand up for democracy\, civil liberties\, and the planet\, and against the fascist/authoritarian Trump Regime! ABOLISH ICE! NO WAR ON IRAN! — https://indivisiblesf.org/events/2026/11/30/no-monarch-mondays-9xm47-b9pcx-dpy7k-yk566
+URL:https://indivisiblesf.org/events/2026/11/30/no-monarch-mondays-9xm47-b9pcx-dpy7k-yk566
 END:VEVENT
 BEGIN:VEVENT
 UID:3b5c1f07adab@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270117T220000Z
 DTEND:20270118T000000Z
 SUMMARY:Indivisible SF General Meeting
@@ -252,17 +222,8 @@ DESCRIPTION:[ACTION] — Indivisible SF — This event is for both First Timers 
 URL:https://indivisiblesf.org/events/2027/01/17/indivisible-sf-general-meeting
 END:VEVENT
 BEGIN:VEVENT
-UID:46eedb7ffbb9@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T150000Z
-DTEND:20261221T170000Z
-SUMMARY:Nurses Strike Against Unsafe AI!
-DESCRIPTION:[ACTION] — Bay Resistance — https://www.bayresistance.org/events/j1npi85t9css7q34nc77yn050o0bmj
-URL:https://www.bayresistance.org/events/j1npi85t9css7q34nc77yn050o0bmj
-END:VEVENT
-BEGIN:VEVENT
 UID:e3c97e381027@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270123T213000Z
 DTEND:20270123T233000Z
 SUMMARY:Know Your Rights Canvassing (East Oakland)
@@ -271,7 +232,7 @@ URL:https://www.bayresistance.org/events/know-your-rights-canvassing
 END:VEVENT
 BEGIN:VEVENT
 UID:4ebef787edc5@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270121T020000Z
 DTEND:20270121T040000Z
 SUMMARY:ICE Out Canvassing training - Oakland
@@ -280,7 +241,7 @@ URL:https://www.bayresistance.org/events/ice-out-canvassing-training-oakland
 END:VEVENT
 BEGIN:VEVENT
 UID:3c8636118014@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270115T020000Z
 DTEND:20270115T040000Z
 SUMMARY:Monthly Resistance Meeting - SF
@@ -289,7 +250,7 @@ URL:https://www.bayresistance.org/events/monthly-resistance-meeting-sf-1-8d6kx-8
 END:VEVENT
 BEGIN:VEVENT
 UID:b86aa397f366@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Bay Resistance Orientation (for pod members\, facilitators and anyone new to Bay Resistance)
@@ -298,7 +259,7 @@ URL:https://www.bayresistance.org/events/sau8kcqnimfui9x2la04k9yslzgptx-jxz5c-8n
 END:VEVENT
 BEGIN:VEVENT
 UID:4766ca4fe0fa@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
 SUMMARY:East Bay Monthly Resistance Meeting
@@ -307,7 +268,7 @@ URL:https://www.bayresistance.org/events/monthly-resistance-meeting-east-bay-1-k
 END:VEVENT
 BEGIN:VEVENT
 UID:9e09f00d5dc7@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261231T190000Z
 DTEND:20261231T210000Z
 SUMMARY:SRO Workgroup Meeting

@@ -7,7 +7,7 @@ X-WR-CALNAME:RAGINGCUNT — Davis
 X-WR-CALDESC:Real local organizing in Davis\, refreshed weekly. ragingcunt.com
 BEGIN:VEVENT
 UID:d2e620eddcb5@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:Woodland Activist Circle Monthly Meeting
@@ -16,10 +16,10 @@ DESCRIPTION:[MEETING] — Indivisible Yolo — (Recurring) — Join local activi
 URL:https://www.mobilize.us/indivisibleyolo/event/774543/
 END:VEVENT
 BEGIN:VEVENT
-UID:17191e73ab67@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261221T170000Z
-DTEND:20261221T190000Z
+UID:2f8a1838c96c@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
 SUMMARY:WSAC Monday Morning Visibility Brigade
 LOCATION:Harbor Blvd. Highway 50 Overpass
 DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — Demonstrate with the West Sacramento Action Circle Banner Brigade and share the message of RESISTANCE!\nMondays at 9:00 a.m. on the Harbor Blvd. at Highway 50 Overpass\nOur giant banner displays a timely message to:\n    *Remind the public of our country’s current crisis\n    *Sugges — https://www.mobilize.us/indivisibleyolo/event/810047/
@@ -27,7 +27,7 @@ URL:https://www.mobilize.us/indivisibleyolo/event/810047/
 END:VEVENT
 BEGIN:VEVENT
 UID:6ca777208190@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T000000Z
 DTEND:20270107T020000Z
 SUMMARY:ICE OUT Disappeared in America Visibility Event - Davis (1st Wednesday)
@@ -37,7 +37,7 @@ URL:https://www.mobilize.us/indivisibleyolo/event/816339/
 END:VEVENT
 BEGIN:VEVENT
 UID:09cc20dec183@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270107T003000Z
 DTEND:20270107T023000Z
 SUMMARY:ICE Out! Disappeared in America Visibility Event - Woodland (1st Wednesday)
@@ -46,43 +46,51 @@ DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — In America\, the g
 URL:https://www.mobilize.us/indivisibleyolo/event/877695/
 END:VEVENT
 BEGIN:VEVENT
-UID:70a12b959611@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261223T160000Z
-DTEND:20261223T180000Z
+UID:ef6d9d63c6a8@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20261230T160000Z
+DTEND:20261230T180000Z
 SUMMARY:WSAC Wednesday Morning Visibility Brigade
 LOCATION:This event’s address is private. Sign up for more details
-DESCRIPTION:[ACTION] — Indivisible Yolo — (Recurring) — Join the WSAC Visibility Brigade each Wednesday morning to make VISIBLE our opposition to the endless corruption\, incompetence\, and immorality of the current regime. We display messages to commuters that aim to ACTIVATE\, WAKE-UP\, and EMPATHIZE. Hundreds of people will see our mes — https://www.mobilize.us/indivisibleyolo/event/1076328/
+DESCRIPTION:[ACTION] — Indivisible Yolo — Join the WSAC Visibility Brigade each Wednesday morning to make VISIBLE our opposition to the endless corruption\, incompetence\, and immorality of the current regime. We display messages to commuters that aim to ACTIVATE\, WAKE-UP\, and EMPATHIZE. Hundreds of people will see our mes — https://www.mobilize.us/indivisibleyolo/event/1076328/
 URL:https://www.mobilize.us/indivisibleyolo/event/1076328/
 END:VEVENT
 BEGIN:VEVENT
-UID:c332b2bee5ac@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261225T200000Z
-DTEND:20261225T220000Z
-SUMMARY:Climate Strike Fridays for Future Davis
-LOCATION:5th Street & B Street\, 5th St & B St\, Davis\, CA 95616\, USA
-DESCRIPTION:[ACTION] — Cool Davis — (Every Friday) — https://www.instagram.com/fridaysforfuture_davis/
-END:VEVENT
-BEGIN:VEVENT
 UID:adb25d52b8ad@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270116T153000Z
 DTEND:20270116T173000Z
 SUMMARY:Cool Davis at Davis FARMERS MARKET - Ride Cool EV Pop-up withDEVA
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Sign Up  Here !
 END:VEVENT
 BEGIN:VEVENT
-UID:5d7ab3c56b58@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270119T200000Z
-DTEND:20270119T220000Z
-SUMMARY:CDTTF (Cool Davis Transportation Task Force) Meeting
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — The Cool Davis Transportation Task Force meets every month.    /AGENDA / Notes:    https://docs.google.com/document/d/1DqgagBVF0ohc3
+UID:034f625e75c3@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270129T010000Z
+DTEND:20270129T030000Z
+SUMMARY:VCE - Community Advisory Committee
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to VCE Community Advisory Committee meeting agendas and minutes    https://valleycleanenergy.org/cac-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:1caabb05f937@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270101T200000Z
+DTEND:20270101T220000Z
+SUMMARY:Climate Strike Fridays for Future Davis
+LOCATION:5th Street & B Street\, 5th St & B St\, Davis\, CA 95616\, USA
+DESCRIPTION:[ACTION] — Cool Davis — (Every Friday) — https://www.instagram.com/fridaysforfuture_davis/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b45a3a86add@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270123T153000Z
+DTEND:20270123T173000Z
+SUMMARY:Cool Davis Energy @FARMERS MARKET - Make A Plan for Your Clean Energy Home
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — 7:30  Set up    8:00 Start    1:00 End    1:30 Complete Take Down       Sign Up  Here !
 END:VEVENT
 BEGIN:VEVENT
 UID:14462698fbd4@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20270114T210000Z
 DTEND:20270114T230000Z
 SUMMARY:Interfaith Alliance for Climate Justice - Planning Committee
@@ -90,40 +98,32 @@ LOCATION:Now on Zoom
 DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Topic: YIACJ Meeting Time: Dec 2\, 2021 01:00 PM Pacific Time (US and Canada)        Every month on the Second Thu\, until Nov 2\, 2023\, 24 occurrence(s)         Please download and import the following iCalendar (.ic
 END:VEVENT
 BEGIN:VEVENT
-UID:eb5834aab7c3@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20270121T003000Z
-DTEND:20270121T023000Z
-SUMMARY:Davis Climate Coalition Steering Committee Meeting
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to Meeting Notes:      https://docs.google.com/document/d/1RSQtqLoZyd3MTZB8gCzxLmKpsf5xq6C4M6ZQOu7cYa0/edit?usp=sharing   <br
-END:VEVENT
-BEGIN:VEVENT
-UID:8eefe34b1edb@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261225T010000Z
-DTEND:20261225T030000Z
-SUMMARY:VCE - Community Advisory Committee
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to VCE Community Advisory Committee meeting agendas and minutes    https://valleycleanenergy.org/cac-meetings/
-END:VEVENT
-BEGIN:VEVENT
-UID:09251dc0192b@ragingcunt.com
-DTSTAMP:20261220T180413Z
-DTSTART:20261226T153000Z
-DTEND:20261226T173000Z
-SUMMARY:Cool Davis Energy @FARMERS MARKET - Make A Plan for Your Clean Energy Home
-DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — 7:30  Set up    8:00 Start    1:00 End    1:30 Complete Take Down       Sign Up  Here !
-END:VEVENT
-BEGIN:VEVENT
 UID:05a6b01fccb5@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261229T000000Z
 DTEND:20261229T020000Z
 SUMMARY:Yolo County Climate Action Commission
 DESCRIPTION:[ACTION] — Cool Davis — (Every 2 months) — Link to County Page with Monthly meeting information.  https://www.yolocounty.org/government/general-gove
 END:VEVENT
 BEGIN:VEVENT
+UID:5d7ab3c56b58@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:CDTTF (Cool Davis Transportation Task Force) Meeting
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — The Cool Davis Transportation Task Force meets every month.    /AGENDA / Notes:    https://docs.google.com/document/d/1DqgagBVF0ohc3
+END:VEVENT
+BEGIN:VEVENT
+UID:eb5834aab7c3@ragingcunt.com
+DTSTAMP:20261227T183909Z
+DTSTART:20270121T003000Z
+DTEND:20270121T023000Z
+SUMMARY:Davis Climate Coalition Steering Committee Meeting
+DESCRIPTION:[ACTION] — Cool Davis — (Monthly) — Link to Meeting Notes:      https://docs.google.com/document/d/1RSQtqLoZyd3MTZB8gCzxLmKpsf5xq6C4M6ZQOu7cYa0/edit?usp=sharing   <br
+END:VEVENT
+BEGIN:VEVENT
 UID:2cc34f48efa6@ragingcunt.com
-DTSTAMP:20261220T180413Z
+DTSTAMP:20261227T183909Z
 DTSTART:20261229T020000Z
 DTEND:20261229T040000Z
 SUMMARY:C&EJC Meeting
